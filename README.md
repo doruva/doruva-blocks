@@ -4,7 +4,7 @@
 
 <p align="center">Server-rendered design blocks for agency sites. Content is edited in the block sidebar, so a block never shows "unexpected content" in the editor.</p>
 
-<p align="center"><a href="https://github.com/doruva/doruva-blocks/releases/latest"><img alt="version 1.12.1" src="https://img.shields.io/badge/version-1.12.1-0e7a57?style=flat-square"></a> <img alt="WordPress 6.4+" src="https://img.shields.io/badge/WordPress-6.4%2B-21759b?style=flat-square"> <img alt="tested up to 7.1" src="https://img.shields.io/badge/tested_up_to-7.1-21759b?style=flat-square"> <img alt="PHP 7.4+" src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square"> <a href="LICENSE"><img alt="license GPLv2+" src="https://img.shields.io/badge/license-GPLv2%2B-0b0f14?style=flat-square"></a></p>
+<p align="center"><a href="https://github.com/doruva/doruva-blocks/releases/latest"><img alt="version 1.12.2" src="https://img.shields.io/badge/version-1.12.2-0e7a57?style=flat-square"></a> <img alt="WordPress 6.4+" src="https://img.shields.io/badge/WordPress-6.4%2B-21759b?style=flat-square"> <img alt="tested up to 7.2" src="https://img.shields.io/badge/tested_up_to-7.2-21759b?style=flat-square"> <img alt="PHP 7.4+" src="https://img.shields.io/badge/PHP-7.4%2B-777bb4?style=flat-square"> <a href="LICENSE"><img alt="license GPLv2+" src="https://img.shields.io/badge/license-GPLv2%2B-0b0f14?style=flat-square"></a></p>
 
 <p align="center"><a href="https://github.com/doruva/doruva-blocks/releases/latest"><b>Download the latest release</b></a> · <a href="https://doruva.com/en/products/wordpress-plugins/doruva-blocks/">Product page</a> · Made by <a href="https://doruva.com">Doruva</a></p>
 
@@ -96,6 +96,11 @@ Every style variation of Doruva Thema has a complete demo site that Doruva Start
 </table>
 
 ## Changelog
+
+### 1.12.2
+
+* Security: a user can only choose an avatar image they may edit (their own uploads) or one attached to published content. The avatar that is already set is kept when a profile is saved.
+* Tested up to WordPress 7.2.
 
 ### 1.12.1
 

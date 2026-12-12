@@ -2,9 +2,9 @@
 Contributors: doruva
 Tags: blocks, hero, portfolio, magazine, agency
 Requires at least: 6.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.12.1
+Stable tag: 1.12.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,6 +69,10 @@ No. The final value is in the HTML. Counting only starts just before a figure sc
 4. Editing a block in the sidebar.
 
 == Changelog ==
+
+= 1.12.2 =
+* Security: a user can only choose an avatar image they may edit (their own uploads) or one attached to published content. The avatar that is already set is kept when a profile is saved.
+* Tested up to WordPress 7.2.
 
 = 1.12.1 =
 * Improvement: horizontal video rails (Reels block) now have previous / next buttons and a progress line instead of a browser scrollbar. Touch, trackpad and keyboard scrolling still work; without JavaScript the scrollbar stays.

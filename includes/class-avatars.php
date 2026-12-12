@@ -109,6 +109,27 @@ class Doruva_Blocks_Avatars {
 	}
 
 	/**
+	 * Whether the current user may set this image as an avatar.
+	 *
+	 * @param int $attachment_id Attachment ID.
+	 * @param int $user_id       Profile being saved.
+	 * @return bool
+	 */
+	public static function may_use( $attachment_id, $user_id ) {
+		// The image that is already set stays allowed, so saving a profile never drops an avatar an administrator chose.
+		if ( (int) get_user_meta( $user_id, self::META, true ) === $attachment_id ) {
+			return true;
+		}
+		// Images the current user can edit (their own uploads, or any image for editors and administrators).
+		if ( current_user_can( 'edit_post', $attachment_id ) || (int) get_post_field( 'post_author', $attachment_id ) === get_current_user_id() ) {
+			return true;
+		}
+		// Images attached to published content are public anyway.
+		$parent = (int) wp_get_post_parent_id( $attachment_id );
+		return $parent && 'publish' === get_post_status( $parent ) && is_post_type_viewable( get_post_type( $parent ) );
+	}
+
+	/**
 	 * Saves the profile field.
 	 *
 	 * @param int $user_id User ID.
@@ -121,7 +142,7 @@ class Doruva_Blocks_Avatars {
 			return;
 		}
 		$value = isset( $_POST['doruva_blocks_avatar'] ) ? absint( wp_unslash( $_POST['doruva_blocks_avatar'] ) ) : 0;
-		if ( $value && wp_attachment_is_image( $value ) ) {
+		if ( $value && wp_attachment_is_image( $value ) && self::may_use( $value, $user_id ) ) {
 			update_user_meta( $user_id, self::META, $value );
 		} else {
 			delete_user_meta( $user_id, self::META );
