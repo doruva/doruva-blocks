@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/hotspots",
+	"version": "1.2.0",
+	"title": "Lookbook hotspots",
+	"category": "doruva",
+	"icon": "location",
+	"description": "A room photo with numbered points on the pieces in it and an accessible, numbered list of those pieces with links.",
+	"keywords": [ "lookbook", "hotspot", "room", "shop the look" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"mediaId": { "type": "number", "default": 0 },
+		"points": { "type": "array", "default": [] },
+		"title": { "type": "string", "default": "" },
+		"caption": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

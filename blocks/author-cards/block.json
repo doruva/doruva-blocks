@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/author-cards",
+	"version": "1.4.0",
+	"title": "Author cards",
+	"category": "doruva",
+	"icon": "groups",
+	"description": "Contributors with their photo, role, short biography, number of articles and latest article, linked to their author archive. Reads the authors from the site's users.",
+	"keywords": [ "authors", "writers", "contributors", "team", "masthead" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "items": { "type": "array", "default": [] }, "layout": { "type": "string", "default": "grid" }, "showLatest": { "type": "boolean", "default": true }, "showCount": { "type": "boolean", "default": true } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/swatches",
+	"version": "1.2.0",
+	"title": "Finish swatches",
+	"category": "doruva",
+	"icon": "art",
+	"description": "A visual, keyboard-friendly finish and material picker: choose a swatch to read about it. It does not change a price or an order.",
+	"keywords": [ "swatch", "finish", "material", "fabric", "colour" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"label": { "type": "string", "default": "" },
+		"items": { "type": "array", "default": [] },
+		"note": { "type": "string", "default": "" },
+		"size": { "type": "string", "default": "medium" }
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/reading-list",
+	"version": "1.5.0",
+	"title": "Reading list",
+	"category": "doruva",
+	"icon": "book",
+	"description": "Books, records and podcasts as a shelf of drawn covers or a list: title, author, the year, a status (reading, read, next, set aside), a short note and a rating.",
+	"keywords": [ "reading list", "books", "bookshelf", "listening", "library" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "items": { "type": "array", "default": [] }, "layout": { "type": "string", "default": "shelf" }, "columns": { "type": "number", "default": 4 }, "showStatus": { "type": "boolean", "default": true } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/spec-sheet",
+	"version": "1.2.0",
+	"title": "Dimension sheet",
+	"category": "doruva",
+	"icon": "editor-table",
+	"description": "Product dimensions as a measured shop drawing (front and side views) with a specification table: materials, finish, lead time, care and warranty.",
+	"keywords": [ "dimensions", "specification", "measurements", "drawing", "furniture" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"shape": { "type": "string", "default": "table" },
+		"width": { "type": "number", "default": 200 },
+		"depth": { "type": "number", "default": 90 },
+		"height": { "type": "number", "default": 75 },
+		"seatHeight": { "type": "number", "default": 0 },
+		"unit": { "type": "string", "default": "cm" },
+		"title": { "type": "string", "default": "" },
+		"rows": { "type": "array", "default": [] },
+		"note": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

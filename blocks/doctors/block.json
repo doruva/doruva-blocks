@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/doctors",
+	"version": "1.1.0",
+	"title": "Doctors",
+	"category": "doruva",
+	"icon": "id-alt",
+	"description": "Doctor cards or full profiles with portrait, specialty, areas of focus, education, clinic days and an appointment link.",
+	"keywords": [
+		"doctor",
+		"physician",
+		"team",
+		"profile"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"doctors": {
+			"type": "array",
+			"default": []
+		},
+		"layout": {
+			"type": "string",
+			"default": "cards"
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		},
+		"ctaText": {
+			"type": "string",
+			"default": ""
+		},
+		"ctaUrl": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/integrations",
+	"version": "1.10.0",
+	"title": "Integrations",
+	"category": "doruva",
+	"icon": "networking",
+	"description": "An integrations grid with icons, categories and a short note for each tool, filterable by category. Every item is listed without JavaScript.",
+	"keywords": [
+		"integrations",
+		"apps",
+		"connectors",
+		"api",
+		"partners"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"filter": {
+			"type": "boolean",
+			"default": true
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

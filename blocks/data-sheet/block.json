@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/data-sheet",
+	"version": "1.3.0",
+	"title": "Data sheet",
+	"category": "doruva",
+	"icon": "media-spreadsheet",
+	"description": "A project or product data sheet: grouped specification rows with values and units in a monospaced column, a reference code and a note.",
+	"keywords": [ "specification", "data", "table", "project", "engineering" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"code": { "type": "string", "default": "" },
+		"rows": { "type": "array", "default": [] },
+		"note": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,47 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/tour",
+	"version": "1.10.0",
+	"title": "Product tour",
+	"category": "doruva",
+	"icon": "desktop",
+	"description": "A tabbed product tour with drawn interface screens in a browser or phone frame: a label, title, text and points per tab, an SVG screen or an image, and a caption. One item shows a single framed screen.",
+	"keywords": [
+		"tour",
+		"product",
+		"screens",
+		"features",
+		"tabs",
+		"mockup",
+		"saas"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"layout": {
+			"type": "string",
+			"default": "side"
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

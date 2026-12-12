@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/sidenote",
+	"version": "1.4.0",
+	"title": "Sidenote",
+	"category": "doruva",
+	"icon": "format-aside",
+	"description": "A numbered note in the margin of an article. On wide screens it sits in the margin beside the paragraph; on narrow screens it appears inline, set smaller.",
+	"keywords": [ "sidenote", "footnote", "margin note", "annotation", "aside" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "number": { "type": "string", "default": "" }, "label": { "type": "string", "default": "" }, "text": { "type": "string", "default": "" } },
+	"supports": {
+		
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

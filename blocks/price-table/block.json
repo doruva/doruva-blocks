@@ -1,0 +1,58 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/price-table",
+	"version": "1.10.0",
+	"title": "Price table",
+	"category": "doruva",
+	"icon": "money-alt",
+	"description": "Subscription plans side by side with a monthly / yearly switch that works without JavaScript, a highlighted plan, per-plan notes and a tax footnote.",
+	"keywords": [
+		"pricing",
+		"plans",
+		"subscription",
+		"monthly",
+		"yearly",
+		"saas"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"plans": {
+			"type": "array",
+			"default": []
+		},
+		"labelA": {
+			"type": "string",
+			"default": ""
+		},
+		"labelB": {
+			"type": "string",
+			"default": ""
+		},
+		"saving": {
+			"type": "string",
+			"default": ""
+		},
+		"start": {
+			"type": "string",
+			"default": "a"
+		},
+		"footnote": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,52 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/logo-wall",
+	"version": "1.0.0",
+	"title": "Logo wall",
+	"category": "doruva",
+	"icon": "awards",
+	"description": "Client or partner logos (inline SVG) in one muted tone, as a calm grid or a slow marquee.",
+	"keywords": [
+		"logos",
+		"clients",
+		"partners",
+		"marquee"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"logos": {
+			"type": "array",
+			"default": []
+		},
+		"layout": {
+			"type": "string",
+			"default": "marquee"
+		},
+		"label": {
+			"type": "string",
+			"default": ""
+		},
+		"tone": {
+			"type": "string",
+			"default": "muted"
+		},
+		"speed": {
+			"type": "number",
+			"default": 40
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

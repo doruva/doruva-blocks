@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/facts",
+	"version": "1.0.0",
+	"title": "Key facts",
+	"category": "doruva",
+	"icon": "list-view",
+	"description": "A definition list of plain facts about the organisation: founded, location, people, numbers.",
+	"keywords": [
+		"facts",
+		"about",
+		"company",
+		"details"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

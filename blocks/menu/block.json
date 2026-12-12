@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/menu",
+	"version": "1.8.0",
+	"title": "Restaurant menu",
+	"category": "doruva",
+	"icon": "food",
+	"description": "A menu that reads like a printed one: sections, dishes with descriptions, prices with dotted leaders, diet and allergen markers, seasonal tags and a legend. Optionally adds Menu structured data for search engines.",
+	"keywords": [ "menu", "restaurant", "food", "drinks", "price" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"intro": { "type": "string", "default": "" },
+		"sections": { "type": "array", "default": [] },
+		"items": { "type": "array", "default": [] },
+		"columns": { "type": "number", "default": 2 },
+		"showLegend": { "type": "boolean", "default": true },
+		"note": { "type": "string", "default": "" },
+		"currency": { "type": "string", "default": "TRY" },
+		"schema": { "type": "boolean", "default": false },
+		"schemaId": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

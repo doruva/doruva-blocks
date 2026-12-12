@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/link-bio",
+	"version": "1.12.0",
+	"title": "Link in bio",
+	"category": "doruva",
+	"icon": "id",
+	"description": "A creator's link-in-bio card: a round photo, name, handle, a short bio, a few figures, big link buttons in your palette colours and small social links drawn as simple generic icons.",
+	"keywords": [ "link in bio", "creator", "influencer", "profile", "links", "social", "avatar" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"mediaId": { "type": "number", "default": 0 },
+		"name": { "type": "string", "default": "" },
+		"handle": { "type": "string", "default": "" },
+		"location": { "type": "string", "default": "" },
+		"bio": { "type": "string", "default": "" },
+		"stats": { "type": "string", "default": "" },
+		"sticker": { "type": "string", "default": "" },
+		"links": { "type": "array", "default": [] },
+		"socials": { "type": "array", "default": [] },
+		"headingLevel": { "type": "number", "default": 1 },
+		"priority": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

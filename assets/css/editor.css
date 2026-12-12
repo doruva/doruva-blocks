@@ -1,0 +1,15 @@
+/* Doruva Blocks – editor-only styles. */
+.doruva-blocks-preview a { pointer-events: none; }
+.doruva-blocks-preview .components-placeholder { min-height: 120px; }
+.doruva-blocks-items > .components-panel__body-toggle { font-weight: 600; }
+.doruva-blocks-item.components-panel__body { border: 1px solid #e0e0e0; border-radius: 4px; margin: 0 0 8px; padding: 0; }
+.doruva-blocks-item .components-panel__body-title { margin: 0 !important; }
+.doruva-blocks-item.is-opened { padding: 0 12px 12px; }
+.doruva-blocks-item.is-opened .components-panel__body-title { margin: 0 -12px 8px !important; }
+.doruva-blocks-field { margin-bottom: 12px; }
+.doruva-blocks-item__actions { display: flex; gap: 4px; justify-content: flex-end; border-top: 1px solid #f0f0f0; padding-top: 8px; }
+.doruva-blocks-add.components-panel__body { border: 0; padding: 4px 0 0; }
+.doruva-blocks-code textarea { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11px; line-height: 1.4; }
+.doruva-blocks-image-field__row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.doruva-blocks-image-field__thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 3px; border: 1px solid #ddd; }
+.wp-block-doruva-blocks-hero .doruva-blocks-hero__content { position: relative; z-index: 1; }

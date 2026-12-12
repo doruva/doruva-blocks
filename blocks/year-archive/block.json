@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/year-archive",
+	"version": "1.5.0",
+	"title": "Year archive",
+	"category": "doruva",
+	"icon": "calendar-alt",
+	"description": "Every published post grouped by year on a timeline, newest first, with the date, section and reading time of each post, and optional milestones (\"moved to the coast\") placed in their year.",
+	"keywords": [ "archive", "timeline", "years", "posts", "history" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "category": { "type": "string", "default": "" }, "milestones": { "type": "array", "default": [] }, "showCounts": { "type": "boolean", "default": true }, "showSection": { "type": "boolean", "default": true }, "headingLevel": { "type": "number", "default": 2 }, "limit": { "type": "number", "default": 0 }, "milestoneLabel": { "type": "string", "default": "" } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

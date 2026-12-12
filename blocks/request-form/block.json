@@ -1,0 +1,74 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/request-form",
+	"version": "1.10.0",
+	"title": "Request form",
+	"category": "doruva",
+	"icon": "feedback",
+	"description": "A request form (demo, quote, call back) that writes the answers into a WhatsApp message or an email. Nothing is stored or sent by the site; the visitor sends the message.",
+	"keywords": [
+		"form",
+		"contact",
+		"demo",
+		"quote",
+		"lead",
+		"whatsapp"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		},
+		"fields": {
+			"type": "array",
+			"default": []
+		},
+		"whatsapp": {
+			"type": "string",
+			"default": ""
+		},
+		"email": {
+			"type": "string",
+			"default": ""
+		},
+		"subject": {
+			"type": "string",
+			"default": ""
+		},
+		"intro": {
+			"type": "string",
+			"default": ""
+		},
+		"buttonText": {
+			"type": "string",
+			"default": ""
+		},
+		"phone": {
+			"type": "string",
+			"default": ""
+		},
+		"note": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

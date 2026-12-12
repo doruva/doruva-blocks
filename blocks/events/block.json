@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/events",
+	"version": "1.8.0",
+	"title": "Events",
+	"category": "doruva",
+	"icon": "tickets-alt",
+	"description": "Upcoming events such as tasting nights, workshops or concerts: date, time, price, seats and a booking link. Past dates hide themselves. Optionally adds Event structured data.",
+	"keywords": [ "events", "tasting", "dinner", "calendar", "tickets" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"layout": { "type": "string", "default": "list" },
+		"showPast": { "type": "boolean", "default": false },
+		"limit": { "type": "number", "default": 0 },
+		"currency": { "type": "string", "default": "TRY" },
+		"schema": { "type": "boolean", "default": false },
+		"locationName": { "type": "string", "default": "" },
+		"locationAddress": { "type": "string", "default": "" },
+		"organizer": { "type": "string", "default": "" },
+		"empty": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

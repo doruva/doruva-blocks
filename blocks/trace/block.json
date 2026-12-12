@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/trace",
+	"version": "1.9.0",
+	"title": "Traceability panel",
+	"category": "doruva",
+	"icon": "networking",
+	"description": "Where a product is made, step by step: fibre, yarn, weaving, dyeing, cutting and sewing, each with the partner, the place and the distance, joined by a drawn thread. Adds up the distance travelled.",
+	"keywords": [ "traceability", "supply chain", "made in", "sustainability", "fibre", "mill", "atelier" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"product": { "type": "string", "default": "" },
+		"items": { "type": "array", "default": [] },
+		"total": { "type": "boolean", "default": true },
+		"unit": { "type": "string", "default": "km" },
+		"note": { "type": "string", "default": "" },
+		"layout": { "type": "string", "default": "row" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

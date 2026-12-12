@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/reels",
+	"version": "1.12.0",
+	"title": "Reels rail",
+	"category": "doruva",
+	"icon": "video-alt3",
+	"description": "Short vertical videos as 9:16 cards with poster images. A muted clip plays on hover or with its play button and always has a visible pause; keyboard users get the same button. With reduced motion nothing plays by itself, and without JavaScript every card links to its video.",
+	"keywords": [ "reels", "video", "shorts", "vertical video", "creator", "influencer", "stories" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"label": { "type": "string", "default": "" },
+		"layout": { "type": "string", "default": "rail" },
+		"headingLevel": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

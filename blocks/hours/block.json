@@ -1,0 +1,56 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/hours",
+	"version": "1.1.0",
+	"title": "Opening hours",
+	"category": "doruva",
+	"icon": "clock",
+	"description": "Weekly opening hours with today highlighted, plus phone and WhatsApp appointment buttons.",
+	"keywords": [
+		"hours",
+		"opening",
+		"appointment",
+		"schedule"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"rows": {
+			"type": "array",
+			"default": []
+		},
+		"phone": {
+			"type": "string",
+			"default": ""
+		},
+		"whatsapp": {
+			"type": "string",
+			"default": ""
+		},
+		"whatsappText": {
+			"type": "string",
+			"default": ""
+		},
+		"note": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

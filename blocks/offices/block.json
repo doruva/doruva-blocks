@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/offices",
+	"version": "1.3.0",
+	"title": "Office locations",
+	"category": "doruva",
+	"icon": "location-alt",
+	"description": "Offices, plants and project sites as a list with addresses and contacts, plus a drawn survey-style map plotted from their coordinates.",
+	"keywords": [ "offices", "locations", "map", "contact", "plants" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"items": { "type": "array", "default": [] },
+		"markers": { "type": "string", "default": "" },
+		"region": { "type": "string", "default": "tr-region" },
+		"mapCaption": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

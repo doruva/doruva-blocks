@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/editions",
+	"version": "1.11.0",
+	"title": "Print editions",
+	"category": "doruva",
+	"icon": "media-spreadsheet",
+	"description": "Fine-art prints for sale by enquiry: an image, the series and year, the paper, and a real table of sizes with edition size, price and availability. Each print has an enquiry link that writes a WhatsApp message or an email; nothing is sold or stored by the site.",
+	"keywords": [ "prints", "editions", "fine art", "price list", "photography", "shop", "enquiry" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"layout": { "type": "string", "default": "rows" },
+		"whatsapp": { "type": "string", "default": "" },
+		"email": { "type": "string", "default": "" },
+		"message": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "" },
+		"footnote": { "type": "string", "default": "" },
+		"headingLevel": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

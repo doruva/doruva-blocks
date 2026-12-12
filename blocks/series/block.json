@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/series",
+	"version": "1.11.0",
+	"title": "Series viewer",
+	"category": "doruva",
+	"icon": "format-gallery",
+	"description": "A photographic series as a sequence of frames with captions (title, place, date, camera). A switch turns the sequence into a contact sheet without JavaScript; with JavaScript every frame opens in a full-screen viewer with arrow keys, Esc and a contact-sheet grid.",
+	"keywords": [ "series", "sequence", "photography", "lightbox", "viewer", "contact sheet", "portfolio" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"label": { "type": "string", "default": "" },
+		"layout": { "type": "string", "default": "sequence" },
+		"view": { "type": "string", "default": "sequence" },
+		"allowSheet": { "type": "boolean", "default": true },
+		"viewer": { "type": "boolean", "default": true },
+		"credit": { "type": "string", "default": "" },
+		"priority": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

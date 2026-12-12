@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/size-guide",
+	"version": "1.9.0",
+	"title": "Size guide",
+	"category": "doruva",
+	"icon": "editor-table",
+	"description": "A size chart with a centimetre / inch switch, an optional highlighted size, fit notes and a how-to-measure list. Values are written in centimetres; the switch converts them in the browser, and the chart reads in centimetres without JavaScript.",
+	"keywords": [ "size", "size guide", "measurements", "fit", "fashion", "chart" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"caption": { "type": "string", "default": "" },
+		"headers": { "type": "string", "default": "" },
+		"rows": { "type": "array", "default": [] },
+		"highlight": { "type": "string", "default": "" },
+		"highlightNote": { "type": "string", "default": "" },
+		"measure": { "type": "string", "default": "" },
+		"note": { "type": "string", "default": "" },
+		"toggle": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

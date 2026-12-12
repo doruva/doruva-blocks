@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/reservation",
+	"version": "1.8.0",
+	"title": "Reservation",
+	"category": "doruva",
+	"icon": "calendar-alt",
+	"description": "Table bookings without a booking service: a band with today's opening status and call, WhatsApp and booking buttons, a request form that writes a WhatsApp message, or a sticky action bar for phones.",
+	"keywords": [ "reservation", "booking", "table", "restaurant", "whatsapp" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"layout": { "type": "string", "default": "band" },
+		"title": { "type": "string", "default": "" },
+		"text": { "type": "string", "default": "" },
+		"phone": { "type": "string", "default": "" },
+		"whatsapp": { "type": "string", "default": "" },
+		"whatsappText": { "type": "string", "default": "" },
+		"bookUrl": { "type": "string", "default": "" },
+		"bookLabel": { "type": "string", "default": "" },
+		"schedule": { "type": "string", "default": "" },
+		"hoursText": { "type": "string", "default": "" },
+		"times": { "type": "string", "default": "" },
+		"partyMax": { "type": "number", "default": 10 },
+		"occasions": { "type": "string", "default": "" },
+		"notesLabel": { "type": "string", "default": "" },
+		"note": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

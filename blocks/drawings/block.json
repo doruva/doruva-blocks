@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/drawings",
+	"version": "1.7.0",
+	"title": "Drawing viewer",
+	"category": "doruva",
+	"icon": "media-interactive",
+	"description": "Plans, sections and elevations as line drawings on one sheet, switched with tabs, each with its own caption, scale, scale bar and north arrow. Without JavaScript every drawing is shown one after another.",
+	"keywords": [ "plan", "section", "drawing", "architecture", "elevation", "site plan" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"title": { "type": "string", "default": "" },
+		"sheet": { "type": "string", "default": "" },
+		"label": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

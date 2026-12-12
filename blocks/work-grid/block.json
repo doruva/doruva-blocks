@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/work-grid",
+	"version": "1.6.0",
+	"title": "Work grid",
+	"category": "doruva",
+	"icon": "layout",
+	"description": "Case studies as a large mosaic or an index list, with a second frame on hover and discipline filters. The filters are plain links, so they work without JavaScript; with JavaScript the grid filters in place and a label follows the pointer.",
+	"keywords": [ "work", "portfolio", "case studies", "projects", "agency", "filter" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"layout": { "type": "string", "default": "mosaic" },
+		"showFilters": { "type": "boolean", "default": true },
+		"filterLabel": { "type": "string", "default": "" },
+		"allLabel": { "type": "string", "default": "" },
+		"cursorLabel": { "type": "string", "default": "" },
+		"limit": { "type": "number", "default": 0 },
+		"headingLevel": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

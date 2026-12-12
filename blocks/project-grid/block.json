@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/project-grid",
+	"version": "1.3.0",
+	"title": "Project grid",
+	"category": "doruva",
+	"icon": "grid-view",
+	"description": "Project cards that visitors can filter by sector and country. The filters are plain links, so they work without JavaScript; with JavaScript the grid filters in place.",
+	"keywords": [ "projects", "portfolio", "filter", "references", "case studies" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"columns": { "type": "number", "default": 3 },
+		"showFilters": { "type": "boolean", "default": true },
+		"sectorLabel": { "type": "string", "default": "" },
+		"countryLabel": { "type": "string", "default": "" },
+		"allLabel": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

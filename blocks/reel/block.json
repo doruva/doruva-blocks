@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/reel",
+	"version": "1.6.0",
+	"title": "Still reel",
+	"category": "doruva",
+	"icon": "format-gallery",
+	"description": "A sequence of stills that plays like a short reel: frames cross-fade in turn with a frame counter, and pause on hover or with a pause button. Without JavaScript or with reduced motion the first frame is shown; there is no video file.",
+	"keywords": [ "reel", "stills", "slideshow", "frames", "showreel" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"frames": { "type": "array", "default": [] },
+		"label": { "type": "string", "default": "" },
+		"aspect": { "type": "string", "default": "16/10" },
+		"interval": { "type": "number", "default": 2.4 },
+		"priority": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

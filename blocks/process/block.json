@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/process",
+	"version": "1.0.0",
+	"title": "Process / timeline",
+	"category": "doruva",
+	"icon": "editor-ol",
+	"description": "Numbered steps or a dated timeline. A progress line draws as the visitor scrolls.",
+	"keywords": [
+		"process",
+		"steps",
+		"timeline",
+		"history"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"steps": {
+			"type": "array",
+			"default": []
+		},
+		"variant": {
+			"type": "string",
+			"default": "steps"
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

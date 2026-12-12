@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/certifications",
+	"version": "1.3.0",
+	"title": "Certifications",
+	"category": "doruva",
+	"icon": "awards",
+	"description": "Management system and product certificates as drawn badges with the standard, scope, certificate number and validity. No third-party logos are used.",
+	"keywords": [ "certificates", "iso", "quality", "accreditation", "compliance" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"note": { "type": "string", "default": "" },
+		"layout": { "type": "string", "default": "row" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/project-data",
+	"version": "1.7.0",
+	"title": "Project data",
+	"category": "doruva",
+	"icon": "list-view",
+	"description": "The key facts of a building project as a quiet panel: two or three large figures, then labelled rows (client, location, programme, status, team) and a note.",
+	"keywords": [ "project", "data", "facts", "architecture", "building" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"figures": { "type": "string", "default": "" },
+		"rows": { "type": "string", "default": "" },
+		"note": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

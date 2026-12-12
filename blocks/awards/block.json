@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/awards",
+	"version": "1.6.0",
+	"title": "Awards list",
+	"category": "doruva",
+	"icon": "awards",
+	"description": "Awards and recognition as a ruled list: year, award programme with its mark, category, project and level, with an optional summary line.",
+	"keywords": [ "awards", "recognition", "prizes", "press", "agency" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"showSummary": { "type": "boolean", "default": true },
+		"showMarks": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

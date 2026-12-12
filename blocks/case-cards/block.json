@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/case-cards",
+	"version": "1.0.0",
+	"title": "Case study cards",
+	"category": "doruva",
+	"icon": "portfolio",
+	"description": "Case studies with client, sector, the headline result and an image.",
+	"keywords": [
+		"cases",
+		"projects",
+		"portfolio",
+		"results"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"layout": {
+			"type": "string",
+			"default": "grid"
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

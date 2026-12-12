@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/photo-diary",
+	"version": "1.5.0",
+	"title": "Photo diary",
+	"category": "doruva",
+	"icon": "format-gallery",
+	"description": "Photos as a notebook spread: taped prints with a date, a place and a short handwritten-style caption, as a scattered spread, an even grid or a strip.",
+	"keywords": [ "photo diary", "gallery", "photos", "journal", "notebook" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "items": { "type": "array", "default": [] }, "layout": { "type": "string", "default": "scatter" }, "columns": { "type": "number", "default": 3 } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

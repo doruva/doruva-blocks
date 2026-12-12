@@ -1,0 +1,50 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/compare",
+	"version": "1.10.0",
+	"title": "Feature comparison",
+	"category": "doruva",
+	"icon": "editor-table",
+	"description": "A feature comparison matrix: plans as columns, features in groups as rows, with check marks, dashes or short values, a highlighted column and a sticky header.",
+	"keywords": [
+		"compare",
+		"comparison",
+		"matrix",
+		"features",
+		"plans",
+		"table"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"plans": {
+			"type": "string",
+			"default": ""
+		},
+		"highlight": {
+			"type": "number",
+			"default": 0
+		},
+		"caption": {
+			"type": "string",
+			"default": ""
+		},
+		"rows": {
+			"type": "array",
+			"default": []
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

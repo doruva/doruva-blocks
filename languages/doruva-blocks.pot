@@ -1,0 +1,6566 @@
+# Copyright (C) 2026 Doruva
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Doruva Blocks 1.12.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doruva-blocks\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-18T07:08:34+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: doruva-blocks\n"
+
+#. Plugin Name of the plugin
+#: doruva-blocks.php
+msgid "Doruva Blocks"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: doruva-blocks.php
+msgid "https://doruva.com/en/products/wordpress-plugins/doruva-blocks/"
+msgstr ""
+
+#. Description of the plugin
+#: doruva-blocks.php
+msgid "Server-rendered design blocks for agency sites: corporate, clinic, product, engineering, magazine, blog, agency, architecture, restaurant, fashion, software, photography and content-creator blocks. Edited from the block sidebar, so content never breaks in the editor."
+msgstr ""
+
+#. Author of the plugin
+#: doruva-blocks.php
+#: includes/class-plugin.php:49
+msgid "Doruva"
+msgstr ""
+
+#. Author URI of the plugin
+#: doruva-blocks.php
+msgid "https://doruva.com"
+msgstr ""
+
+#: blocks/author-cards/render.php:30
+msgid "Add authors by their username in the block settings."
+msgstr ""
+
+#. translators: %d: number of articles.
+#: blocks/author-cards/render.php:88
+#, php-format
+msgid "%d article"
+msgid_plural "%d articles"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/author-cards/render.php:93
+msgid "Latest"
+msgstr ""
+
+#: blocks/awards/render.php:23
+msgid "Add awards in the block settings."
+msgstr ""
+
+#. translators: 1: number of award programmes, 2: first year, 3: last year.
+#: blocks/awards/render.php:48
+#, php-format
+msgid "awards from %1$d programme, %2$d–%3$d"
+msgid_plural "awards from %1$d programmes, %2$d–%3$d"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/case-cards/render.php:23
+#: blocks/work-grid/render.php:34
+msgid "Add case studies in the block settings."
+msgstr ""
+
+#: blocks/case-cards/render.php:68
+msgid "Read the case"
+msgstr ""
+
+#: blocks/certifications/render.php:25
+msgid "Add certificates in the block settings."
+msgstr ""
+
+#: blocks/certifications/render.php:77
+msgid "Certificate"
+msgstr ""
+
+#: blocks/certifications/render.php:80
+msgid "Valid until"
+msgstr ""
+
+#: blocks/changelog/render.php:24
+msgid "Add releases in the block settings."
+msgstr ""
+
+#: blocks/changelog/render.php:34
+msgid "New"
+msgstr ""
+
+#: blocks/changelog/render.php:35
+msgid "Improved"
+msgstr ""
+
+#: blocks/changelog/render.php:36
+msgid "Fixed"
+msgstr ""
+
+#: blocks/changelog/render.php:37
+msgid "Security"
+msgstr ""
+
+#: blocks/compare/render.php:26
+msgid "Add the plan names and the feature rows in the block settings."
+msgstr ""
+
+#: blocks/compare/render.php:56
+msgid "Feature comparison"
+msgstr ""
+
+#: blocks/compare/render.php:91
+#: blocks/packages/render.php:112
+msgid "Included"
+msgstr ""
+
+#: blocks/compare/render.php:93
+#: blocks/packages/render.php:114
+msgid "Not included"
+msgstr ""
+
+#: blocks/contact-sheet/render.php:26
+#: blocks/reel/render.php:26
+#: blocks/series/render.php:31
+msgid "Add frames in the block settings."
+msgstr ""
+
+#: blocks/contact-sheet/render.php:36
+msgid "Chosen"
+msgstr ""
+
+#: blocks/contact-sheet/render.php:37
+msgid "Maybe"
+msgstr ""
+
+#: blocks/contact-sheet/render.php:38
+msgid "Rejected"
+msgstr ""
+
+#. translators: %s: number of frames on the sheet.
+#: blocks/contact-sheet/render.php:119
+#, php-format
+msgid "%s frame on the sheet"
+msgid_plural "%s frames on the sheet"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/credits/render.php:32
+msgid "Add credit groups in the block settings."
+msgstr ""
+
+#: blocks/data-sheet/render.php:24
+msgid "Add specification rows in the block settings."
+msgstr ""
+
+#: blocks/departments/render.php:23
+msgid "Add departments in the block settings."
+msgstr ""
+
+#: blocks/departments/render.php:53
+msgid "Common reasons to visit"
+msgstr ""
+
+#: blocks/departments/render.php:60
+msgid "Learn more"
+msgstr ""
+
+#: blocks/doctors/render.php:24
+msgid "Add doctors in the block settings."
+msgstr ""
+
+#: blocks/doctors/render.php:65
+#: blocks/doctors/render.php:123
+msgid "Areas of focus"
+msgstr ""
+
+#: blocks/doctors/render.php:72
+#: blocks/doctors/render.php:154
+msgid "View profile"
+msgstr ""
+
+#: blocks/doctors/render.php:107
+#: assets/js/editor.js:431
+msgid "Clinic days"
+msgstr ""
+
+#: blocks/doctors/render.php:110
+#: assets/js/editor.js:432
+msgid "Languages"
+msgstr ""
+
+#: blocks/doctors/render.php:131
+msgid "Education and experience"
+msgstr ""
+
+#: blocks/drawings/render.php:34
+msgid "Add drawings (SVG) in the block settings."
+msgstr ""
+
+#: blocks/drawings/render.php:60
+#: assets/js/editor.js:944
+msgid "Drawings"
+msgstr ""
+
+#: blocks/editions/render.php:27
+msgid "Add prints in the block settings."
+msgstr ""
+
+#. translators: %s: title of the print.
+#: blocks/editions/render.php:39
+#, php-format
+msgid "Hello, I would like to ask about the print “%s”."
+msgstr ""
+
+#: blocks/editions/render.php:41
+msgid "Ask about this print"
+msgstr ""
+
+#. translators: %s: title of the print.
+#: blocks/editions/render.php:105
+#, php-format
+msgid "Sizes, editions and prices of “%s”"
+msgstr ""
+
+#: blocks/editions/render.php:110
+#: blocks/size-guide/render.php:37
+#: assets/js/editor.js:864
+#: assets/js/editor.js:873
+#: assets/js/editor.js:1079
+msgid "Size"
+msgstr ""
+
+#: blocks/editions/render.php:111
+msgid "Edition"
+msgstr ""
+
+#: blocks/editions/render.php:112
+#: assets/js/editor.js:362
+#: assets/js/editor.js:489
+#: assets/js/editor.js:516
+#: assets/js/editor.js:574
+msgid "Price"
+msgstr ""
+
+#: blocks/editions/render.php:113
+msgid "Available"
+msgstr ""
+
+#: blocks/events/render.php:46
+msgid "Add upcoming events in the block settings."
+msgstr ""
+
+#: blocks/events/render.php:52
+#: assets/js/editor.js:1045
+msgid "Seats available"
+msgstr ""
+
+#: blocks/events/render.php:53
+#: assets/js/editor.js:1045
+msgid "Last seats"
+msgstr ""
+
+#: blocks/events/render.php:54
+#: assets/js/editor.js:1045
+msgid "Sold out"
+msgstr ""
+
+#: blocks/events/render.php:100
+msgid "Past event"
+msgstr ""
+
+#: blocks/events/render.php:104
+msgid "Reserve a seat"
+msgstr ""
+
+#: blocks/facts/render.php:23
+msgid "Add facts in the block settings."
+msgstr ""
+
+#: blocks/feed-grid/render.php:27
+#: blocks/photo-diary/render.php:24
+msgid "Add photos in the block settings."
+msgstr ""
+
+#: blocks/feed-grid/render.php:34
+msgid "Photo feed"
+msgstr ""
+
+#: blocks/feed-grid/render.php:36
+#: assets/js/editor.js:1304
+#: assets/js/editor.js:1382
+msgid "Video"
+msgstr ""
+
+#: blocks/feed-grid/render.php:37
+#: assets/js/editor.js:1382
+msgid "Several photos"
+msgstr ""
+
+#: blocks/feed-grid/render.php:83
+msgid "Likes:"
+msgstr ""
+
+#: blocks/feed-grid/render.php:86
+msgid "Comments:"
+msgstr ""
+
+#: blocks/hero/render.php:63
+msgid "Key figures"
+msgstr ""
+
+#: blocks/hotspots/render.php:39
+msgid "Choose a photo and add points in the block settings."
+msgstr ""
+
+#: blocks/hours/render.php:28
+msgid "Add opening hours in the block settings."
+msgstr ""
+
+#: blocks/hours/render.php:35
+msgid "Opening hours"
+msgstr ""
+
+#: blocks/hours/render.php:81
+msgid "Write on WhatsApp"
+msgstr ""
+
+#: blocks/hours/render.php:81
+#: blocks/location/render.php:83
+#: blocks/request-form/render.php:85
+#: blocks/reservation/render.php:33
+#: blocks/reservation/render.php:80
+#: blocks/reservation/render.php:164
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: blocks/hse-stats/render.php:36
+msgid "Add indicators or a start date in the block settings."
+msgstr ""
+
+#: blocks/hse-stats/render.php:70
+msgid "days without a lost-time injury"
+msgstr ""
+
+#. translators: %s: date.
+#: blocks/hse-stats/render.php:74
+#, php-format
+msgid "Counted since %s, updated every day."
+msgstr ""
+
+#: blocks/hse-stats/render.php:101
+msgid "the previous period"
+msgstr ""
+
+#. translators: 1: signed percentage change, 2: previous period, e.g. 2024.
+#: blocks/hse-stats/render.php:103
+#, php-format
+msgid "%1$s against %2$s"
+msgstr ""
+
+#. translators: %s: target value.
+#: blocks/hse-stats/render.php:144
+#, php-format
+msgid "Target %s"
+msgstr ""
+
+#: blocks/integrations/render.php:25
+msgid "Add integrations in the block settings."
+msgstr ""
+
+#: blocks/integrations/render.php:46
+msgid "Filter by category"
+msgstr ""
+
+#: blocks/integrations/render.php:47
+#: blocks/project-grid/render.php:80
+#: blocks/stockists/render.php:50
+msgid "All"
+msgstr ""
+
+#: blocks/issue-covers/render.php:25
+msgid "Add issues in the block settings."
+msgstr ""
+
+#: blocks/issue-covers/render.php:32
+#: assets/js/editor.js:757
+msgid "Current issue"
+msgstr ""
+
+#: blocks/issue-toc/render.php:54
+msgid "Choose a tag or add stories in the block settings."
+msgstr ""
+
+#: blocks/issue-toc/render.php:59
+#: blocks/issue-toc/render.php:70
+msgid "In this issue"
+msgstr ""
+
+#: blocks/jobs/render.php:25
+msgid "Add positions in the block settings."
+msgstr ""
+
+#: blocks/jobs/render.php:64
+#: assets/js/editor.js:476
+msgid "Closed"
+msgstr ""
+
+#. translators: %s: closing date.
+#: blocks/jobs/render.php:67
+#, php-format
+msgid "Apply by %s"
+msgstr ""
+
+#: blocks/jobs/render.php:80
+msgid "What you will do"
+msgstr ""
+
+#: blocks/jobs/render.php:81
+msgid "What we look for"
+msgstr ""
+
+#: blocks/jobs/render.php:99
+msgid "Apply for this position"
+msgstr ""
+
+#: blocks/kinetic/render.php:22
+msgid "Write the heading and the changing words in the block settings."
+msgstr ""
+
+#: blocks/link-bio/render.php:26
+msgid "Add a name and links in the block settings."
+msgstr ""
+
+#: blocks/location/render.php:18
+msgid "Add the address in the block settings."
+msgstr ""
+
+#: blocks/location/render.php:73
+#: assets/js/editor.js:471
+#: assets/js/editor.js:474
+#: assets/js/editor.js:683
+#: assets/js/editor.js:1113
+msgid "Hours"
+msgstr ""
+
+#: blocks/location/render.php:76
+#: assets/js/editor.js:400
+#: assets/js/editor.js:681
+#: assets/js/editor.js:1012
+#: assets/js/editor.js:1114
+#: assets/js/editor.js:1166
+#: assets/js/editor.js:1237
+msgid "Phone"
+msgstr ""
+
+#: blocks/location/render.php:79
+#: assets/js/editor.js:401
+#: assets/js/editor.js:682
+#: assets/js/editor.js:1237
+#: assets/js/editor.js:1306
+msgid "Email"
+msgstr ""
+
+#: blocks/location/render.php:83
+msgid "Open in maps"
+msgstr ""
+
+#: blocks/logo-wall/render.php:32
+msgid "Add logos in the block settings."
+msgstr ""
+
+#: blocks/lookbook/render.php:28
+msgid "Add looks in the block settings."
+msgstr ""
+
+#: blocks/lookbook/render.php:35
+msgid "Lookbook"
+msgstr ""
+
+#: blocks/lookbook/render.php:37
+msgid "Shop the look"
+msgstr ""
+
+#: blocks/lookbook/render.php:48
+msgid "Previous look"
+msgstr ""
+
+#: blocks/lookbook/render.php:49
+msgid "Next look"
+msgstr ""
+
+#. translators: %s: look number, e.g. 04.
+#: blocks/lookbook/render.php:84
+#: blocks/lookbook/render.php:110
+#, php-format
+msgid "Look %s"
+msgstr ""
+
+#: blocks/marquee/render.php:17
+msgid "Add words in the block settings, one per line."
+msgstr ""
+
+#: blocks/materials/render.php:23
+msgid "Add materials in the block settings."
+msgstr ""
+
+#: blocks/materials/render.php:31
+#: assets/js/editor.js:964
+msgid "Origin"
+msgstr ""
+
+#: blocks/materials/render.php:32
+#: assets/js/editor.js:965
+msgid "Finish"
+msgstr ""
+
+#: blocks/materials/render.php:33
+#: assets/js/editor.js:966
+msgid "Used for"
+msgstr ""
+
+#: blocks/media-kit/render.php:33
+msgid "Add platforms and audience figures in the block settings."
+msgstr ""
+
+#: blocks/menu/render.php:26
+msgid "Add dishes in the block settings."
+msgstr ""
+
+#: blocks/menu/render.php:32
+msgid "Vegan"
+msgstr ""
+
+#: blocks/menu/render.php:33
+msgid "Vegetarian"
+msgstr ""
+
+#: blocks/menu/render.php:34
+msgid "Gluten-free"
+msgstr ""
+
+#: blocks/menu/render.php:35
+msgid "Spicy"
+msgstr ""
+
+#: blocks/menu/render.php:38
+msgid "Gluten"
+msgstr ""
+
+#: blocks/menu/render.php:39
+msgid "Crustaceans"
+msgstr ""
+
+#: blocks/menu/render.php:40
+msgid "Eggs"
+msgstr ""
+
+#: blocks/menu/render.php:41
+msgid "Fish"
+msgstr ""
+
+#: blocks/menu/render.php:42
+msgid "Peanuts"
+msgstr ""
+
+#: blocks/menu/render.php:43
+msgid "Soy"
+msgstr ""
+
+#: blocks/menu/render.php:44
+msgid "Milk"
+msgstr ""
+
+#: blocks/menu/render.php:45
+msgid "Tree nuts"
+msgstr ""
+
+#: blocks/menu/render.php:46
+msgid "Celery"
+msgstr ""
+
+#: blocks/menu/render.php:47
+msgid "Mustard"
+msgstr ""
+
+#: blocks/menu/render.php:48
+msgid "Sesame"
+msgstr ""
+
+#: blocks/menu/render.php:49
+msgid "Sulphites"
+msgstr ""
+
+#: blocks/menu/render.php:50
+msgid "Lupin"
+msgstr ""
+
+#: blocks/menu/render.php:51
+msgid "Molluscs"
+msgstr ""
+
+#: blocks/menu/render.php:161
+msgid "Chef’s signature:"
+msgstr ""
+
+#: blocks/menu/render.php:187
+msgid "Allergens:"
+msgstr ""
+
+#: blocks/menu/render.php:206
+msgid "Chef’s signature"
+msgstr ""
+
+#: blocks/menu/render.php:216
+msgid "Allergens"
+msgstr ""
+
+#: blocks/menu/render.php:260
+msgid "Menu"
+msgstr ""
+
+#: blocks/newsletter/render.php:18
+msgid "This form is a preview: no address was sent or stored. Connect it to your mailing service in the block settings."
+msgstr ""
+
+#: blocks/newsletter/render.php:38
+msgid "Email address"
+msgstr ""
+
+#: blocks/newsletter/render.php:41
+msgid "Subscribe"
+msgstr ""
+
+#: blocks/now-list/render.php:24
+msgid "Add what you are doing now in the block settings."
+msgstr ""
+
+#: blocks/now-list/render.php:39
+msgid "Last updated"
+msgstr ""
+
+#: blocks/offices/render.php:27
+msgid "Add offices in the block settings."
+msgstr ""
+
+#: blocks/offices/render.php:273
+msgid "(opens a map in a new tab)"
+msgstr ""
+
+#: blocks/packages/render.php:36
+msgid "Add packages in the block settings."
+msgstr ""
+
+#: blocks/packages/render.php:43
+msgid "What each package includes"
+msgstr ""
+
+#: blocks/packages/render.php:80
+#: assets/js/editor.js:498
+msgid "Examination or test"
+msgstr ""
+
+#: blocks/price-table/render.php:25
+#: blocks/pricing/render.php:24
+msgid "Add plans in the block settings."
+msgstr ""
+
+#: blocks/price-table/render.php:72
+msgid "Billing period"
+msgstr ""
+
+#: blocks/pricing/render.php:35
+msgid "Price set"
+msgstr ""
+
+#: blocks/process/render.php:24
+msgid "Add steps in the block settings."
+msgstr ""
+
+#: blocks/products/render.php:25
+msgid "Add products in the block settings."
+msgstr ""
+
+#: blocks/products/render.php:41
+#: assets/js/editor.js:511
+msgid "Products"
+msgstr ""
+
+#: blocks/products/render.php:101
+msgid "Available finishes"
+msgstr ""
+
+#: blocks/project-data/render.php:27
+msgid "Add figures and rows in the block settings."
+msgstr ""
+
+#: blocks/project-grid/render.php:27
+#: blocks/project-index/render.php:34
+msgid "Add projects in the block settings."
+msgstr ""
+
+#. translators: %d: number of projects shown.
+#. translators: %d: number of case studies shown.
+#: blocks/project-grid/render.php:97
+#: blocks/project-grid/render.php:122
+#: blocks/project-index/render.php:188
+#: blocks/project-index/render.php:191
+#: blocks/work-grid/render.php:95
+#: blocks/work-grid/render.php:98
+#, php-format
+msgid "%d project"
+msgid_plural "%d projects"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/project-grid/render.php:101
+msgid "Filter projects"
+msgstr ""
+
+#: blocks/project-grid/render.php:104
+#: assets/js/editor.js:334
+msgid "Sector"
+msgstr ""
+
+#: blocks/project-grid/render.php:105
+msgid "Country"
+msgstr ""
+
+#: blocks/project-grid/render.php:173
+msgid "No project matches this combination. Choose another sector or country."
+msgstr ""
+
+#: blocks/project-grid/render.php:173
+#: blocks/project-index/render.php:234
+msgid "Show all projects"
+msgstr ""
+
+#: blocks/project-index/render.php:64
+msgid "All projects"
+msgstr ""
+
+#: blocks/project-index/render.php:66
+#: assets/js/editor.js:931
+msgid "Completed"
+msgstr ""
+
+#: blocks/project-index/render.php:67
+#: assets/js/editor.js:931
+msgid "Under construction"
+msgstr ""
+
+#: blocks/project-index/render.php:68
+#: assets/js/editor.js:931
+msgid "In design"
+msgstr ""
+
+#: blocks/project-index/render.php:69
+#: assets/js/editor.js:931
+msgid "Competition"
+msgstr ""
+
+#: blocks/project-index/render.php:111
+msgid "Filter by typology"
+msgstr ""
+
+#: blocks/project-index/render.php:127
+#: blocks/series/render.php:106
+#: blocks/work-grid/render.php:63
+msgid "View"
+msgstr ""
+
+#: blocks/project-index/render.php:128
+msgid "Index"
+msgstr ""
+
+#: blocks/project-index/render.php:129
+msgid "Images"
+msgstr ""
+
+#: blocks/project-index/render.php:142
+#: assets/js/editor.js:607
+#: assets/js/editor.js:795
+#: assets/js/editor.js:814
+#: assets/js/editor.js:846
+#: assets/js/editor.js:907
+#: assets/js/editor.js:928
+#: assets/js/editor.js:1295
+msgid "Year"
+msgstr ""
+
+#: blocks/project-index/render.php:143
+#: assets/js/editor.js:910
+msgid "Project"
+msgstr ""
+
+#: blocks/project-index/render.php:144
+#: assets/js/editor.js:658
+#: assets/js/editor.js:929
+#: assets/js/editor.js:1331
+msgid "Location"
+msgstr ""
+
+#: blocks/project-index/render.php:145
+msgid "Typology"
+msgstr ""
+
+#: blocks/project-index/render.php:146
+#: assets/js/editor.js:797
+msgid "Status"
+msgstr ""
+
+#: blocks/project-index/render.php:147
+msgid "Area (m²)"
+msgstr ""
+
+#: blocks/project-index/render.php:234
+msgid "No project of this typology yet."
+msgstr ""
+
+#: blocks/promo-codes/render.php:25
+msgid "Add discount codes in the block settings."
+msgstr ""
+
+#: blocks/promo-codes/render.php:33
+msgid "Copy"
+msgstr ""
+
+#: blocks/promo-codes/render.php:35
+msgid "Copied"
+msgstr ""
+
+#: blocks/promo-codes/render.php:74
+msgid "Code:"
+msgstr ""
+
+#. translators: %s: discount code.
+#: blocks/promo-codes/render.php:82
+#, php-format
+msgid "the code %s"
+msgstr ""
+
+#: blocks/promo-codes/render.php:93
+msgid "Go to the shop"
+msgstr ""
+
+#: blocks/reading-list/render.php:24
+msgid "Add books in the block settings."
+msgstr ""
+
+#: blocks/reading-list/render.php:33
+#: assets/js/editor.js:797
+msgid "Reading now"
+msgstr ""
+
+#: blocks/reading-list/render.php:34
+#: assets/js/editor.js:797
+msgid "Read"
+msgstr ""
+
+#: blocks/reading-list/render.php:35
+#: assets/js/editor.js:797
+msgid "Up next"
+msgstr ""
+
+#: blocks/reading-list/render.php:36
+#: assets/js/editor.js:797
+msgid "Set aside"
+msgstr ""
+
+#: blocks/reading-list/render.php:37
+#: assets/js/editor.js:797
+msgid "Rereading"
+msgstr ""
+
+#: blocks/reading-list/render.php:40
+#: assets/js/editor.js:796
+msgid "Book"
+msgstr ""
+
+#: blocks/reading-list/render.php:41
+#: assets/js/editor.js:796
+msgid "Record"
+msgstr ""
+
+#: blocks/reading-list/render.php:42
+#: assets/js/editor.js:796
+msgid "Podcast"
+msgstr ""
+
+#. translators: %d: rating out of five.
+#: blocks/reading-list/render.php:101
+#, php-format
+msgid "%d out of 5"
+msgstr ""
+
+#: blocks/reels/render.php:27
+msgid "Add videos and poster images in the block settings."
+msgstr ""
+
+#: blocks/reels/render.php:36
+msgid "Short videos"
+msgstr ""
+
+#. translators: %s: video title.
+#: blocks/reels/render.php:88
+#, php-format
+msgid "Watch: %s"
+msgstr ""
+
+#. translators: %s: video title.
+#: blocks/reels/render.php:88
+#, php-format
+msgid "Open: %s"
+msgstr ""
+
+#. translators: %s: video title.
+#: blocks/reels/render.php:100
+#: includes/class-plugin.php:113
+#, php-format
+msgid "Play: %s"
+msgstr ""
+
+#: blocks/reels/render.php:106
+msgid "Length:"
+msgstr ""
+
+#: blocks/request-form/render.php:27
+msgid "Add fields and a WhatsApp number or an email address in the block settings."
+msgstr ""
+
+#: blocks/request-form/render.php:36
+msgid "Write the message on WhatsApp"
+msgstr ""
+
+#: blocks/request-form/render.php:36
+msgid "Write the email"
+msgstr ""
+
+#: blocks/request-form/render.php:90
+msgid "Nothing is stored on this site: the button opens WhatsApp with your answers written out, and you decide whether to send it."
+msgstr ""
+
+#: blocks/request-form/render.php:90
+msgid "Nothing is stored on this site: the button opens your email app with your answers written out, and you decide whether to send it."
+msgstr ""
+
+#: blocks/reservation/render.php:23
+msgid "Add a phone number, a WhatsApp number or a booking page in the block settings."
+msgstr ""
+
+#: blocks/reservation/render.php:32
+msgid "Book a table"
+msgstr ""
+
+#: blocks/reservation/render.php:64
+#: blocks/reservation/render.php:80
+msgid "WhatsApp"
+msgstr ""
+
+#: blocks/reservation/render.php:75
+msgid "Reservations"
+msgstr ""
+
+#: blocks/reservation/render.php:83
+msgid "Call"
+msgstr ""
+
+#: blocks/reservation/render.php:124
+msgid "Date"
+msgstr ""
+
+#: blocks/reservation/render.php:129
+msgid "Time"
+msgstr ""
+
+#: blocks/reservation/render.php:138
+msgid "Guests"
+msgstr ""
+
+#. translators: %d: largest party size in the list.
+#: blocks/reservation/render.php:143
+#, php-format
+msgid "More than %d"
+msgstr ""
+
+#: blocks/reservation/render.php:148
+msgid "Occasion"
+msgstr ""
+
+#: blocks/reservation/render.php:157
+msgid "Requests (allergies, a high chair, a table by the fire)"
+msgstr ""
+
+#: blocks/reservation/render.php:164
+msgid "Send the request on WhatsApp"
+msgstr ""
+
+#: blocks/reservation/render.php:170
+msgid "Nothing is stored on this site: the button opens WhatsApp with your request written out, and you decide whether to send it."
+msgstr ""
+
+#: blocks/series/render.php:38
+#: assets/js/editor.js:1294
+msgid "Series"
+msgstr ""
+
+#. translators: %s: number of frames in the series.
+#: blocks/series/render.php:98
+#, php-format
+msgid "%s frame"
+msgid_plural "%s frames"
+msgstr[0] ""
+msgstr[1] ""
+
+#: blocks/series/render.php:107
+#: assets/js/editor.js:1249
+msgid "Sequence"
+msgstr ""
+
+#: blocks/series/render.php:108
+#: includes/class-plugin.php:108
+#: assets/js/editor.js:1249
+msgid "Contact sheet"
+msgstr ""
+
+#: blocks/series/render.php:112
+msgid "Full screen"
+msgstr ""
+
+#. translators: 1: frame number, 2: number of frames.
+#: blocks/series/render.php:144
+#, php-format
+msgid "Open frame %1$s of %2$s"
+msgstr ""
+
+#: blocks/sidenote/render.php:15
+msgid "Write the note in the block settings."
+msgstr ""
+
+#: blocks/sidenote/render.php:25
+#: assets/js/editor.js:404
+#: assets/js/editor.js:469
+#: assets/js/editor.js:475
+#: assets/js/editor.js:684
+#: assets/js/editor.js:727
+#: assets/js/editor.js:974
+#: assets/js/editor.js:1021
+#: assets/js/editor.js:1091
+#: assets/js/editor.js:1233
+#: assets/js/editor.js:1276
+#: assets/js/editor.js:1298
+#: assets/js/editor.js:1426
+msgid "Note"
+msgstr ""
+
+#: blocks/size-guide/render.php:31
+msgid "Add sizes in the block settings."
+msgstr ""
+
+#: blocks/size-guide/render.php:77
+msgid "All measurements in centimetres (1 inch = 2.54 cm)."
+msgstr ""
+
+#: blocks/size-guide/render.php:79
+msgid "Units"
+msgstr ""
+
+#: blocks/size-guide/render.php:80
+msgid "cm"
+msgstr ""
+
+#: blocks/size-guide/render.php:81
+msgid "inch"
+msgstr ""
+
+#: blocks/size-guide/render.php:85
+msgid "Size guide"
+msgstr ""
+
+#: blocks/spec-sheet/render.php:215
+msgid "Front"
+msgstr ""
+
+#: blocks/spec-sheet/render.php:222
+msgid "Plan"
+msgstr ""
+
+#: blocks/spec-sheet/render.php:227
+msgid "Side"
+msgstr ""
+
+#. translators: 1: width, 2: depth, 3: height.
+#: blocks/spec-sheet/render.php:231
+#, php-format
+msgid "Measured drawing: width %1$s, depth %2$s, height %3$s."
+msgstr ""
+
+#. translators: %s: seat height.
+#: blocks/spec-sheet/render.php:234
+#, php-format
+msgid "Seat height %s."
+msgstr ""
+
+#: blocks/spec-sheet/render.php:242
+#: blocks/spec-sheet/render.php:246
+msgid "Dimensions"
+msgstr ""
+
+#. translators: 1: diameter, 2: height.
+#: blocks/spec-sheet/render.php:251
+#, php-format
+msgid "Diameter %1$s · height %2$s"
+msgstr ""
+
+#. translators: 1: width, 2: depth, 3: height.
+#: blocks/spec-sheet/render.php:254
+#, php-format
+msgid "W %1$s · D %2$s · H %3$s"
+msgstr ""
+
+#. translators: %s: seat height.
+#: blocks/spec-sheet/render.php:258
+#, php-format
+msgid "seat %s"
+msgstr ""
+
+#: blocks/stats/render.php:24
+msgid "Add figures in the block settings."
+msgstr ""
+
+#: blocks/status/render.php:24
+#: assets/js/editor.js:1194
+msgid "All systems operational"
+msgstr ""
+
+#: blocks/status/render.php:25
+#: assets/js/editor.js:1194
+msgid "Partial disruption"
+msgstr ""
+
+#: blocks/status/render.php:26
+#: assets/js/editor.js:1194
+msgid "Service outage"
+msgstr ""
+
+#: blocks/status/render.php:27
+#: assets/js/editor.js:1194
+msgid "Scheduled maintenance"
+msgstr ""
+
+#. translators: 1: number of days, 2: days with a disruption, 3: days with an outage.
+#: blocks/status/render.php:89
+#, php-format
+msgid "Last %1$d days: %2$d with a partial disruption, %3$d with an outage."
+msgstr ""
+
+#: blocks/stockists/render.php:25
+msgid "Add shops in the block settings."
+msgstr ""
+
+#: blocks/stockists/render.php:33
+msgid "Other"
+msgstr ""
+
+#: blocks/stockists/render.php:37
+#: assets/js/editor.js:1109
+msgid "Own showroom"
+msgstr ""
+
+#: blocks/stockists/render.php:38
+#: assets/js/editor.js:1109
+msgid "Stockist"
+msgstr ""
+
+#: blocks/stockists/render.php:39
+#: assets/js/editor.js:1109
+msgid "By appointment"
+msgstr ""
+
+#: blocks/stockists/render.php:40
+#: assets/js/editor.js:1109
+msgid "Online"
+msgstr ""
+
+#: blocks/stockists/render.php:43
+msgid "Map"
+msgstr ""
+
+#: blocks/stockists/render.php:49
+msgid "Filter by city"
+msgstr ""
+
+#: blocks/story-grid/render.php:44
+msgid "No published stories match these settings yet."
+msgstr ""
+
+#: blocks/swatches/render.php:30
+msgid "Add finishes in the block settings."
+msgstr ""
+
+#: blocks/swatches/render.php:43
+msgid "Finishes"
+msgstr ""
+
+#: blocks/tabs/render.php:25
+msgid "Add tabs in the block settings."
+msgstr ""
+
+#: blocks/team/render.php:23
+msgid "Add people in the block settings."
+msgstr ""
+
+#: blocks/team/render.php:55
+msgid "Profile"
+msgstr ""
+
+#: blocks/testimonials/render.php:24
+msgid "Add quotes in the block settings."
+msgstr ""
+
+#: blocks/testimonials/render.php:33
+msgid "Client quotes"
+msgstr ""
+
+#: blocks/tour/render.php:26
+msgid "Add screens in the block settings."
+msgstr ""
+
+#: blocks/trace/render.php:26
+msgid "Add the stages in the block settings."
+msgstr ""
+
+#: blocks/trace/render.php:75
+msgid "The next step is in the same place"
+msgstr ""
+
+#. translators: 1: distance, 2: unit (km).
+#: blocks/trace/render.php:78
+#, php-format
+msgid "+%1$s %2$s to the next step"
+msgstr ""
+
+#: blocks/trace/render.php:90
+msgid "Distance travelled"
+msgstr ""
+
+#: blocks/work-grid/render.php:62
+msgid "All work"
+msgstr ""
+
+#: blocks/work-grid/render.php:82
+msgid "Filter by discipline"
+msgstr ""
+
+#: blocks/work-grid/render.php:174
+msgid "No project in this discipline yet."
+msgstr ""
+
+#: blocks/work-grid/render.php:174
+msgid "Show all work"
+msgstr ""
+
+#: blocks/year-archive/render.php:39
+msgid "No published posts yet."
+msgstr ""
+
+#: blocks/year-archive/render.php:52
+msgid "Milestone"
+msgstr ""
+
+#: blocks/year-archive/render.php:58
+msgid "Years"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: blocks/year-archive/render.php:75
+#, php-format
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-avatars.php:93
+#: assets/js/editor.js:1328
+msgid "Profile photo"
+msgstr ""
+
+#: includes/class-avatars.php:96
+msgid "Media library image ID"
+msgstr ""
+
+#: includes/class-avatars.php:104
+msgid "Shown instead of an external avatar in author bios and structured data. Leave empty to use the default avatar."
+msgstr ""
+
+#: includes/class-plugin.php:90
+msgid "Previous"
+msgstr ""
+
+#: includes/class-plugin.php:91
+msgid "Next"
+msgstr ""
+
+#: includes/class-plugin.php:92
+msgid "slide"
+msgstr ""
+
+#: includes/class-plugin.php:93
+msgid "Today"
+msgstr ""
+
+#: includes/class-plugin.php:94
+msgid "Pause the reel"
+msgstr ""
+
+#: includes/class-plugin.php:95
+msgid "Play the reel"
+msgstr ""
+
+#: includes/class-plugin.php:96
+msgid "Pause"
+msgstr ""
+
+#: includes/class-plugin.php:97
+msgid "Play"
+msgstr ""
+
+#. translators: %s: closing time, e.g. 00:00.
+#: includes/class-plugin.php:99
+#, php-format
+msgid "Open now · closes at %s"
+msgstr ""
+
+#. translators: 1: day (today, tomorrow or a weekday), 2: opening time.
+#: includes/class-plugin.php:101
+#, php-format
+msgid "Closed now · opens %1$s at %2$s"
+msgstr ""
+
+#: includes/class-plugin.php:102
+msgid "today"
+msgstr ""
+
+#: includes/class-plugin.php:103
+msgid "tomorrow"
+msgstr ""
+
+#: includes/class-plugin.php:104
+msgid "Image viewer"
+msgstr ""
+
+#: includes/class-plugin.php:105
+msgid "Close"
+msgstr ""
+
+#: includes/class-plugin.php:106
+msgid "Previous frame"
+msgstr ""
+
+#: includes/class-plugin.php:107
+msgid "Next frame"
+msgstr ""
+
+#. translators: 1: frame number, 2: number of frames.
+#: includes/class-plugin.php:110
+#, php-format
+msgid "Frame %1$s of %2$s"
+msgstr ""
+
+#: includes/class-plugin.php:111
+msgid "← → previous and next · G contact sheet · Esc close"
+msgstr ""
+
+#. translators: %s: video title.
+#: includes/class-plugin.php:115
+#, php-format
+msgid "Pause: %s"
+msgstr ""
+
+#: includes/class-plugin.php:116
+#: assets/js/editor.js:324
+#: assets/js/editor.js:1303
+#: assets/js/editor.js:1468
+msgid "Photo"
+msgstr ""
+
+#: includes/class-plugin.php:117
+msgid "Select the code and copy it"
+msgstr ""
+
+#. translators: %d: reading time in minutes.
+#: includes/helpers.php:340
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/editor.js:44
+msgid "Replace image"
+msgstr ""
+
+#: assets/js/editor.js:44
+msgid "Choose image"
+msgstr ""
+
+#: assets/js/editor.js:50
+#: assets/js/editor.js:78
+#: assets/js/editor.js:183
+msgid "Remove"
+msgstr ""
+
+#: assets/js/editor.js:72
+msgid "Replace video"
+msgstr ""
+
+#: assets/js/editor.js:72
+msgid "Choose video"
+msgstr ""
+
+#. translators: %d: item number.
+#: assets/js/editor.js:165
+#, js-format
+msgid "Item %d"
+msgstr ""
+
+#: assets/js/editor.js:175
+msgid "Move up"
+msgstr ""
+
+#: assets/js/editor.js:178
+msgid "Move down"
+msgstr ""
+
+#: assets/js/editor.js:188
+msgid "Add item"
+msgstr ""
+
+#: assets/js/editor.js:234
+msgid "Settings"
+msgstr ""
+
+#: assets/js/editor.js:266
+msgid "Title"
+msgstr ""
+
+#: assets/js/editor.js:267
+#: assets/js/editor.js:1237
+msgid "Text"
+msgstr ""
+
+#: assets/js/editor.js:268
+msgid "Image"
+msgstr ""
+
+#: assets/js/editor.js:269
+msgid "Link URL"
+msgstr ""
+
+#: assets/js/editor.js:270
+msgid "Link text"
+msgstr ""
+
+#: assets/js/editor.js:276
+msgid "Label above the logos"
+msgstr ""
+
+#: assets/js/editor.js:277
+#: assets/js/editor.js:329
+#: assets/js/editor.js:418
+#: assets/js/editor.js:506
+#: assets/js/editor.js:617
+#: assets/js/editor.js:692
+#: assets/js/editor.js:732
+#: assets/js/editor.js:777
+#: assets/js/editor.js:788
+#: assets/js/editor.js:821
+#: assets/js/editor.js:835
+#: assets/js/editor.js:1007
+#: assets/js/editor.js:1026
+#: assets/js/editor.js:1053
+#: assets/js/editor.js:1088
+#: assets/js/editor.js:1159
+#: assets/js/editor.js:1196
+#: assets/js/editor.js:1247
+#: assets/js/editor.js:1282
+#: assets/js/editor.js:1357
+#: assets/js/editor.js:1485
+msgid "Layout"
+msgstr ""
+
+#: assets/js/editor.js:277
+msgid "Marquee"
+msgstr ""
+
+#: assets/js/editor.js:277
+#: assets/js/editor.js:329
+#: assets/js/editor.js:506
+#: assets/js/editor.js:732
+#: assets/js/editor.js:1357
+msgid "Grid"
+msgstr ""
+
+#: assets/js/editor.js:278
+#: assets/js/editor.js:289
+#: assets/js/editor.js:317
+#: assets/js/editor.js:635
+#: assets/js/editor.js:770
+#: assets/js/editor.js:1410
+msgid "Tone"
+msgstr ""
+
+#: assets/js/editor.js:278
+msgid "Muted"
+msgstr ""
+
+#: assets/js/editor.js:278
+msgid "Full contrast"
+msgstr ""
+
+#: assets/js/editor.js:279
+#: assets/js/editor.js:876
+msgid "Seconds per loop"
+msgstr ""
+
+#: assets/js/editor.js:281
+msgid "Logos"
+msgstr ""
+
+#: assets/js/editor.js:281
+msgid "Add logo"
+msgstr ""
+
+#: assets/js/editor.js:282
+msgid "Company name (used as accessible label)"
+msgstr ""
+
+#: assets/js/editor.js:283
+msgid "SVG code"
+msgstr ""
+
+#: assets/js/editor.js:283
+#: assets/js/editor.js:913
+#: assets/js/editor.js:1219
+msgid "Paste an SVG that uses currentColor. Scripts and external references are removed."
+msgstr ""
+
+#: assets/js/editor.js:289
+#: assets/js/editor.js:317
+#: assets/js/editor.js:635
+#: assets/js/editor.js:770
+#: assets/js/editor.js:1410
+msgid "On light background"
+msgstr ""
+
+#: assets/js/editor.js:289
+#: assets/js/editor.js:317
+#: assets/js/editor.js:635
+#: assets/js/editor.js:770
+#: assets/js/editor.js:1410
+msgid "On dark background"
+msgstr ""
+
+#: assets/js/editor.js:290
+#: assets/js/editor.js:374
+#: assets/js/editor.js:387
+#: assets/js/editor.js:442
+#: assets/js/editor.js:507
+#: assets/js/editor.js:595
+#: assets/js/editor.js:747
+#: assets/js/editor.js:789
+#: assets/js/editor.js:822
+#: assets/js/editor.js:894
+#: assets/js/editor.js:958
+#: assets/js/editor.js:981
+#: assets/js/editor.js:1374
+msgid "Columns"
+msgstr ""
+
+#: assets/js/editor.js:292
+msgid "Figures"
+msgstr ""
+
+#: assets/js/editor.js:292
+#: assets/js/editor.js:1503
+msgid "Add figure"
+msgstr ""
+
+#: assets/js/editor.js:293
+#: assets/js/editor.js:1237
+msgid "Number"
+msgstr ""
+
+#: assets/js/editor.js:294
+#: assets/js/editor.js:640
+msgid "Decimals"
+msgstr ""
+
+#: assets/js/editor.js:295
+msgid "Before the number (e.g. %)"
+msgstr ""
+
+#: assets/js/editor.js:296
+msgid "After the number (e.g. +, pts)"
+msgstr ""
+
+#: assets/js/editor.js:297
+#: assets/js/editor.js:559
+#: assets/js/editor.js:588
+#: assets/js/editor.js:638
+#: assets/js/editor.js:1236
+#: assets/js/editor.js:1340
+#: assets/js/editor.js:1505
+msgid "Label"
+msgstr ""
+
+#: assets/js/editor.js:298
+msgid "Context / source"
+msgstr ""
+
+#: assets/js/editor.js:303
+#: assets/js/editor.js:1158
+msgid "Accessible name of the tab list"
+msgstr ""
+
+#: assets/js/editor.js:305
+msgid "Tabs"
+msgstr ""
+
+#: assets/js/editor.js:305
+msgid "Add tab"
+msgstr ""
+
+#: assets/js/editor.js:306
+#: assets/js/editor.js:1162
+msgid "Tab label"
+msgstr ""
+
+#: assets/js/editor.js:309
+#: assets/js/editor.js:1165
+msgid "Points (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:319
+msgid "Quotes"
+msgstr ""
+
+#: assets/js/editor.js:319
+msgid "Add quote"
+msgstr ""
+
+#: assets/js/editor.js:320
+msgid "Quote"
+msgstr ""
+
+#: assets/js/editor.js:321
+#: assets/js/editor.js:359
+#: assets/js/editor.js:377
+#: assets/js/editor.js:425
+#: assets/js/editor.js:486
+#: assets/js/editor.js:531
+#: assets/js/editor.js:678
+#: assets/js/editor.js:1108
+#: assets/js/editor.js:1128
+#: assets/js/editor.js:1203
+#: assets/js/editor.js:1215
+#: assets/js/editor.js:1329
+msgid "Name"
+msgstr ""
+
+#: assets/js/editor.js:322
+#: assets/js/editor.js:378
+#: assets/js/editor.js:739
+msgid "Role"
+msgstr ""
+
+#: assets/js/editor.js:323
+msgid "Company"
+msgstr ""
+
+#: assets/js/editor.js:329
+msgid "Large list"
+msgstr ""
+
+#: assets/js/editor.js:331
+msgid "Case studies"
+msgstr ""
+
+#: assets/js/editor.js:331
+msgid "Add case study"
+msgstr ""
+
+#: assets/js/editor.js:333
+#: assets/js/editor.js:603
+#: assets/js/editor.js:845
+msgid "Client"
+msgstr ""
+
+#: assets/js/editor.js:335
+msgid "Headline result (e.g. +4.4 pts)"
+msgstr ""
+
+#: assets/js/editor.js:336
+#: assets/js/editor.js:850
+msgid "What the result measures"
+msgstr ""
+
+#: assets/js/editor.js:344
+msgid "Style"
+msgstr ""
+
+#: assets/js/editor.js:344
+msgid "Numbered steps"
+msgstr ""
+
+#: assets/js/editor.js:344
+msgid "Timeline (label = year)"
+msgstr ""
+
+#: assets/js/editor.js:346
+msgid "Steps"
+msgstr ""
+
+#: assets/js/editor.js:346
+msgid "Add step"
+msgstr ""
+
+#: assets/js/editor.js:347
+msgid "Label (duration or year)"
+msgstr ""
+
+#: assets/js/editor.js:354
+msgid "Show a switch between two price sets"
+msgstr ""
+
+#: assets/js/editor.js:355
+msgid "First set label"
+msgstr ""
+
+#: assets/js/editor.js:356
+msgid "Second set label"
+msgstr ""
+
+#: assets/js/editor.js:358
+#: assets/js/editor.js:1127
+msgid "Plans"
+msgstr ""
+
+#: assets/js/editor.js:358
+#: assets/js/editor.js:1127
+msgid "Add plan"
+msgstr ""
+
+#: assets/js/editor.js:360
+#: assets/js/editor.js:487
+#: assets/js/editor.js:517
+msgid "Badge"
+msgstr ""
+
+#: assets/js/editor.js:361
+#: assets/js/editor.js:488
+#: assets/js/editor.js:535
+#: assets/js/editor.js:996
+msgid "Description"
+msgstr ""
+
+#: assets/js/editor.js:363
+msgid "Price note (period, terms)"
+msgstr ""
+
+#: assets/js/editor.js:364
+msgid "Price (second set)"
+msgstr ""
+
+#: assets/js/editor.js:365
+msgid "Price note (second set)"
+msgstr ""
+
+#: assets/js/editor.js:366
+msgid "Included (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:367
+#: assets/js/editor.js:492
+#: assets/js/editor.js:666
+#: assets/js/editor.js:766
+#: assets/js/editor.js:1138
+#: assets/js/editor.js:1231
+#: assets/js/editor.js:1287
+#: assets/js/editor.js:1376
+msgid "Button text"
+msgstr ""
+
+#: assets/js/editor.js:368
+#: assets/js/editor.js:493
+msgid "Button URL"
+msgstr ""
+
+#: assets/js/editor.js:369
+#: assets/js/editor.js:1140
+msgid "Highlight this plan"
+msgstr ""
+
+#: assets/js/editor.js:376
+msgid "People"
+msgstr ""
+
+#: assets/js/editor.js:376
+msgid "Add person"
+msgstr ""
+
+#: assets/js/editor.js:379
+#: assets/js/editor.js:428
+#: assets/js/editor.js:1332
+msgid "Short bio"
+msgstr ""
+
+#: assets/js/editor.js:380
+#: assets/js/editor.js:427
+msgid "Portrait"
+msgstr ""
+
+#: assets/js/editor.js:381
+#: assets/js/editor.js:434
+msgid "Profile URL"
+msgstr ""
+
+#: assets/js/editor.js:389
+msgid "Facts"
+msgstr ""
+
+#: assets/js/editor.js:389
+msgid "Add fact"
+msgstr ""
+
+#: assets/js/editor.js:390
+msgid "Term"
+msgstr ""
+
+#: assets/js/editor.js:391
+#: assets/js/editor.js:560
+#: assets/js/editor.js:589
+#: assets/js/editor.js:1504
+msgid "Value"
+msgstr ""
+
+#: assets/js/editor.js:397
+msgid "Label next to the map pin"
+msgstr ""
+
+#: assets/js/editor.js:398
+#: assets/js/editor.js:680
+msgid "Address (one line per row)"
+msgstr ""
+
+#: assets/js/editor.js:399
+msgid "Hours (one line per row)"
+msgstr ""
+
+#: assets/js/editor.js:402
+msgid "Map link (opens in a new tab)"
+msgstr ""
+
+#: assets/js/editor.js:403
+#: assets/js/editor.js:1105
+msgid "Map link text"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Shape"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Contour lines"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Wave"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Slant"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Soft arc"
+msgstr ""
+
+#: assets/js/editor.js:409
+msgid "Dovetail joint"
+msgstr ""
+
+#: assets/js/editor.js:410
+msgid "Colour above"
+msgstr ""
+
+#: assets/js/editor.js:411
+msgid "Colour below"
+msgstr ""
+
+#: assets/js/editor.js:412
+msgid "Height (px)"
+msgstr ""
+
+#: assets/js/editor.js:413
+msgid "Flip horizontally"
+msgstr ""
+
+#: assets/js/editor.js:418
+#: assets/js/editor.js:777
+msgid "Cards"
+msgstr ""
+
+#: assets/js/editor.js:418
+msgid "Full profiles"
+msgstr ""
+
+#: assets/js/editor.js:419
+msgid "Columns (cards)"
+msgstr ""
+
+#: assets/js/editor.js:420
+msgid "Appointment button text (profiles)"
+msgstr ""
+
+#: assets/js/editor.js:421
+msgid "Appointment link (tel:, WhatsApp or a page)"
+msgstr ""
+
+#: assets/js/editor.js:423
+msgid "Doctors"
+msgstr ""
+
+#: assets/js/editor.js:423
+msgid "Add doctor"
+msgstr ""
+
+#: assets/js/editor.js:424
+msgid "Title (e.g. Assoc. Prof. Dr.)"
+msgstr ""
+
+#: assets/js/editor.js:426
+msgid "Specialty"
+msgstr ""
+
+#: assets/js/editor.js:429
+msgid "Areas of focus (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:430
+msgid "Education and experience (one per line, \"Year · Text\")"
+msgstr ""
+
+#: assets/js/editor.js:433
+msgid "Profile anchor (for links to #name)"
+msgstr ""
+
+#: assets/js/editor.js:436
+msgid "Own appointment button text"
+msgstr ""
+
+#: assets/js/editor.js:437
+msgid "Own appointment link"
+msgstr ""
+
+#: assets/js/editor.js:444
+msgid "Departments"
+msgstr ""
+
+#: assets/js/editor.js:444
+msgid "Add department"
+msgstr ""
+
+#: assets/js/editor.js:445
+#: assets/js/editor.js:1343
+#: assets/js/editor.js:1350
+#: assets/js/editor.js:1417
+msgid "Icon"
+msgstr ""
+
+#: assets/js/editor.js:446
+#: assets/js/editor.js:1274
+#: assets/js/editor.js:1322
+msgid "None"
+msgstr ""
+
+#: assets/js/editor.js:447
+#: assets/js/editor.js:1319
+msgid "Heart"
+msgstr ""
+
+#: assets/js/editor.js:448
+msgid "Stethoscope"
+msgstr ""
+
+#: assets/js/editor.js:449
+msgid "Movement"
+msgstr ""
+
+#: assets/js/editor.js:450
+msgid "Skin check"
+msgstr ""
+
+#: assets/js/editor.js:451
+msgid "Leaf"
+msgstr ""
+
+#: assets/js/editor.js:452
+msgid "Check-up"
+msgstr ""
+
+#: assets/js/editor.js:453
+msgid "Laboratory"
+msgstr ""
+
+#: assets/js/editor.js:454
+msgid "Calendar"
+msgstr ""
+
+#: assets/js/editor.js:457
+#: assets/js/editor.js:662
+#: assets/js/editor.js:1188
+msgid "Summary"
+msgstr ""
+
+#: assets/js/editor.js:458
+msgid "Common reasons to visit (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:466
+msgid "Appointment phone"
+msgstr ""
+
+#: assets/js/editor.js:467
+#: assets/js/editor.js:1013
+msgid "WhatsApp number"
+msgstr ""
+
+#: assets/js/editor.js:468
+#: assets/js/editor.js:1014
+msgid "Pre-filled WhatsApp message"
+msgstr ""
+
+#: assets/js/editor.js:471
+#: assets/js/editor.js:496
+#: assets/js/editor.js:558
+#: assets/js/editor.js:586
+#: assets/js/editor.js:1149
+msgid "Add row"
+msgstr ""
+
+#: assets/js/editor.js:472
+msgid "Days as shown (e.g. Monday to Friday)"
+msgstr ""
+
+#: assets/js/editor.js:473
+msgid "Day numbers for the \"today\" mark (1 = Monday, 7 = Sunday; comma separated)"
+msgstr ""
+
+#: assets/js/editor.js:481
+#: assets/js/editor.js:922
+#: assets/js/editor.js:1147
+msgid "Table caption"
+msgstr ""
+
+#: assets/js/editor.js:482
+#: assets/js/editor.js:556
+#: assets/js/editor.js:584
+msgid "Note under the table"
+msgstr ""
+
+#: assets/js/editor.js:485
+msgid "Packages"
+msgstr ""
+
+#: assets/js/editor.js:485
+msgid "Add package"
+msgstr ""
+
+#: assets/js/editor.js:490
+msgid "Price note (e.g. VAT included)"
+msgstr ""
+
+#: assets/js/editor.js:491
+msgid "Duration"
+msgstr ""
+
+#: assets/js/editor.js:494
+msgid "Highlight this package"
+msgstr ""
+
+#: assets/js/editor.js:496
+msgid "Comparison rows"
+msgstr ""
+
+#: assets/js/editor.js:496
+msgid "One value per package, separated by |. Use yes or no for a tick or a dash; any other text is shown as it is."
+msgstr ""
+
+#: assets/js/editor.js:497
+msgid "Group heading"
+msgstr ""
+
+#: assets/js/editor.js:499
+#: assets/js/editor.js:1152
+msgid "Short explanation"
+msgstr ""
+
+#: assets/js/editor.js:500
+msgid "Values (e.g. yes|yes|no)"
+msgstr ""
+
+#: assets/js/editor.js:506
+msgid "Horizontal rail (lookbook)"
+msgstr ""
+
+#: assets/js/editor.js:508
+msgid "Heading level of product names"
+msgstr ""
+
+#: assets/js/editor.js:509
+msgid "Accessible name of the rail"
+msgstr ""
+
+#: assets/js/editor.js:511
+msgid "Add product"
+msgstr ""
+
+#: assets/js/editor.js:512
+msgid "Product name"
+msgstr ""
+
+#: assets/js/editor.js:513
+msgid "Collection"
+msgstr ""
+
+#: assets/js/editor.js:514
+msgid "Material line"
+msgstr ""
+
+#: assets/js/editor.js:515
+msgid "Before the price (e.g. from)"
+msgstr ""
+
+#: assets/js/editor.js:518
+msgid "Main photo"
+msgstr ""
+
+#: assets/js/editor.js:519
+msgid "Second photo (shown on hover and focus)"
+msgstr ""
+
+#: assets/js/editor.js:520
+msgid "Finishes (one per line: Name|#hex)"
+msgstr ""
+
+#: assets/js/editor.js:526
+msgid "Group label"
+msgstr ""
+
+#: assets/js/editor.js:527
+msgid "Swatch size"
+msgstr ""
+
+#: assets/js/editor.js:527
+msgid "Small"
+msgstr ""
+
+#: assets/js/editor.js:527
+#: assets/js/editor.js:873
+#: assets/js/editor.js:1489
+msgid "Medium"
+msgstr ""
+
+#: assets/js/editor.js:527
+#: assets/js/editor.js:864
+#: assets/js/editor.js:873
+msgid "Large"
+msgstr ""
+
+#: assets/js/editor.js:528
+msgid "Note under the swatches"
+msgstr ""
+
+#: assets/js/editor.js:530
+msgid "Swatches"
+msgstr ""
+
+#: assets/js/editor.js:530
+msgid "Add swatch"
+msgstr ""
+
+#: assets/js/editor.js:532
+msgid "Short tag (e.g. price difference)"
+msgstr ""
+
+#: assets/js/editor.js:533
+msgid "Colour (#hex, used when there is no photo)"
+msgstr ""
+
+#: assets/js/editor.js:534
+#: assets/js/editor.js:963
+msgid "Sample photo"
+msgstr ""
+
+#: assets/js/editor.js:541
+msgid "Drawing"
+msgstr ""
+
+#: assets/js/editor.js:542
+msgid "Table"
+msgstr ""
+
+#: assets/js/editor.js:543
+msgid "Round table"
+msgstr ""
+
+#: assets/js/editor.js:544
+msgid "Coffee table"
+msgstr ""
+
+#: assets/js/editor.js:545
+msgid "Chair"
+msgstr ""
+
+#: assets/js/editor.js:546
+msgid "Sofa"
+msgstr ""
+
+#: assets/js/editor.js:547
+msgid "Bed"
+msgstr ""
+
+#: assets/js/editor.js:548
+msgid "Lounger"
+msgstr ""
+
+#: assets/js/editor.js:549
+msgid "Cabinet"
+msgstr ""
+
+#: assets/js/editor.js:551
+msgid "Width (or diameter)"
+msgstr ""
+
+#: assets/js/editor.js:552
+msgid "Depth"
+msgstr ""
+
+#: assets/js/editor.js:553
+#: assets/js/editor.js:1489
+msgid "Height"
+msgstr ""
+
+#: assets/js/editor.js:554
+msgid "Seat height (0 = none)"
+msgstr ""
+
+#: assets/js/editor.js:555
+#: assets/js/editor.js:590
+#: assets/js/editor.js:641
+msgid "Unit"
+msgstr ""
+
+#: assets/js/editor.js:558
+msgid "Specification rows"
+msgstr ""
+
+#: assets/js/editor.js:565
+msgid "Room photo"
+msgstr ""
+
+#: assets/js/editor.js:566
+#: assets/js/editor.js:671
+msgid "Title above the list"
+msgstr ""
+
+#: assets/js/editor.js:567
+#: assets/js/editor.js:828
+#: assets/js/editor.js:888
+#: assets/js/editor.js:948
+#: assets/js/editor.js:1173
+#: assets/js/editor.js:1381
+msgid "Caption"
+msgstr ""
+
+#: assets/js/editor.js:569
+msgid "Points"
+msgstr ""
+
+#: assets/js/editor.js:569
+msgid "Add point"
+msgstr ""
+
+#: assets/js/editor.js:569
+msgid "Position each point in per cent from the left and from the top of the photo."
+msgstr ""
+
+#: assets/js/editor.js:570
+msgid "Piece"
+msgstr ""
+
+#: assets/js/editor.js:571
+msgid "From the left (%)"
+msgstr ""
+
+#: assets/js/editor.js:572
+msgid "From the top (%)"
+msgstr ""
+
+#: assets/js/editor.js:583
+msgid "Reference code (e.g. project number)"
+msgstr ""
+
+#: assets/js/editor.js:586
+#: assets/js/editor.js:1149
+msgid "Rows"
+msgstr ""
+
+#: assets/js/editor.js:586
+msgid "Give a row a group name to start a new group of rows under that heading."
+msgstr ""
+
+#: assets/js/editor.js:587
+msgid "Starts a group (group heading)"
+msgstr ""
+
+#: assets/js/editor.js:596
+msgid "Show sector and country filters"
+msgstr ""
+
+#: assets/js/editor.js:597
+msgid "Sector filter label"
+msgstr ""
+
+#: assets/js/editor.js:598
+msgid "Country filter label"
+msgstr ""
+
+#: assets/js/editor.js:599
+msgid "\"All\" label"
+msgstr ""
+
+#: assets/js/editor.js:601
+#: assets/js/editor.js:843
+#: assets/js/editor.js:926
+msgid "Projects"
+msgstr ""
+
+#: assets/js/editor.js:601
+#: assets/js/editor.js:843
+#: assets/js/editor.js:926
+msgid "Add project"
+msgstr ""
+
+#: assets/js/editor.js:604
+msgid "Sector (used as a filter)"
+msgstr ""
+
+#: assets/js/editor.js:605
+msgid "Country (used as a filter)"
+msgstr ""
+
+#: assets/js/editor.js:606
+msgid "City or region"
+msgstr ""
+
+#: assets/js/editor.js:608
+msgid "Status badge (e.g. Ongoing)"
+msgstr ""
+
+#: assets/js/editor.js:609
+msgid "Key figure"
+msgstr ""
+
+#: assets/js/editor.js:610
+msgid "What the figure measures"
+msgstr ""
+
+#: assets/js/editor.js:617
+msgid "Row"
+msgstr ""
+
+#: assets/js/editor.js:617
+msgid "Grid with details"
+msgstr ""
+
+#: assets/js/editor.js:618
+msgid "Note under the certificates"
+msgstr ""
+
+#: assets/js/editor.js:620
+msgid "Certificates"
+msgstr ""
+
+#: assets/js/editor.js:620
+msgid "Add certificate"
+msgstr ""
+
+#: assets/js/editor.js:621
+msgid "Standard family (e.g. ISO, EN)"
+msgstr ""
+
+#: assets/js/editor.js:622
+msgid "Standard number (e.g. 9001)"
+msgstr ""
+
+#: assets/js/editor.js:623
+msgid "Edition (e.g. 2015)"
+msgstr ""
+
+#: assets/js/editor.js:625
+msgid "Scope"
+msgstr ""
+
+#: assets/js/editor.js:626
+msgid "Certificate number"
+msgstr ""
+
+#: assets/js/editor.js:627
+msgid "Valid until (as shown)"
+msgstr ""
+
+#: assets/js/editor.js:632
+msgid "Count days since (YYYY-MM-DD)"
+msgstr ""
+
+#: assets/js/editor.js:633
+msgid "Label of the day count"
+msgstr ""
+
+#: assets/js/editor.js:634
+msgid "Note next to the day count"
+msgstr ""
+
+#: assets/js/editor.js:637
+msgid "Indicators"
+msgstr ""
+
+#: assets/js/editor.js:637
+msgid "Add indicator"
+msgstr ""
+
+#: assets/js/editor.js:639
+msgid "Current value"
+msgstr ""
+
+#: assets/js/editor.js:642
+msgid "Trend values, oldest first, separated by ;"
+msgstr ""
+
+#: assets/js/editor.js:643
+msgid "Trend labels, separated by commas (e.g. 2021, 2022)"
+msgstr ""
+
+#: assets/js/editor.js:644
+msgid "Target"
+msgstr ""
+
+#: assets/js/editor.js:645
+msgid "Lower is better"
+msgstr ""
+
+#: assets/js/editor.js:646
+msgid "Definition or source"
+msgstr ""
+
+#: assets/js/editor.js:651
+msgid "Application email (used when a position has no link)"
+msgstr ""
+
+#: assets/js/editor.js:652
+msgid "Note under the list"
+msgstr ""
+
+#: assets/js/editor.js:654
+msgid "Positions"
+msgstr ""
+
+#: assets/js/editor.js:654
+msgid "Add position"
+msgstr ""
+
+#: assets/js/editor.js:655
+msgid "Reference code"
+msgstr ""
+
+#: assets/js/editor.js:656
+msgid "Job title"
+msgstr ""
+
+#: assets/js/editor.js:657
+msgid "Department"
+msgstr ""
+
+#: assets/js/editor.js:659
+msgid "Contract type"
+msgstr ""
+
+#: assets/js/editor.js:660
+msgid "Experience"
+msgstr ""
+
+#: assets/js/editor.js:661
+msgid "Closing date (YYYY-MM-DD)"
+msgstr ""
+
+#: assets/js/editor.js:663
+msgid "Responsibilities (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:664
+msgid "Requirements (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:665
+msgid "Application link"
+msgstr ""
+
+#: assets/js/editor.js:672
+msgid "Map background"
+msgstr ""
+
+#: assets/js/editor.js:672
+msgid "Türkiye, Black Sea and Caspian (drawn coastline)"
+msgstr ""
+
+#: assets/js/editor.js:672
+msgid "Coordinate grid only"
+msgstr ""
+
+#: assets/js/editor.js:673
+msgid "Extra map markers (one per line: Label|latitude|longitude)"
+msgstr ""
+
+#: assets/js/editor.js:674
+msgid "Map caption"
+msgstr ""
+
+#: assets/js/editor.js:676
+msgid "Offices"
+msgstr ""
+
+#: assets/js/editor.js:676
+msgid "Add office"
+msgstr ""
+
+#: assets/js/editor.js:677
+msgid "Type (e.g. Head office, Plant)"
+msgstr ""
+
+#: assets/js/editor.js:679
+msgid "Short name on the map"
+msgstr ""
+
+#: assets/js/editor.js:685
+msgid "Latitude"
+msgstr ""
+
+#: assets/js/editor.js:686
+msgid "Longitude"
+msgstr ""
+
+#: assets/js/editor.js:687
+msgid "Main office (routes start here)"
+msgstr ""
+
+#: assets/js/editor.js:692
+msgid "Front: lead story and smaller stories"
+msgstr ""
+
+#: assets/js/editor.js:692
+msgid "Row of equal cards"
+msgstr ""
+
+#: assets/js/editor.js:692
+msgid "Numbered list"
+msgstr ""
+
+#: assets/js/editor.js:692
+msgid "Text index (no photos)"
+msgstr ""
+
+#: assets/js/editor.js:693
+msgid "Number of stories"
+msgstr ""
+
+#: assets/js/editor.js:694
+msgid "Skip the newest (offset)"
+msgstr ""
+
+#: assets/js/editor.js:695
+msgid "Only this section (category slug)"
+msgstr ""
+
+#: assets/js/editor.js:696
+msgid "Only this tag (tag slug, e.g. an issue)"
+msgstr ""
+
+#: assets/js/editor.js:697
+msgid "Only these stories (post slugs, comma separated, in this order)"
+msgstr ""
+
+#: assets/js/editor.js:698
+msgid "Heading level of story titles"
+msgstr ""
+
+#: assets/js/editor.js:699
+msgid "Show the standfirst (excerpt)"
+msgstr ""
+
+#: assets/js/editor.js:700
+msgid "Show the author"
+msgstr ""
+
+#: assets/js/editor.js:701
+msgid "Leave out the story being read"
+msgstr ""
+
+#: assets/js/editor.js:702
+msgid "Load the lead photo first (use at the top of a page)"
+msgstr ""
+
+#: assets/js/editor.js:707
+msgid "Issue number (e.g. Issue 112)"
+msgstr ""
+
+#: assets/js/editor.js:708
+msgid "Theme of the issue"
+msgstr ""
+
+#: assets/js/editor.js:709
+#: assets/js/editor.js:752
+#: assets/js/editor.js:826
+msgid "Date (as shown)"
+msgstr ""
+
+#: assets/js/editor.js:710
+#: assets/js/editor.js:980
+msgid "Introduction"
+msgstr ""
+
+#: assets/js/editor.js:711
+msgid "List the posts of this tag (tag slug)"
+msgstr ""
+
+#: assets/js/editor.js:715
+msgid "Stories added by hand"
+msgstr ""
+
+#: assets/js/editor.js:715
+msgid "Add story"
+msgstr ""
+
+#: assets/js/editor.js:716
+msgid "Section"
+msgstr ""
+
+#: assets/js/editor.js:718
+msgid "Author"
+msgstr ""
+
+#: assets/js/editor.js:719
+msgid "Reading time (minutes)"
+msgstr ""
+
+#: assets/js/editor.js:725
+msgid "Note number or mark (e.g. 1 or *)"
+msgstr ""
+
+#: assets/js/editor.js:726
+msgid "Label (optional)"
+msgstr ""
+
+#: assets/js/editor.js:732
+#: assets/js/editor.js:777
+#: assets/js/editor.js:788
+#: assets/js/editor.js:1026
+msgid "List"
+msgstr ""
+
+#: assets/js/editor.js:733
+msgid "Show the number of articles"
+msgstr ""
+
+#: assets/js/editor.js:734
+msgid "Show the latest article"
+msgstr ""
+
+#: assets/js/editor.js:736
+msgid "Authors"
+msgstr ""
+
+#: assets/js/editor.js:736
+msgid "Add author"
+msgstr ""
+
+#: assets/js/editor.js:737
+msgid "Username"
+msgstr ""
+
+#: assets/js/editor.js:738
+msgid "Name (for people without a user account)"
+msgstr ""
+
+#: assets/js/editor.js:740
+msgid "Short biography (replaces the profile biography)"
+msgstr ""
+
+#: assets/js/editor.js:741
+msgid "Photo (for people without a user account)"
+msgstr ""
+
+#: assets/js/editor.js:746
+msgid "Masthead on the covers"
+msgstr ""
+
+#: assets/js/editor.js:748
+msgid "Badge of the current issue"
+msgstr ""
+
+#: assets/js/editor.js:750
+msgid "Issues"
+msgstr ""
+
+#: assets/js/editor.js:750
+msgid "Add issue"
+msgstr ""
+
+#: assets/js/editor.js:751
+msgid "Issue number"
+msgstr ""
+
+#: assets/js/editor.js:753
+msgid "Theme"
+msgstr ""
+
+#: assets/js/editor.js:754
+msgid "Cover lines (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:755
+msgid "Cover photo"
+msgstr ""
+
+#: assets/js/editor.js:764
+msgid "What subscribers get (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:765
+msgid "Placeholder in the email field"
+msgstr ""
+
+#: assets/js/editor.js:767
+msgid "Note under the field (privacy, frequency)"
+msgstr ""
+
+#: assets/js/editor.js:768
+msgid "Form address of your mailing service (empty = preview only)"
+msgstr ""
+
+#: assets/js/editor.js:769
+msgid "Message shown in preview mode"
+msgstr ""
+
+#: assets/js/editor.js:775
+msgid "Last updated (as shown)"
+msgstr ""
+
+#: assets/js/editor.js:776
+#: assets/js/editor.js:827
+#: assets/js/editor.js:1096
+#: assets/js/editor.js:1257
+msgid "Place"
+msgstr ""
+
+#: assets/js/editor.js:777
+msgid "Compact"
+msgstr ""
+
+#: assets/js/editor.js:778
+msgid "Heading level of the labels (cards)"
+msgstr ""
+
+#: assets/js/editor.js:780
+msgid "Now"
+msgstr ""
+
+#: assets/js/editor.js:780
+msgid "Add line"
+msgstr ""
+
+#: assets/js/editor.js:781
+msgid "Label (e.g. Reading, Cooking)"
+msgstr ""
+
+#: assets/js/editor.js:783
+msgid "Small note"
+msgstr ""
+
+#: assets/js/editor.js:788
+msgid "Shelf of covers"
+msgstr ""
+
+#: assets/js/editor.js:790
+msgid "Show the status"
+msgstr ""
+
+#: assets/js/editor.js:792
+msgid "Books"
+msgstr ""
+
+#: assets/js/editor.js:792
+msgid "Add book"
+msgstr ""
+
+#: assets/js/editor.js:794
+msgid "Author or artist"
+msgstr ""
+
+#: assets/js/editor.js:796
+#: assets/js/editor.js:1109
+msgid "Kind"
+msgstr ""
+
+#: assets/js/editor.js:798
+msgid "Rating (0–5)"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Cover colour"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Automatic"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Indigo"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Red"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Olive"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Sea"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Ochre"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Ink"
+msgstr ""
+
+#: assets/js/editor.js:799
+msgid "Paper"
+msgstr ""
+
+#: assets/js/editor.js:800
+msgid "Short note"
+msgstr ""
+
+#: assets/js/editor.js:806
+msgid "Only these categories (slugs, comma separated; empty = all)"
+msgstr ""
+
+#: assets/js/editor.js:807
+msgid "Number of years (0 = all)"
+msgstr ""
+
+#: assets/js/editor.js:808
+msgid "Heading level of the years"
+msgstr ""
+
+#: assets/js/editor.js:809
+msgid "Show the number of posts"
+msgstr ""
+
+#: assets/js/editor.js:810
+msgid "Show the category"
+msgstr ""
+
+#: assets/js/editor.js:811
+msgid "Label of the milestones"
+msgstr ""
+
+#: assets/js/editor.js:813
+msgid "Milestones"
+msgstr ""
+
+#: assets/js/editor.js:813
+msgid "Add milestone"
+msgstr ""
+
+#: assets/js/editor.js:813
+msgid "Moments that are not posts, placed in their year: a move, a first post, a book."
+msgstr ""
+
+#: assets/js/editor.js:815
+msgid "Date (as shown, e.g. March)"
+msgstr ""
+
+#: assets/js/editor.js:821
+msgid "Scattered prints"
+msgstr ""
+
+#: assets/js/editor.js:821
+msgid "Even grid"
+msgstr ""
+
+#: assets/js/editor.js:821
+msgid "Strip"
+msgstr ""
+
+#: assets/js/editor.js:824
+#: assets/js/editor.js:1379
+msgid "Photos"
+msgstr ""
+
+#: assets/js/editor.js:824
+#: assets/js/editor.js:1379
+msgid "Add photo"
+msgstr ""
+
+#: assets/js/editor.js:831
+msgid "Truss girder"
+msgstr ""
+
+#: assets/js/editor.js:835
+msgid "Mosaic of large tiles"
+msgstr ""
+
+#: assets/js/editor.js:835
+msgid "Index list with a hover preview"
+msgstr ""
+
+#: assets/js/editor.js:836
+msgid "Show discipline filters"
+msgstr ""
+
+#: assets/js/editor.js:837
+msgid "Name of the filter list (for screen readers)"
+msgstr ""
+
+#: assets/js/editor.js:838
+#: assets/js/editor.js:923
+msgid "Label of the “all” filter"
+msgstr ""
+
+#: assets/js/editor.js:839
+msgid "Label that follows the pointer"
+msgstr ""
+
+#: assets/js/editor.js:840
+#: assets/js/editor.js:924
+msgid "Show only the first projects (0 = all)"
+msgstr ""
+
+#: assets/js/editor.js:841
+msgid "Heading level of the titles"
+msgstr ""
+
+#: assets/js/editor.js:847
+msgid "Disciplines (comma separated; used as filters)"
+msgstr ""
+
+#: assets/js/editor.js:848
+msgid "One-line summary"
+msgstr ""
+
+#: assets/js/editor.js:849
+msgid "Key result (e.g. +212%)"
+msgstr ""
+
+#: assets/js/editor.js:851
+msgid "Cover image"
+msgstr ""
+
+#: assets/js/editor.js:852
+msgid "Second frame shown on hover"
+msgstr ""
+
+#: assets/js/editor.js:853
+msgid "Tile size"
+msgstr ""
+
+#: assets/js/editor.js:853
+msgid "Normal"
+msgstr ""
+
+#: assets/js/editor.js:853
+msgid "Wide"
+msgstr ""
+
+#: assets/js/editor.js:853
+#: assets/js/editor.js:959
+#: assets/js/editor.js:1489
+msgid "Tall"
+msgstr ""
+
+#: assets/js/editor.js:853
+#: assets/js/editor.js:1241
+msgid "Full width"
+msgstr ""
+
+#: assets/js/editor.js:859
+msgid "Text before the changing word"
+msgstr ""
+
+#: assets/js/editor.js:860
+msgid "Changing words (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:861
+msgid "Text after the changing word"
+msgstr ""
+
+#: assets/js/editor.js:862
+msgid "Optional sentence for screen readers (replaces the words for them)"
+msgstr ""
+
+#: assets/js/editor.js:863
+msgid "Heading level"
+msgstr ""
+
+#: assets/js/editor.js:864
+msgid "Display"
+msgstr ""
+
+#: assets/js/editor.js:864
+msgid "Oversized"
+msgstr ""
+
+#: assets/js/editor.js:865
+msgid "Seconds per word"
+msgstr ""
+
+#: assets/js/editor.js:870
+msgid "Words (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:871
+msgid "Short description for screen readers"
+msgstr ""
+
+#: assets/js/editor.js:872
+msgid "Separator"
+msgstr ""
+
+#: assets/js/editor.js:873
+msgid "Huge"
+msgstr ""
+
+#: assets/js/editor.js:874
+msgid "Letter style"
+msgstr ""
+
+#: assets/js/editor.js:874
+msgid "Solid"
+msgstr ""
+
+#: assets/js/editor.js:874
+msgid "Outline"
+msgstr ""
+
+#: assets/js/editor.js:874
+msgid "Alternating"
+msgstr ""
+
+#: assets/js/editor.js:875
+msgid "Direction"
+msgstr ""
+
+#: assets/js/editor.js:875
+msgid "To the left"
+msgstr ""
+
+#: assets/js/editor.js:875
+msgid "To the right"
+msgstr ""
+
+#: assets/js/editor.js:881
+msgid "Label (e.g. Reel 2026)"
+msgstr ""
+
+#: assets/js/editor.js:882
+msgid "Frame shape"
+msgstr ""
+
+#: assets/js/editor.js:883
+msgid "Seconds per frame"
+msgstr ""
+
+#: assets/js/editor.js:884
+msgid "Load the first frame first (use for the top section of a page)"
+msgstr ""
+
+#: assets/js/editor.js:886
+#: assets/js/editor.js:1254
+#: assets/js/editor.js:1271
+msgid "Frames"
+msgstr ""
+
+#: assets/js/editor.js:886
+#: assets/js/editor.js:1254
+#: assets/js/editor.js:1271
+msgid "Add frame"
+msgstr ""
+
+#: assets/js/editor.js:896
+msgid "Groups"
+msgstr ""
+
+#: assets/js/editor.js:896
+msgid "Add group"
+msgstr ""
+
+#: assets/js/editor.js:897
+msgid "Group (e.g. Studio, Client, Partners)"
+msgstr ""
+
+#: assets/js/editor.js:898
+msgid "Lines: Role — Name (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:903
+msgid "Show the summary line"
+msgstr ""
+
+#: assets/js/editor.js:904
+msgid "Show the programme marks"
+msgstr ""
+
+#: assets/js/editor.js:906
+msgid "Awards"
+msgstr ""
+
+#: assets/js/editor.js:906
+msgid "Add award"
+msgstr ""
+
+#: assets/js/editor.js:908
+msgid "Award programme"
+msgstr ""
+
+#: assets/js/editor.js:909
+#: assets/js/editor.js:1216
+msgid "Category"
+msgstr ""
+
+#: assets/js/editor.js:911
+msgid "Level (e.g. Gold, Shortlist)"
+msgstr ""
+
+#: assets/js/editor.js:913
+msgid "Mark of the programme (SVG)"
+msgstr ""
+
+#: assets/js/editor.js:918
+msgid "View shown first"
+msgstr ""
+
+#: assets/js/editor.js:918
+msgid "Index table"
+msgstr ""
+
+#: assets/js/editor.js:918
+msgid "Grid of images"
+msgstr ""
+
+#: assets/js/editor.js:919
+msgid "Let visitors switch between table and images"
+msgstr ""
+
+#: assets/js/editor.js:920
+msgid "Show typology filters"
+msgstr ""
+
+#: assets/js/editor.js:921
+msgid "Show the count and total area"
+msgstr ""
+
+#: assets/js/editor.js:930
+msgid "Typology (used as filter)"
+msgstr ""
+
+#: assets/js/editor.js:931
+msgid "Stage"
+msgstr ""
+
+#: assets/js/editor.js:932
+msgid "Status text (optional, e.g. 1st prize)"
+msgstr ""
+
+#: assets/js/editor.js:933
+msgid "Area in m²"
+msgstr ""
+
+#: assets/js/editor.js:940
+msgid "Sheet title"
+msgstr ""
+
+#: assets/js/editor.js:941
+msgid "Sheet number (e.g. A-101)"
+msgstr ""
+
+#: assets/js/editor.js:942
+msgid "Name of the tab list (for screen readers)"
+msgstr ""
+
+#: assets/js/editor.js:944
+msgid "Add drawing"
+msgstr ""
+
+#: assets/js/editor.js:945
+msgid "Name (e.g. Ground floor plan)"
+msgstr ""
+
+#: assets/js/editor.js:946
+msgid "Drawing (SVG code)"
+msgstr ""
+
+#: assets/js/editor.js:946
+msgid "Paste an SVG line drawing. Scripts, text and external references are removed."
+msgstr ""
+
+#: assets/js/editor.js:947
+msgid "Description for screen readers"
+msgstr ""
+
+#: assets/js/editor.js:949
+msgid "Scale (e.g. 1:200)"
+msgstr ""
+
+#: assets/js/editor.js:950
+msgid "Scale bar length in metres"
+msgstr ""
+
+#: assets/js/editor.js:951
+msgid "Real width of the whole drawing in metres"
+msgstr ""
+
+#: assets/js/editor.js:952
+msgid "Show a north arrow"
+msgstr ""
+
+#: assets/js/editor.js:953
+msgid "North arrow angle (degrees)"
+msgstr ""
+
+#: assets/js/editor.js:959
+msgid "Sample shape"
+msgstr ""
+
+#: assets/js/editor.js:959
+msgid "Square"
+msgstr ""
+
+#: assets/js/editor.js:959
+msgid "Arch"
+msgstr ""
+
+#: assets/js/editor.js:961
+msgid "Materials"
+msgstr ""
+
+#: assets/js/editor.js:961
+msgid "Add material"
+msgstr ""
+
+#: assets/js/editor.js:962
+msgid "Material"
+msgstr ""
+
+#: assets/js/editor.js:972
+msgid "Large figures: value | label (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:973
+msgid "Rows: label | value (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:979
+msgid "Menu name (e.g. Dinner)"
+msgstr ""
+
+#: assets/js/editor.js:982
+msgid "Show the legend of markers and allergens"
+msgstr ""
+
+#: assets/js/editor.js:983
+msgid "Note under the menu (prices, service, allergies)"
+msgstr ""
+
+#: assets/js/editor.js:984
+msgid "Add Menu structured data for search engines"
+msgstr ""
+
+#: assets/js/editor.js:985
+msgid "Structured data ID (optional, e.g. dinner)"
+msgstr ""
+
+#: assets/js/editor.js:986
+#: assets/js/editor.js:1034
+msgid "Currency code for structured data (e.g. TRY, EUR)"
+msgstr ""
+
+#: assets/js/editor.js:989
+msgid "Sections"
+msgstr ""
+
+#: assets/js/editor.js:989
+msgid "Add section"
+msgstr ""
+
+#: assets/js/editor.js:989
+msgid "Dishes are grouped under the section with the same name, in this order."
+msgstr ""
+
+#: assets/js/editor.js:990
+#: assets/js/editor.js:994
+msgid "Section name"
+msgstr ""
+
+#: assets/js/editor.js:991
+msgid "Section note"
+msgstr ""
+
+#: assets/js/editor.js:993
+msgid "Dishes"
+msgstr ""
+
+#: assets/js/editor.js:993
+msgid "Add dish"
+msgstr ""
+
+#: assets/js/editor.js:995
+msgid "Dish"
+msgstr ""
+
+#: assets/js/editor.js:997
+msgid "Price as shown (e.g. 640)"
+msgstr ""
+
+#: assets/js/editor.js:998
+msgid "Markers: vg (vegan), v (vegetarian), gf (gluten-free), spicy; comma separated"
+msgstr ""
+
+#: assets/js/editor.js:999
+msgid "Allergen numbers (1 gluten, 2 crustaceans, 3 eggs, 4 fish, 5 peanuts, 6 soy, 7 milk, 8 tree nuts, 9 celery, 10 mustard, 11 sesame, 12 sulphites, 13 lupin, 14 molluscs)"
+msgstr ""
+
+#: assets/js/editor.js:1000
+msgid "Seasonal tag (e.g. November only)"
+msgstr ""
+
+#: assets/js/editor.js:1001
+msgid "Chef’s signature dish"
+msgstr ""
+
+#: assets/js/editor.js:1007
+msgid "Band with buttons"
+msgstr ""
+
+#: assets/js/editor.js:1007
+msgid "Request form (writes a WhatsApp message)"
+msgstr ""
+
+#: assets/js/editor.js:1007
+msgid "Sticky bar on phones"
+msgstr ""
+
+#: assets/js/editor.js:1010
+msgid "Booking page URL"
+msgstr ""
+
+#: assets/js/editor.js:1011
+msgid "Booking button text"
+msgstr ""
+
+#: assets/js/editor.js:1015
+msgid "Opening times for the live “open now” line, one per line: days | opens | closes (1 = Monday), e.g. 2,3,4 | 18:00 | 00:00"
+msgstr ""
+
+#: assets/js/editor.js:1016
+msgid "Opening hours in words (shown without JavaScript)"
+msgstr ""
+
+#: assets/js/editor.js:1017
+msgid "Form: times to offer, comma separated"
+msgstr ""
+
+#: assets/js/editor.js:1018
+msgid "Form: largest party in the list"
+msgstr ""
+
+#: assets/js/editor.js:1019
+msgid "Form: occasions, one per line (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1020
+msgid "Form: label of the requests field (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1026
+msgid "Cards with images"
+msgstr ""
+
+#: assets/js/editor.js:1027
+msgid "Show only the next events (0 = all)"
+msgstr ""
+
+#: assets/js/editor.js:1028
+msgid "Also show past events"
+msgstr ""
+
+#: assets/js/editor.js:1029
+msgid "Text when no event is coming up"
+msgstr ""
+
+#: assets/js/editor.js:1030
+msgid "Add Event structured data for search engines"
+msgstr ""
+
+#: assets/js/editor.js:1031
+msgid "Venue name (structured data)"
+msgstr ""
+
+#: assets/js/editor.js:1032
+msgid "Venue address (structured data)"
+msgstr ""
+
+#: assets/js/editor.js:1033
+msgid "Organiser (structured data)"
+msgstr ""
+
+#: assets/js/editor.js:1036
+msgid "Events"
+msgstr ""
+
+#: assets/js/editor.js:1036
+msgid "Add event"
+msgstr ""
+
+#: assets/js/editor.js:1038
+msgid "Kind (e.g. Tasting night)"
+msgstr ""
+
+#: assets/js/editor.js:1039
+#: assets/js/editor.js:1186
+msgid "Date (YYYY-MM-DD)"
+msgstr ""
+
+#: assets/js/editor.js:1040
+msgid "Start time (e.g. 19:30)"
+msgstr ""
+
+#: assets/js/editor.js:1041
+msgid "Duration in minutes"
+msgstr ""
+
+#: assets/js/editor.js:1043
+msgid "Price as shown"
+msgstr ""
+
+#: assets/js/editor.js:1044
+msgid "Seats (e.g. 16 seats at one table)"
+msgstr ""
+
+#: assets/js/editor.js:1045
+msgid "Availability"
+msgstr ""
+
+#: assets/js/editor.js:1047
+msgid "Booking link"
+msgstr ""
+
+#: assets/js/editor.js:1053
+msgid "Rail: a scrollable sequence with a counter"
+msgstr ""
+
+#: assets/js/editor.js:1053
+msgid "Stack: alternating editorial frames"
+msgstr ""
+
+#: assets/js/editor.js:1054
+msgid "Accessible name (e.g. Spring–Summer 2027 lookbook)"
+msgstr ""
+
+#: assets/js/editor.js:1055
+msgid "Text of the shop-the-look link"
+msgstr ""
+
+#: assets/js/editor.js:1056
+msgid "Load the first photo first (use when the lookbook opens the page)"
+msgstr ""
+
+#: assets/js/editor.js:1058
+msgid "Looks"
+msgstr ""
+
+#: assets/js/editor.js:1058
+msgid "Add look"
+msgstr ""
+
+#: assets/js/editor.js:1060
+msgid "Look number (empty = automatic)"
+msgstr ""
+
+#: assets/js/editor.js:1062
+msgid "Pieces, one per line: name | price | link"
+msgstr ""
+
+#: assets/js/editor.js:1063
+msgid "Note (fabric, styling)"
+msgstr ""
+
+#: assets/js/editor.js:1064
+msgid "Shop-the-look link"
+msgstr ""
+
+#: assets/js/editor.js:1070
+msgid "Table caption (read by screen readers)"
+msgstr ""
+
+#: assets/js/editor.js:1071
+msgid "Column headings, one per line (the first is the size column)"
+msgstr ""
+
+#: assets/js/editor.js:1072
+msgid "Highlight this size (e.g. the size the model wears)"
+msgstr ""
+
+#: assets/js/editor.js:1073
+msgid "Label on the highlighted size"
+msgstr ""
+
+#: assets/js/editor.js:1074
+msgid "Show the cm / inch switch"
+msgstr ""
+
+#: assets/js/editor.js:1075
+msgid "How to measure, one per line: measurement | how"
+msgstr ""
+
+#: assets/js/editor.js:1076
+msgid "Note under the chart"
+msgstr ""
+
+#: assets/js/editor.js:1078
+msgid "Sizes"
+msgstr ""
+
+#: assets/js/editor.js:1078
+msgid "Add size"
+msgstr ""
+
+#: assets/js/editor.js:1080
+msgid "Other system (e.g. EU 36 · UK 8)"
+msgstr ""
+
+#: assets/js/editor.js:1081
+msgid "Measurements in cm, separated by | (e.g. 84 | 66 | 92 or 84–86)"
+msgstr ""
+
+#: assets/js/editor.js:1086
+msgid "Product or fabric"
+msgstr ""
+
+#: assets/js/editor.js:1088
+msgid "Row (a column on phones)"
+msgstr ""
+
+#: assets/js/editor.js:1088
+msgid "Column"
+msgstr ""
+
+#: assets/js/editor.js:1089
+msgid "Distance unit"
+msgstr ""
+
+#: assets/js/editor.js:1090
+msgid "Add up the distance travelled"
+msgstr ""
+
+#: assets/js/editor.js:1093
+msgid "Stages"
+msgstr ""
+
+#: assets/js/editor.js:1093
+msgid "Add stage"
+msgstr ""
+
+#: assets/js/editor.js:1094
+msgid "Stage (e.g. Fibre, Weaving, Sewing)"
+msgstr ""
+
+#: assets/js/editor.js:1095
+msgid "Partner"
+msgstr ""
+
+#: assets/js/editor.js:1098
+msgid "Distance to the next stage (number)"
+msgstr ""
+
+#: assets/js/editor.js:1103
+msgid "Show the city filter"
+msgstr ""
+
+#: assets/js/editor.js:1104
+#: assets/js/editor.js:1212
+msgid "Accessible name of the filter"
+msgstr ""
+
+#: assets/js/editor.js:1107
+msgid "Shops"
+msgstr ""
+
+#: assets/js/editor.js:1107
+msgid "Add shop"
+msgstr ""
+
+#: assets/js/editor.js:1110
+msgid "City"
+msgstr ""
+
+#: assets/js/editor.js:1111
+msgid "Address"
+msgstr ""
+
+#: assets/js/editor.js:1112
+msgid "What they carry"
+msgstr ""
+
+#: assets/js/editor.js:1115
+msgid "Website"
+msgstr ""
+
+#: assets/js/editor.js:1116
+msgid "Map link"
+msgstr ""
+
+#: assets/js/editor.js:1121
+msgid "First price set label (e.g. Monthly)"
+msgstr ""
+
+#: assets/js/editor.js:1122
+msgid "Second price set label (e.g. Yearly); empty = no switch"
+msgstr ""
+
+#: assets/js/editor.js:1123
+msgid "Badge on the second label (e.g. 2 months free)"
+msgstr ""
+
+#: assets/js/editor.js:1124
+msgid "Selected first"
+msgstr ""
+
+#: assets/js/editor.js:1124
+msgid "First price set"
+msgstr ""
+
+#: assets/js/editor.js:1124
+msgid "Second price set"
+msgstr ""
+
+#: assets/js/editor.js:1125
+msgid "Footnote (taxes, billing)"
+msgstr ""
+
+#: assets/js/editor.js:1129
+msgid "Badge (e.g. Most chosen)"
+msgstr ""
+
+#: assets/js/editor.js:1130
+msgid "Who it is for"
+msgstr ""
+
+#: assets/js/editor.js:1131
+msgid "Price, first set"
+msgstr ""
+
+#: assets/js/editor.js:1132
+msgid "Unit, first set (e.g. TL / user / month)"
+msgstr ""
+
+#: assets/js/editor.js:1133
+msgid "Note, first set"
+msgstr ""
+
+#: assets/js/editor.js:1134
+msgid "Price, second set"
+msgstr ""
+
+#: assets/js/editor.js:1135
+msgid "Unit, second set (empty = same)"
+msgstr ""
+
+#: assets/js/editor.js:1136
+msgid "Note, second set"
+msgstr ""
+
+#: assets/js/editor.js:1137
+msgid "Features (one per line)"
+msgstr ""
+
+#: assets/js/editor.js:1139
+#: assets/js/editor.js:1377
+msgid "Button link"
+msgstr ""
+
+#: assets/js/editor.js:1145
+msgid "Column names, separated by | (e.g. Basic | Team | Enterprise)"
+msgstr ""
+
+#: assets/js/editor.js:1146
+msgid "Highlighted column (1 = first, 0 = none)"
+msgstr ""
+
+#: assets/js/editor.js:1149
+msgid "Values per column separated by |. Write yes or no for a check mark or a dash, anything else is shown as text."
+msgstr ""
+
+#: assets/js/editor.js:1150
+msgid "Start a new group with this heading (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1151
+msgid "Feature"
+msgstr ""
+
+#: assets/js/editor.js:1153
+msgid "Values (e.g. yes | yes | no)"
+msgstr ""
+
+#: assets/js/editor.js:1159
+msgid "Text beside the screen"
+msgstr ""
+
+#: assets/js/editor.js:1159
+msgid "Text above a wide screen"
+msgstr ""
+
+#: assets/js/editor.js:1161
+msgid "Screens"
+msgstr ""
+
+#: assets/js/editor.js:1161
+msgid "Add screen"
+msgstr ""
+
+#: assets/js/editor.js:1161
+msgid "One screen shows a single framed screen without tabs."
+msgstr ""
+
+#: assets/js/editor.js:1166
+#: assets/js/editor.js:1486
+msgid "Frame"
+msgstr ""
+
+#: assets/js/editor.js:1166
+msgid "Browser window"
+msgstr ""
+
+#: assets/js/editor.js:1166
+msgid "No frame"
+msgstr ""
+
+#: assets/js/editor.js:1167
+msgid "Address bar text"
+msgstr ""
+
+#: assets/js/editor.js:1168
+msgid "Screen as SVG code"
+msgstr ""
+
+#: assets/js/editor.js:1168
+msgid "Drawn interface screen. Scripts, links and styles are removed."
+msgstr ""
+
+#: assets/js/editor.js:1169
+msgid "Or a screenshot image"
+msgstr ""
+
+#: assets/js/editor.js:1170
+msgid "Description of the screen (for screen readers)"
+msgstr ""
+
+#: assets/js/editor.js:1171
+msgid "Phone screen over the corner, SVG code (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1172
+msgid "Description of the phone screen"
+msgstr ""
+
+#: assets/js/editor.js:1180
+msgid "Show only the latest releases (0 = all)"
+msgstr ""
+
+#: assets/js/editor.js:1184
+msgid "Releases"
+msgstr ""
+
+#: assets/js/editor.js:1184
+msgid "Add release"
+msgstr ""
+
+#: assets/js/editor.js:1185
+msgid "Version"
+msgstr ""
+
+#: assets/js/editor.js:1189
+msgid "Changes, one per line: new | text, improved | text, fixed | text or security | text"
+msgstr ""
+
+#: assets/js/editor.js:1194
+msgid "Overall state"
+msgstr ""
+
+#: assets/js/editor.js:1195
+msgid "Headline (empty = the state)"
+msgstr ""
+
+#: assets/js/editor.js:1196
+msgid "Full panel"
+msgstr ""
+
+#: assets/js/editor.js:1196
+msgid "One-line strip"
+msgstr ""
+
+#: assets/js/editor.js:1197
+msgid "Period label (e.g. Last 90 days · 99.97 % uptime)"
+msgstr ""
+
+#: assets/js/editor.js:1198
+msgid "Note under the panel"
+msgstr ""
+
+#: assets/js/editor.js:1202
+msgid "Components"
+msgstr ""
+
+#: assets/js/editor.js:1202
+msgid "Add component"
+msgstr ""
+
+#: assets/js/editor.js:1204
+msgid "Uptime as shown (e.g. 99.98 %)"
+msgstr ""
+
+#: assets/js/editor.js:1205
+msgid "Days, oldest first: o up, d degraded, x outage, - no data"
+msgstr ""
+
+#: assets/js/editor.js:1206
+msgid "Note (e.g. the last incident)"
+msgstr ""
+
+#: assets/js/editor.js:1211
+msgid "Show the category filter"
+msgstr ""
+
+#: assets/js/editor.js:1214
+msgid "Integrations"
+msgstr ""
+
+#: assets/js/editor.js:1214
+msgid "Add integration"
+msgstr ""
+
+#: assets/js/editor.js:1217
+msgid "Status label (e.g. Built in, Beta, API)"
+msgstr ""
+
+#: assets/js/editor.js:1219
+msgid "Icon as SVG code"
+msgstr ""
+
+#: assets/js/editor.js:1227
+msgid "WhatsApp number (the message goes here)"
+msgstr ""
+
+#: assets/js/editor.js:1228
+#: assets/js/editor.js:1285
+msgid "Or an email address (used when there is no WhatsApp number)"
+msgstr ""
+
+#: assets/js/editor.js:1229
+msgid "Email subject"
+msgstr ""
+
+#: assets/js/editor.js:1230
+msgid "First line of the message"
+msgstr ""
+
+#: assets/js/editor.js:1232
+msgid "Phone shown next to the button"
+msgstr ""
+
+#: assets/js/editor.js:1235
+msgid "Fields"
+msgstr ""
+
+#: assets/js/editor.js:1235
+msgid "Add field"
+msgstr ""
+
+#: assets/js/editor.js:1237
+msgid "Type"
+msgstr ""
+
+#: assets/js/editor.js:1237
+msgid "Choice list"
+msgstr ""
+
+#: assets/js/editor.js:1237
+msgid "Long text"
+msgstr ""
+
+#: assets/js/editor.js:1238
+msgid "Choices, one per line (choice list only)"
+msgstr ""
+
+#: assets/js/editor.js:1239
+msgid "Example text inside the field"
+msgstr ""
+
+#: assets/js/editor.js:1240
+msgid "Required"
+msgstr ""
+
+#: assets/js/editor.js:1246
+msgid "Series name (accessible name of the sequence)"
+msgstr ""
+
+#: assets/js/editor.js:1247
+msgid "Sequence down the page"
+msgstr ""
+
+#: assets/js/editor.js:1247
+msgid "Horizontal strip"
+msgstr ""
+
+#: assets/js/editor.js:1248
+msgid "Offer a contact-sheet view"
+msgstr ""
+
+#: assets/js/editor.js:1249
+msgid "Shown first"
+msgstr ""
+
+#: assets/js/editor.js:1250
+msgid "Open frames in a full-screen viewer"
+msgstr ""
+
+#: assets/js/editor.js:1251
+msgid "Line next to the frame count (e.g. 2019–2023 · Tuz Gölü)"
+msgstr ""
+
+#: assets/js/editor.js:1252
+msgid "First frame is the main image of the page (load it first)"
+msgstr ""
+
+#: assets/js/editor.js:1254
+msgid "The image description (alt text) comes from the media library."
+msgstr ""
+
+#: assets/js/editor.js:1258
+msgid "Date (as shown, e.g. May 2022)"
+msgstr ""
+
+#: assets/js/editor.js:1259
+msgid "Camera and lens (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1260
+msgid "Note (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1265
+msgid "Edge print (e.g. PUS · TUZ · ROLL 07)"
+msgstr ""
+
+#: assets/js/editor.js:1266
+msgid "Frames per row"
+msgstr ""
+
+#: assets/js/editor.js:1267
+msgid "Sheet"
+msgstr ""
+
+#: assets/js/editor.js:1267
+msgid "Dark (film)"
+msgstr ""
+
+#: assets/js/editor.js:1267
+msgid "Light (paper)"
+msgstr ""
+
+#: assets/js/editor.js:1268
+msgid "Show the legend with counts"
+msgstr ""
+
+#: assets/js/editor.js:1269
+msgid "Show notes under the frames"
+msgstr ""
+
+#: assets/js/editor.js:1273
+msgid "Frame number (e.g. 12A)"
+msgstr ""
+
+#: assets/js/editor.js:1274
+msgid "Grease-pencil mark"
+msgstr ""
+
+#: assets/js/editor.js:1274
+msgid "Chosen (circle)"
+msgstr ""
+
+#: assets/js/editor.js:1274
+msgid "Maybe (dot)"
+msgstr ""
+
+#: assets/js/editor.js:1274
+msgid "Rejected (stroke)"
+msgstr ""
+
+#: assets/js/editor.js:1275
+msgid "What the frame shows (for screen readers)"
+msgstr ""
+
+#: assets/js/editor.js:1282
+msgid "Rows: image beside the table"
+msgstr ""
+
+#: assets/js/editor.js:1282
+msgid "Cards in a grid"
+msgstr ""
+
+#: assets/js/editor.js:1283
+msgid "Heading level of the print titles"
+msgstr ""
+
+#: assets/js/editor.js:1284
+msgid "WhatsApp number for enquiries"
+msgstr ""
+
+#. translators: %s is written as is: it stands for the print title in the message.
+#: assets/js/editor.js:1286
+#, js-format
+msgid "Enquiry message; %s is replaced by the print title"
+msgstr ""
+
+#: assets/js/editor.js:1288
+msgid "Footnote (taxes, framing, shipping)"
+msgstr ""
+
+#: assets/js/editor.js:1290
+msgid "Prints"
+msgstr ""
+
+#: assets/js/editor.js:1290
+msgid "Add print"
+msgstr ""
+
+#: assets/js/editor.js:1292
+msgid "Catalogue number (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1296
+msgid "Paper and process"
+msgstr ""
+
+#: assets/js/editor.js:1297
+msgid "Sizes, one per line: size | edition | price | available (0 = sold out)"
+msgstr ""
+
+#: assets/js/editor.js:1305
+msgid "Short video"
+msgstr ""
+
+#: assets/js/editor.js:1307
+msgid "Chat"
+msgstr ""
+
+#: assets/js/editor.js:1308
+msgid "Pin board"
+msgstr ""
+
+#: assets/js/editor.js:1309
+msgid "Music"
+msgstr ""
+
+#: assets/js/editor.js:1310
+msgid "Link"
+msgstr ""
+
+#: assets/js/editor.js:1311
+msgid "Shopping bag"
+msgstr ""
+
+#: assets/js/editor.js:1312
+msgid "Tag"
+msgstr ""
+
+#: assets/js/editor.js:1313
+msgid "Gift"
+msgstr ""
+
+#: assets/js/editor.js:1314
+msgid "Plane"
+msgstr ""
+
+#: assets/js/editor.js:1315
+msgid "Pot"
+msgstr ""
+
+#: assets/js/editor.js:1316
+msgid "Home"
+msgstr ""
+
+#: assets/js/editor.js:1317
+msgid "Broom"
+msgstr ""
+
+#: assets/js/editor.js:1318
+msgid "Sparkle"
+msgstr ""
+
+#: assets/js/editor.js:1320
+msgid "Download"
+msgstr ""
+
+#: assets/js/editor.js:1324
+msgid "Default"
+msgstr ""
+
+#: assets/js/editor.js:1330
+msgid "Handle (e.g. @name)"
+msgstr ""
+
+#: assets/js/editor.js:1333
+msgid "Figures, one per line: value | label"
+msgstr ""
+
+#: assets/js/editor.js:1334
+msgid "Sticker text (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1335
+msgid "Heading level of the name (1 on a home page)"
+msgstr ""
+
+#: assets/js/editor.js:1336
+#: assets/js/editor.js:1495
+msgid "Load the photo first (use for the top section of a page)"
+msgstr ""
+
+#: assets/js/editor.js:1339
+msgid "Link buttons"
+msgstr ""
+
+#: assets/js/editor.js:1339
+msgid "Add link"
+msgstr ""
+
+#: assets/js/editor.js:1341
+msgid "Small line under the label"
+msgstr ""
+
+#: assets/js/editor.js:1344
+msgid "Button colour"
+msgstr ""
+
+#: assets/js/editor.js:1345
+msgid "Highlight this link"
+msgstr ""
+
+#: assets/js/editor.js:1347
+msgid "Social links"
+msgstr ""
+
+#: assets/js/editor.js:1347
+msgid "Add social link"
+msgstr ""
+
+#: assets/js/editor.js:1347
+msgid "Icons are simple generic drawings, not platform logos."
+msgstr ""
+
+#: assets/js/editor.js:1348
+msgid "Accessible name (e.g. the platform)"
+msgstr ""
+
+#: assets/js/editor.js:1356
+msgid "Accessible name of the list"
+msgstr ""
+
+#: assets/js/editor.js:1357
+msgid "Rail that scrolls sideways"
+msgstr ""
+
+#: assets/js/editor.js:1358
+msgid "Heading level of the video titles"
+msgstr ""
+
+#: assets/js/editor.js:1360
+msgid "Videos"
+msgstr ""
+
+#: assets/js/editor.js:1360
+msgid "Add video"
+msgstr ""
+
+#: assets/js/editor.js:1360
+msgid "Use short, small vertical clips (9:16, under 1 MB). The poster is shown until the clip plays."
+msgstr ""
+
+#: assets/js/editor.js:1361
+msgid "Video file (MP4 or WebM)"
+msgstr ""
+
+#: assets/js/editor.js:1362
+msgid "Poster image"
+msgstr ""
+
+#: assets/js/editor.js:1364
+msgid "Series or category"
+msgstr ""
+
+#: assets/js/editor.js:1366
+msgid "Length (e.g. 0:08)"
+msgstr ""
+
+#: assets/js/editor.js:1367
+msgid "Views (e.g. 182K views)"
+msgstr ""
+
+#: assets/js/editor.js:1368
+msgid "Link (post or page about the video)"
+msgstr ""
+
+#: assets/js/editor.js:1373
+msgid "Accessible name of the grid"
+msgstr ""
+
+#: assets/js/editor.js:1375
+msgid "Handle shown above the grid"
+msgstr ""
+
+#: assets/js/editor.js:1382
+msgid "Post type badge"
+msgstr ""
+
+#: assets/js/editor.js:1382
+msgid "Photo (no badge)"
+msgstr ""
+
+#: assets/js/editor.js:1383
+msgid "Likes (e.g. 12,4K)"
+msgstr ""
+
+#: assets/js/editor.js:1384
+msgid "Comments"
+msgstr ""
+
+#: assets/js/editor.js:1385
+msgid "Link instead of the lightbox (optional)"
+msgstr ""
+
+#: assets/js/editor.js:1390
+msgid "Copy button text"
+msgstr ""
+
+#: assets/js/editor.js:1391
+msgid "Text after copying"
+msgstr ""
+
+#: assets/js/editor.js:1392
+msgid "Disclosure (advertising / affiliate note)"
+msgstr ""
+
+#: assets/js/editor.js:1393
+msgid "Heading level of the brand names"
+msgstr ""
+
+#: assets/js/editor.js:1395
+msgid "Codes"
+msgstr ""
+
+#: assets/js/editor.js:1395
+msgid "Add code"
+msgstr ""
+
+#: assets/js/editor.js:1396
+msgid "Brand"
+msgstr ""
+
+#: assets/js/editor.js:1397
+msgid "Brand logo (SVG, optional)"
+msgstr ""
+
+#: assets/js/editor.js:1398
+msgid "Small label (e.g. category)"
+msgstr ""
+
+#: assets/js/editor.js:1399
+msgid "Product or favourite"
+msgstr ""
+
+#: assets/js/editor.js:1400
+msgid "Offer (e.g. 15% off)"
+msgstr ""
+
+#: assets/js/editor.js:1401
+msgid "Code"
+msgstr ""
+
+#: assets/js/editor.js:1402
+msgid "Note (validity, conditions)"
+msgstr ""
+
+#: assets/js/editor.js:1405
+#: assets/js/editor.js:1421
+msgid "Card colour"
+msgstr ""
+
+#: assets/js/editor.js:1411
+msgid "Heading level of the chart titles"
+msgstr ""
+
+#: assets/js/editor.js:1412
+msgid "Source and date of the figures"
+msgstr ""
+
+#: assets/js/editor.js:1415
+msgid "Platforms"
+msgstr ""
+
+#: assets/js/editor.js:1415
+msgid "Add platform"
+msgstr ""
+
+#: assets/js/editor.js:1416
+msgid "Platform name"
+msgstr ""
+
+#: assets/js/editor.js:1418
+msgid "Audience (e.g. 312K)"
+msgstr ""
+
+#: assets/js/editor.js:1419
+msgid "Audience label (e.g. followers)"
+msgstr ""
+
+#: assets/js/editor.js:1420
+msgid "Details, one per line (engagement, average views)"
+msgstr ""
+
+#: assets/js/editor.js:1423
+msgid "Audience breakdowns"
+msgstr ""
+
+#: assets/js/editor.js:1423
+msgid "Add breakdown"
+msgstr ""
+
+#: assets/js/editor.js:1425
+msgid "Rows, one per line: label | percentage"
+msgstr ""
+
+#: assets/js/editor.js:1427
+msgid "Bar colour"
+msgstr ""
+
+#: assets/js/editor.js:1445
+msgid "Eyebrow"
+msgstr ""
+
+#: assets/js/editor.js:1446
+msgid "Hero heading"
+msgstr ""
+
+#: assets/js/editor.js:1447
+msgid "One or two sentences that say what you do and for whom."
+msgstr ""
+
+#: assets/js/editor.js:1469
+msgid "Background photo"
+msgstr ""
+
+#: assets/js/editor.js:1473
+msgid "Focal point"
+msgstr ""
+
+#: assets/js/editor.js:1481
+msgid "Shade over the photo (%)"
+msgstr ""
+
+#: assets/js/editor.js:1486
+msgid "Framed card"
+msgstr ""
+
+#: assets/js/editor.js:1486
+msgid "Full bleed"
+msgstr ""
+
+#: assets/js/editor.js:1486
+msgid "Split: text beside the photo"
+msgstr ""
+
+#: assets/js/editor.js:1489
+msgid "Short"
+msgstr ""
+
+#: assets/js/editor.js:1492
+msgid "Show scroll cue"
+msgstr ""
+
+#: assets/js/editor.js:1499
+msgid "Key figures card"
+msgstr ""
+
+#: assets/js/editor.js:1500
+msgid "Card title"
+msgstr ""
+
+#: blocks/author-cards/block.json
+msgctxt "block title"
+msgid "Author cards"
+msgstr ""
+
+#: blocks/author-cards/block.json
+msgctxt "block description"
+msgid "Contributors with their photo, role, short biography, number of articles and latest article, linked to their author archive. Reads the authors from the site's users."
+msgstr ""
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "authors"
+msgstr ""
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "writers"
+msgstr ""
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "contributors"
+msgstr ""
+
+#: blocks/author-cards/block.json
+#: blocks/credits/block.json
+#: blocks/doctors/block.json
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "team"
+msgstr ""
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "masthead"
+msgstr ""
+
+#: blocks/awards/block.json
+msgctxt "block title"
+msgid "Awards list"
+msgstr ""
+
+#: blocks/awards/block.json
+msgctxt "block description"
+msgid "Awards and recognition as a ruled list: year, award programme with its mark, category, project and level, with an optional summary line."
+msgstr ""
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "awards"
+msgstr ""
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "recognition"
+msgstr ""
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "prizes"
+msgstr ""
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "press"
+msgstr ""
+
+#: blocks/awards/block.json
+#: blocks/marquee/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "agency"
+msgstr ""
+
+#: blocks/case-cards/block.json
+msgctxt "block title"
+msgid "Case study cards"
+msgstr ""
+
+#: blocks/case-cards/block.json
+msgctxt "block description"
+msgid "Case studies with client, sector, the headline result and an image."
+msgstr ""
+
+#: blocks/case-cards/block.json
+msgctxt "block keyword"
+msgid "cases"
+msgstr ""
+
+#: blocks/case-cards/block.json
+#: blocks/project-grid/block.json
+#: blocks/project-index/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "projects"
+msgstr ""
+
+#: blocks/case-cards/block.json
+#: blocks/project-grid/block.json
+#: blocks/project-index/block.json
+#: blocks/series/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "portfolio"
+msgstr ""
+
+#: blocks/case-cards/block.json
+msgctxt "block keyword"
+msgid "results"
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block title"
+msgid "Certifications"
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block description"
+msgid "Management system and product certificates as drawn badges with the standard, scope, certificate number and validity. No third-party logos are used."
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "certificates"
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "iso"
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "quality"
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "accreditation"
+msgstr ""
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "compliance"
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block title"
+msgid "Changelog"
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block description"
+msgid "Release notes as a dated list: version, date, title, a short summary and the changes tagged as new, improved or fixed. Each release gets its own anchor."
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "changelog"
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "release notes"
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "updates"
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "versions"
+msgstr ""
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "what is new"
+msgstr ""
+
+#: blocks/compare/block.json
+msgctxt "block title"
+msgid "Feature comparison"
+msgstr ""
+
+#: blocks/compare/block.json
+msgctxt "block description"
+msgid "A feature comparison matrix: plans as columns, features in groups as rows, with check marks, dashes or short values, a highlighted column and a sticky header."
+msgstr ""
+
+#: blocks/compare/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr ""
+
+#: blocks/compare/block.json
+#: blocks/packages/block.json
+msgctxt "block keyword"
+msgid "comparison"
+msgstr ""
+
+#: blocks/compare/block.json
+msgctxt "block keyword"
+msgid "matrix"
+msgstr ""
+
+#: blocks/compare/block.json
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "features"
+msgstr ""
+
+#: blocks/compare/block.json
+#: blocks/price-table/block.json
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "plans"
+msgstr ""
+
+#: blocks/compare/block.json
+#: blocks/data-sheet/block.json
+#: blocks/project-index/block.json
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+msgctxt "block title"
+msgid "Contact sheet"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+msgctxt "block description"
+msgid "Frames laid out like a contact sheet: frame numbers, edge printing and the photographer's grease-pencil marks (chosen, maybe, rejected), with a legend that counts them. Each frame can link to a series or a page."
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "contact sheet"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "frames"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+msgctxt "block keyword"
+msgid "film"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+#: blocks/editions/block.json
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "photography"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+msgctxt "block keyword"
+msgid "edit"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+msgctxt "block keyword"
+msgid "selection"
+msgstr ""
+
+#: blocks/contact-sheet/block.json
+#: blocks/feed-grid/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: blocks/credits/block.json
+msgctxt "block title"
+msgid "Credits"
+msgstr ""
+
+#: blocks/credits/block.json
+msgctxt "block description"
+msgid "The people behind a project, grouped by team: role and name on each line, as in film credits."
+msgstr ""
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "credits"
+msgstr ""
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "case study"
+msgstr ""
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "roles"
+msgstr ""
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "colophon"
+msgstr ""
+
+#: blocks/data-sheet/block.json
+msgctxt "block title"
+msgid "Data sheet"
+msgstr ""
+
+#: blocks/data-sheet/block.json
+msgctxt "block description"
+msgid "A project or product data sheet: grouped specification rows with values and units in a monospaced column, a reference code and a note."
+msgstr ""
+
+#: blocks/data-sheet/block.json
+#: blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "specification"
+msgstr ""
+
+#: blocks/data-sheet/block.json
+#: blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "data"
+msgstr ""
+
+#: blocks/data-sheet/block.json
+#: blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "project"
+msgstr ""
+
+#: blocks/data-sheet/block.json
+msgctxt "block keyword"
+msgid "engineering"
+msgstr ""
+
+#: blocks/departments/block.json
+msgctxt "block title"
+msgid "Departments"
+msgstr ""
+
+#: blocks/departments/block.json
+msgctxt "block description"
+msgid "Department or service cards with a drawn icon, a short summary, common conditions and a link."
+msgstr ""
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "department"
+msgstr ""
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "service"
+msgstr ""
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "clinic"
+msgstr ""
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "specialty"
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block title"
+msgid "Section transition"
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block description"
+msgid "A shaped edge that blends one section colour into the next: contour lines, a soft wave, a slant, a dovetail joint or a truss girder."
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "divider"
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "shape"
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "transition"
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "wave"
+msgstr ""
+
+#: blocks/doctors/block.json
+msgctxt "block title"
+msgid "Doctors"
+msgstr ""
+
+#: blocks/doctors/block.json
+msgctxt "block description"
+msgid "Doctor cards or full profiles with portrait, specialty, areas of focus, education, clinic days and an appointment link."
+msgstr ""
+
+#: blocks/doctors/block.json
+msgctxt "block keyword"
+msgid "doctor"
+msgstr ""
+
+#: blocks/doctors/block.json
+msgctxt "block keyword"
+msgid "physician"
+msgstr ""
+
+#: blocks/doctors/block.json
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "profile"
+msgstr ""
+
+#: blocks/drawings/block.json
+msgctxt "block title"
+msgid "Drawing viewer"
+msgstr ""
+
+#: blocks/drawings/block.json
+msgctxt "block description"
+msgid "Plans, sections and elevations as line drawings on one sheet, switched with tabs, each with its own caption, scale, scale bar and north arrow. Without JavaScript every drawing is shown one after another."
+msgstr ""
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "plan"
+msgstr ""
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "section"
+msgstr ""
+
+#: blocks/drawings/block.json
+#: blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "drawing"
+msgstr ""
+
+#: blocks/drawings/block.json
+#: blocks/materials/block.json
+#: blocks/project-data/block.json
+#: blocks/project-index/block.json
+msgctxt "block keyword"
+msgid "architecture"
+msgstr ""
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "elevation"
+msgstr ""
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "site plan"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block title"
+msgid "Print editions"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block description"
+msgid "Fine-art prints for sale by enquiry: an image, the series and year, the paper, and a real table of sizes with edition size, price and availability. Each print has an enquiry link that writes a WhatsApp message or an email; nothing is sold or stored by the site."
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "prints"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "editions"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "fine art"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "price list"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "shop"
+msgstr ""
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "enquiry"
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block title"
+msgid "Events"
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block description"
+msgid "Upcoming events such as tasting nights, workshops or concerts: date, time, price, seats and a booking link. Past dates hide themselves. Optionally adds Event structured data."
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "events"
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "tasting"
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "dinner"
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr ""
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "tickets"
+msgstr ""
+
+#: blocks/facts/block.json
+msgctxt "block title"
+msgid "Key facts"
+msgstr ""
+
+#: blocks/facts/block.json
+msgctxt "block description"
+msgid "A definition list of plain facts about the organisation: founded, location, people, numbers."
+msgstr ""
+
+#: blocks/facts/block.json
+#: blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "facts"
+msgstr ""
+
+#: blocks/facts/block.json
+msgctxt "block keyword"
+msgid "about"
+msgstr ""
+
+#: blocks/facts/block.json
+msgctxt "block keyword"
+msgid "company"
+msgstr ""
+
+#: blocks/facts/block.json
+msgctxt "block keyword"
+msgid "details"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+msgctxt "block title"
+msgid "Feed grid"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+msgctxt "block description"
+msgid "Your own photos as a square social-feed grid with a hover overlay (likes, comments, type) and a lightbox with captions, arrow keys and Esc. Nothing is fetched from any platform; without JavaScript each tile links to the full image."
+msgstr ""
+
+#: blocks/feed-grid/block.json
+msgctxt "block keyword"
+msgid "feed"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "gallery"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+#: blocks/link-bio/block.json
+#: blocks/media-kit/block.json
+#: blocks/promo-codes/block.json
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "creator"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+#: blocks/link-bio/block.json
+#: blocks/media-kit/block.json
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "influencer"
+msgstr ""
+
+#: blocks/feed-grid/block.json
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "photos"
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block title"
+msgid "Hero"
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block description"
+msgid "Opening section with a large, art-directed photo, your heading and buttons, and an optional key-figures card."
+msgstr ""
+
+#: blocks/hero/block.json
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block keyword"
+msgid "cover"
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block keyword"
+msgid "header"
+msgstr ""
+
+#: blocks/hero/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block title"
+msgid "Lookbook hotspots"
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block description"
+msgid "A room photo with numbered points on the pieces in it and an accessible, numbered list of those pieces with links."
+msgstr ""
+
+#: blocks/hotspots/block.json
+#: blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "lookbook"
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "hotspot"
+msgstr ""
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "room"
+msgstr ""
+
+#: blocks/hotspots/block.json
+#: blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "shop the look"
+msgstr ""
+
+#: blocks/hours/block.json
+msgctxt "block title"
+msgid "Opening hours"
+msgstr ""
+
+#: blocks/hours/block.json
+msgctxt "block description"
+msgid "Weekly opening hours with today highlighted, plus phone and WhatsApp appointment buttons."
+msgstr ""
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "hours"
+msgstr ""
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "opening"
+msgstr ""
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "appointment"
+msgstr ""
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr ""
+
+#: blocks/hse-stats/block.json
+msgctxt "block title"
+msgid "Safety statistics"
+msgstr ""
+
+#: blocks/hse-stats/block.json
+msgctxt "block description"
+msgid "A health and safety dashboard: a live count of days since the last lost-time injury and key indicators with a five-year trend, a target and the change against the previous year."
+msgstr ""
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "safety"
+msgstr ""
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "hse"
+msgstr ""
+
+#: blocks/hse-stats/block.json
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "statistics"
+msgstr ""
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "kpi"
+msgstr ""
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "ltifr"
+msgstr ""
+
+#: blocks/integrations/block.json
+msgctxt "block title"
+msgid "Integrations"
+msgstr ""
+
+#: blocks/integrations/block.json
+msgctxt "block description"
+msgid "An integrations grid with icons, categories and a short note for each tool, filterable by category. Every item is listed without JavaScript."
+msgstr ""
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "integrations"
+msgstr ""
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "apps"
+msgstr ""
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "connectors"
+msgstr ""
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "api"
+msgstr ""
+
+#: blocks/integrations/block.json
+#: blocks/logo-wall/block.json
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "partners"
+msgstr ""
+
+#: blocks/issue-covers/block.json
+msgctxt "block title"
+msgid "Issue covers"
+msgstr ""
+
+#: blocks/issue-covers/block.json
+msgctxt "block description"
+msgid "An archive of magazine issues as covers: the photo, the masthead, the issue number, date and theme, and the cover lines. The current issue can be marked."
+msgstr ""
+
+#: blocks/issue-covers/block.json
+msgctxt "block keyword"
+msgid "issues"
+msgstr ""
+
+#: blocks/issue-covers/block.json
+msgctxt "block keyword"
+msgid "covers"
+msgstr ""
+
+#: blocks/issue-covers/block.json
+#: blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "archive"
+msgstr ""
+
+#: blocks/issue-covers/block.json
+#: blocks/issue-toc/block.json
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "magazine"
+msgstr ""
+
+#: blocks/issue-covers/block.json
+msgctxt "block keyword"
+msgid "back issues"
+msgstr ""
+
+#: blocks/issue-toc/block.json
+msgctxt "block title"
+msgid "Issue contents"
+msgstr ""
+
+#: blocks/issue-toc/block.json
+msgctxt "block description"
+msgid "The table of contents of a magazine issue: issue number, theme and date, then every story with its number, section, author and reading time. Lists the posts of a tag automatically, or the stories you add by hand."
+msgstr ""
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "issue"
+msgstr ""
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr ""
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "table of contents"
+msgstr ""
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "toc"
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block title"
+msgid "Job listings"
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block description"
+msgid "Open positions as expandable rows with department, location, contract type, experience and closing date, the role, requirements and an apply link. Positions past their closing date are marked closed."
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "jobs"
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "careers"
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "vacancies"
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "hiring"
+msgstr ""
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "recruitment"
+msgstr ""
+
+#: blocks/kinetic/block.json
+msgctxt "block title"
+msgid "Kinetic heading"
+msgstr ""
+
+#: blocks/kinetic/block.json
+msgctxt "block description"
+msgid "An oversized heading in which one word changes in turn, twice through the list, then rests on the first word. Every word stays in the heading text for screen readers and search engines; without JavaScript or with reduced motion the first word stays."
+msgstr ""
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "heading"
+msgstr ""
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "kinetic"
+msgstr ""
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "rotating"
+msgstr ""
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "headline"
+msgstr ""
+
+#: blocks/link-bio/block.json
+msgctxt "block title"
+msgid "Link in bio"
+msgstr ""
+
+#: blocks/link-bio/block.json
+msgctxt "block description"
+msgid "A creator's link-in-bio card: a round photo, name, handle, a short bio, a few figures, big link buttons in your palette colours and small social links drawn as simple generic icons."
+msgstr ""
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "link in bio"
+msgstr ""
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "links"
+msgstr ""
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr ""
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "avatar"
+msgstr ""
+
+#: blocks/location/block.json
+msgctxt "block title"
+msgid "Location card"
+msgstr ""
+
+#: blocks/location/block.json
+msgctxt "block description"
+msgid "Address, hours and contacts with a drawn map artwork and a link to open the location in a map app. No third-party embed."
+msgstr ""
+
+#: blocks/location/block.json
+#: blocks/offices/block.json
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr ""
+
+#: blocks/location/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr ""
+
+#: blocks/location/block.json
+#: blocks/offices/block.json
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr ""
+
+#: blocks/location/block.json
+msgctxt "block keyword"
+msgid "office"
+msgstr ""
+
+#: blocks/logo-wall/block.json
+msgctxt "block title"
+msgid "Logo wall"
+msgstr ""
+
+#: blocks/logo-wall/block.json
+msgctxt "block description"
+msgid "Client or partner logos (inline SVG) in one muted tone, as a calm grid or a slow marquee."
+msgstr ""
+
+#: blocks/logo-wall/block.json
+msgctxt "block keyword"
+msgid "logos"
+msgstr ""
+
+#: blocks/logo-wall/block.json
+msgctxt "block keyword"
+msgid "clients"
+msgstr ""
+
+#: blocks/logo-wall/block.json
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "marquee"
+msgstr ""
+
+#: blocks/lookbook/block.json
+msgctxt "block title"
+msgid "Lookbook viewer"
+msgstr ""
+
+#: blocks/lookbook/block.json
+msgctxt "block description"
+msgid "A fashion lookbook as a full-bleed sequence of looks: look numbers, the pieces in each look with links, and a shop-the-look link. A scrollable rail with previous and next buttons, or an editorial stack with alternating frames."
+msgstr ""
+
+#: blocks/lookbook/block.json
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "fashion"
+msgstr ""
+
+#: blocks/lookbook/block.json
+#: blocks/products/block.json
+msgctxt "block keyword"
+msgid "collection"
+msgstr ""
+
+#: blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "look"
+msgstr ""
+
+#: blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "campaign"
+msgstr ""
+
+#: blocks/marquee/block.json
+msgctxt "block title"
+msgid "Text marquee"
+msgstr ""
+
+#: blocks/marquee/block.json
+msgctxt "block description"
+msgid "A band of large words that loops sideways, for services, values or a slogan. Screen readers hear the words once; with reduced motion the band stands still."
+msgstr ""
+
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "ticker"
+msgstr ""
+
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "words"
+msgstr ""
+
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "band"
+msgstr ""
+
+#: blocks/materials/block.json
+msgctxt "block title"
+msgid "Material palette"
+msgstr ""
+
+#: blocks/materials/block.json
+msgctxt "block description"
+msgid "The materials of a building or a practice as a row of large samples: the material, where it comes from, its finish and where it is used."
+msgstr ""
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "materials"
+msgstr ""
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "palette"
+msgstr ""
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "stone"
+msgstr ""
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "timber"
+msgstr ""
+
+#: blocks/materials/block.json
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "finish"
+msgstr ""
+
+#: blocks/media-kit/block.json
+msgctxt "block title"
+msgid "Media kit figures"
+msgstr ""
+
+#: blocks/media-kit/block.json
+msgctxt "block description"
+msgid "A media kit at a glance: platform cards with audience size and engagement, and audience breakdowns (age, gender, cities) as labelled bars whose numbers are always written out."
+msgstr ""
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "media kit"
+msgstr ""
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "audience"
+msgstr ""
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "demographics"
+msgstr ""
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "engagement"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block title"
+msgid "Restaurant menu"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block description"
+msgid "A menu that reads like a printed one: sections, dishes with descriptions, prices with dotted leaders, diet and allergen markers, seasonal tags and a legend. Optionally adds Menu structured data for search engines."
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr ""
+
+#: blocks/menu/block.json
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "restaurant"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "food"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "drinks"
+msgstr ""
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block title"
+msgid "Newsletter signup"
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block description"
+msgid "A newsletter signup band: a promise, what subscribers get, an email field and a button. Connect it to your mailing service by entering the form address; without one it works as a design preview."
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "signup"
+msgstr ""
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "mailing list"
+msgstr ""
+
+#: blocks/now-list/block.json
+msgctxt "block title"
+msgid "Now list"
+msgstr ""
+
+#: blocks/now-list/block.json
+msgctxt "block description"
+msgid "A \"now\" page list: what you are reading, cooking, growing or working on at the moment, with the date of the last update and the place."
+msgstr ""
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "now"
+msgstr ""
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "now page"
+msgstr ""
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "currently"
+msgstr ""
+
+#: blocks/now-list/block.json
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "status"
+msgstr ""
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "personal"
+msgstr ""
+
+#: blocks/offices/block.json
+msgctxt "block title"
+msgid "Office locations"
+msgstr ""
+
+#: blocks/offices/block.json
+msgctxt "block description"
+msgid "Offices, plants and project sites as a list with addresses and contacts, plus a drawn survey-style map plotted from their coordinates."
+msgstr ""
+
+#: blocks/offices/block.json
+msgctxt "block keyword"
+msgid "offices"
+msgstr ""
+
+#: blocks/offices/block.json
+msgctxt "block keyword"
+msgid "locations"
+msgstr ""
+
+#: blocks/offices/block.json
+msgctxt "block keyword"
+msgid "plants"
+msgstr ""
+
+#: blocks/packages/block.json
+msgctxt "block title"
+msgid "Package comparison"
+msgstr ""
+
+#: blocks/packages/block.json
+msgctxt "block description"
+msgid "Packages with transparent prices and an accessible comparison table of what each one includes."
+msgstr ""
+
+#: blocks/packages/block.json
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "packages"
+msgstr ""
+
+#: blocks/packages/block.json
+msgctxt "block keyword"
+msgid "check-up"
+msgstr ""
+
+#: blocks/packages/block.json
+#: blocks/price-table/block.json
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "pricing"
+msgstr ""
+
+#: blocks/photo-diary/block.json
+msgctxt "block title"
+msgid "Photo diary"
+msgstr ""
+
+#: blocks/photo-diary/block.json
+msgctxt "block description"
+msgid "Photos as a notebook spread: taped prints with a date, a place and a short handwritten-style caption, as a scattered spread, an even grid or a strip."
+msgstr ""
+
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "photo diary"
+msgstr ""
+
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "journal"
+msgstr ""
+
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "notebook"
+msgstr ""
+
+#: blocks/price-table/block.json
+msgctxt "block title"
+msgid "Price table"
+msgstr ""
+
+#: blocks/price-table/block.json
+msgctxt "block description"
+msgid "Subscription plans side by side with a monthly / yearly switch that works without JavaScript, a highlighted plan, per-plan notes and a tax footnote."
+msgstr ""
+
+#: blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "subscription"
+msgstr ""
+
+#: blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "monthly"
+msgstr ""
+
+#: blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "yearly"
+msgstr ""
+
+#: blocks/price-table/block.json
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "saas"
+msgstr ""
+
+#: blocks/pricing/block.json
+msgctxt "block title"
+msgid "Engagement models"
+msgstr ""
+
+#: blocks/pricing/block.json
+msgctxt "block description"
+msgid "Packages or engagement models side by side, with an optional switch between two price sets."
+msgstr ""
+
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "models"
+msgstr ""
+
+#: blocks/process/block.json
+msgctxt "block title"
+msgid "Process / timeline"
+msgstr ""
+
+#: blocks/process/block.json
+msgctxt "block description"
+msgid "Numbered steps or a dated timeline. A progress line draws as the visitor scrolls."
+msgstr ""
+
+#: blocks/process/block.json
+msgctxt "block keyword"
+msgid "process"
+msgstr ""
+
+#: blocks/process/block.json
+msgctxt "block keyword"
+msgid "steps"
+msgstr ""
+
+#: blocks/process/block.json
+#: blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "timeline"
+msgstr ""
+
+#: blocks/process/block.json
+#: blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "history"
+msgstr ""
+
+#: blocks/products/block.json
+msgctxt "block title"
+msgid "Product cards"
+msgstr ""
+
+#: blocks/products/block.json
+msgctxt "block description"
+msgid "Catalogue cards for products without a shop: a second photo (another angle or a detail) on hover and focus, collection, material, finish dots and a price from."
+msgstr ""
+
+#: blocks/products/block.json
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "product"
+msgstr ""
+
+#: blocks/products/block.json
+msgctxt "block keyword"
+msgid "catalogue"
+msgstr ""
+
+#: blocks/products/block.json
+#: blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "furniture"
+msgstr ""
+
+#: blocks/project-data/block.json
+msgctxt "block title"
+msgid "Project data"
+msgstr ""
+
+#: blocks/project-data/block.json
+msgctxt "block description"
+msgid "The key facts of a building project as a quiet panel: two or three large figures, then labelled rows (client, location, programme, status, team) and a note."
+msgstr ""
+
+#: blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "building"
+msgstr ""
+
+#: blocks/project-grid/block.json
+msgctxt "block title"
+msgid "Project grid"
+msgstr ""
+
+#: blocks/project-grid/block.json
+msgctxt "block description"
+msgid "Project cards that visitors can filter by sector and country. The filters are plain links, so they work without JavaScript; with JavaScript the grid filters in place."
+msgstr ""
+
+#: blocks/project-grid/block.json
+#: blocks/project-index/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr ""
+
+#: blocks/project-grid/block.json
+msgctxt "block keyword"
+msgid "references"
+msgstr ""
+
+#: blocks/project-grid/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "case studies"
+msgstr ""
+
+#: blocks/project-index/block.json
+msgctxt "block title"
+msgid "Project index"
+msgstr ""
+
+#: blocks/project-index/block.json
+msgctxt "block description"
+msgid "Projects as a typographic index table (year, project, location, typology, status, area) or as a grid of images, with typology filters and a view switch. Filters and the switch are plain links, so they work without JavaScript; with JavaScript they act in place and a table row previews its image."
+msgstr ""
+
+#: blocks/project-index/block.json
+msgctxt "block keyword"
+msgid "index"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block title"
+msgid "Discount codes"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block description"
+msgid "Favourite products and discount codes as cards: brand, offer, the code with a copy button, validity and a link. The code is always shown as text, so it can be copied by hand without JavaScript."
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "discount"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "coupon"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "promo code"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "affiliate"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "favourites"
+msgstr ""
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "copy"
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block title"
+msgid "Reading list"
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block description"
+msgid "Books, records and podcasts as a shelf of drawn covers or a list: title, author, the year, a status (reading, read, next, set aside), a short note and a rating."
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "reading list"
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "books"
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "bookshelf"
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "listening"
+msgstr ""
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "library"
+msgstr ""
+
+#: blocks/reel/block.json
+msgctxt "block title"
+msgid "Still reel"
+msgstr ""
+
+#: blocks/reel/block.json
+msgctxt "block description"
+msgid "A sequence of stills that plays like a short reel: frames cross-fade in turn with a frame counter, and pause on hover or with a pause button. Without JavaScript or with reduced motion the first frame is shown; there is no video file."
+msgstr ""
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "reel"
+msgstr ""
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "stills"
+msgstr ""
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "slideshow"
+msgstr ""
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "showreel"
+msgstr ""
+
+#: blocks/reels/block.json
+msgctxt "block title"
+msgid "Reels rail"
+msgstr ""
+
+#: blocks/reels/block.json
+msgctxt "block description"
+msgid "Short vertical videos as 9:16 cards with poster images. A muted clip plays on hover or with its play button and always has a visible pause; keyboard users get the same button. With reduced motion nothing plays by itself, and without JavaScript every card links to its video."
+msgstr ""
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "reels"
+msgstr ""
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "shorts"
+msgstr ""
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "vertical video"
+msgstr ""
+
+#: blocks/reels/block.json
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "stories"
+msgstr ""
+
+#: blocks/request-form/block.json
+msgctxt "block title"
+msgid "Request form"
+msgstr ""
+
+#: blocks/request-form/block.json
+msgctxt "block description"
+msgid "A request form (demo, quote, call back) that writes the answers into a WhatsApp message or an email. Nothing is stored or sent by the site; the visitor sends the message."
+msgstr ""
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr ""
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "demo"
+msgstr ""
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "quote"
+msgstr ""
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "lead"
+msgstr ""
+
+#: blocks/request-form/block.json
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block title"
+msgid "Reservation"
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block description"
+msgid "Table bookings without a booking service: a band with today's opening status and call, WhatsApp and booking buttons, a request form that writes a WhatsApp message, or a sticky action bar for phones."
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "reservation"
+msgstr ""
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: blocks/series/block.json
+msgctxt "block title"
+msgid "Series viewer"
+msgstr ""
+
+#: blocks/series/block.json
+msgctxt "block description"
+msgid "A photographic series as a sequence of frames with captions (title, place, date, camera). A switch turns the sequence into a contact sheet without JavaScript; with JavaScript every frame opens in a full-screen viewer with arrow keys, Esc and a contact-sheet grid."
+msgstr ""
+
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "series"
+msgstr ""
+
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "sequence"
+msgstr ""
+
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "viewer"
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block title"
+msgid "Sidenote"
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block description"
+msgid "A numbered note in the margin of an article. On wide screens it sits in the margin beside the paragraph; on narrow screens it appears inline, set smaller."
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "sidenote"
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "footnote"
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "margin note"
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "annotation"
+msgstr ""
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "aside"
+msgstr ""
+
+#: blocks/size-guide/block.json
+msgctxt "block title"
+msgid "Size guide"
+msgstr ""
+
+#: blocks/size-guide/block.json
+msgctxt "block description"
+msgid "A size chart with a centimetre / inch switch, an optional highlighted size, fit notes and a how-to-measure list. Values are written in centimetres; the switch converts them in the browser, and the chart reads in centimetres without JavaScript."
+msgstr ""
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "size"
+msgstr ""
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "size guide"
+msgstr ""
+
+#: blocks/size-guide/block.json
+#: blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "measurements"
+msgstr ""
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "fit"
+msgstr ""
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "chart"
+msgstr ""
+
+#: blocks/spec-sheet/block.json
+msgctxt "block title"
+msgid "Dimension sheet"
+msgstr ""
+
+#: blocks/spec-sheet/block.json
+msgctxt "block description"
+msgid "Product dimensions as a measured shop drawing (front and side views) with a specification table: materials, finish, lead time, care and warranty."
+msgstr ""
+
+#: blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "dimensions"
+msgstr ""
+
+#: blocks/stats/block.json
+msgctxt "block title"
+msgid "Key figures"
+msgstr ""
+
+#: blocks/stats/block.json
+msgctxt "block description"
+msgid "Large numbers with context. Counts up once when scrolled into view; always shows the final value without JavaScript."
+msgstr ""
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "stats"
+msgstr ""
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "numbers"
+msgstr ""
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "counter"
+msgstr ""
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "figures"
+msgstr ""
+
+#: blocks/status/block.json
+msgctxt "block title"
+msgid "Status strip"
+msgstr ""
+
+#: blocks/status/block.json
+msgctxt "block description"
+msgid "Service status and uptime: an overall state, components with their uptime and a bar for each of the last days, and a link to the full status page. A one-line strip or a full panel."
+msgstr ""
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "uptime"
+msgstr ""
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "availability"
+msgstr ""
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "incidents"
+msgstr ""
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "sla"
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block title"
+msgid "Stockists"
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block description"
+msgid "Where to see and buy the collection: your own showroom and the shops that carry it, grouped by city with a city filter, address, hours, phone, what each shop carries and a map link."
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "stockists"
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "stores"
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "retailers"
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "where to buy"
+msgstr ""
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "showroom"
+msgstr ""
+
+#: blocks/story-grid/block.json
+msgctxt "block title"
+msgid "Story grid"
+msgstr ""
+
+#: blocks/story-grid/block.json
+msgctxt "block description"
+msgid "Latest stories as a magazine front: a lead story with a large photo and smaller stories around it, or a row, a numbered list or a compact index. Pulls real posts, filtered by section or tag; each card shows the section, title, standfirst, author and reading time."
+msgstr ""
+
+#: blocks/story-grid/block.json
+#: blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr ""
+
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "front page"
+msgstr ""
+
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "latest"
+msgstr ""
+
+#: blocks/swatches/block.json
+msgctxt "block title"
+msgid "Finish swatches"
+msgstr ""
+
+#: blocks/swatches/block.json
+msgctxt "block description"
+msgid "A visual, keyboard-friendly finish and material picker: choose a swatch to read about it. It does not change a price or an order."
+msgstr ""
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "swatch"
+msgstr ""
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "material"
+msgstr ""
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "fabric"
+msgstr ""
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "colour"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Tabs"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid "Accessible tabs with text, points, an image and a link per tab. Without JavaScript all panels are shown in sequence."
+msgstr ""
+
+#: blocks/tabs/block.json
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "situations"
+msgstr ""
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "switcher"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block title"
+msgid "Team"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block description"
+msgid "People with portrait, role and a short bio."
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "people"
+msgstr ""
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "staff"
+msgstr ""
+
+#: blocks/testimonials/block.json
+msgctxt "block title"
+msgid "Testimonials"
+msgstr ""
+
+#: blocks/testimonials/block.json
+msgctxt "block description"
+msgid "Client quotes as a swipeable, keyboard-accessible carousel built on native scroll snapping."
+msgstr ""
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "testimonials"
+msgstr ""
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "quotes"
+msgstr ""
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "carousel"
+msgstr ""
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "reviews"
+msgstr ""
+
+#: blocks/tour/block.json
+msgctxt "block title"
+msgid "Product tour"
+msgstr ""
+
+#: blocks/tour/block.json
+msgctxt "block description"
+msgid "A tabbed product tour with drawn interface screens in a browser or phone frame: a label, title, text and points per tab, an SVG screen or an image, and a caption. One item shows a single framed screen."
+msgstr ""
+
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "tour"
+msgstr ""
+
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "screens"
+msgstr ""
+
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "mockup"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block title"
+msgid "Traceability panel"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block description"
+msgid "Where a product is made, step by step: fibre, yarn, weaving, dyeing, cutting and sewing, each with the partner, the place and the distance, joined by a drawn thread. Adds up the distance travelled."
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "traceability"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "supply chain"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "made in"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "sustainability"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "fibre"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "mill"
+msgstr ""
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "atelier"
+msgstr ""
+
+#: blocks/work-grid/block.json
+msgctxt "block title"
+msgid "Work grid"
+msgstr ""
+
+#: blocks/work-grid/block.json
+msgctxt "block description"
+msgid "Case studies as a large mosaic or an index list, with a second frame on hover and discipline filters. The filters are plain links, so they work without JavaScript; with JavaScript the grid filters in place and a label follows the pointer."
+msgstr ""
+
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "work"
+msgstr ""
+
+#: blocks/year-archive/block.json
+msgctxt "block title"
+msgid "Year archive"
+msgstr ""
+
+#: blocks/year-archive/block.json
+msgctxt "block description"
+msgid "Every published post grouped by year on a timeline, newest first, with the date, section and reading time of each post, and optional milestones (\"moved to the coast\") placed in their year."
+msgstr ""
+
+#: blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "years"
+msgstr ""

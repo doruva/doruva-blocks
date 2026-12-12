@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/jobs",
+	"version": "1.3.0",
+	"title": "Job listings",
+	"category": "doruva",
+	"icon": "id-alt",
+	"description": "Open positions as expandable rows with department, location, contract type, experience and closing date, the role, requirements and an apply link. Positions past their closing date are marked closed.",
+	"keywords": [ "jobs", "careers", "vacancies", "hiring", "recruitment" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"applyEmail": { "type": "string", "default": "" },
+		"note": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

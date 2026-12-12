@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/packages",
+	"version": "1.1.0",
+	"title": "Package comparison",
+	"category": "doruva",
+	"icon": "list-view",
+	"description": "Packages with transparent prices and an accessible comparison table of what each one includes.",
+	"keywords": [
+		"packages",
+		"check-up",
+		"pricing",
+		"comparison"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"packages": {
+			"type": "array",
+			"default": []
+		},
+		"rows": {
+			"type": "array",
+			"default": []
+		},
+		"caption": {
+			"type": "string",
+			"default": ""
+		},
+		"note": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

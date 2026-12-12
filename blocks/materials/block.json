@@ -1,0 +1,26 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/materials",
+	"version": "1.7.0",
+	"title": "Material palette",
+	"category": "doruva",
+	"icon": "art",
+	"description": "The materials of a building or a practice as a row of large samples: the material, where it comes from, its finish and where it is used.",
+	"keywords": [ "materials", "palette", "stone", "timber", "architecture", "finish" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"columns": { "type": "number", "default": 4 },
+		"shape": { "type": "string", "default": "square" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

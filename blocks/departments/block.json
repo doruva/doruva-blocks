@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/departments",
+	"version": "1.1.0",
+	"title": "Departments",
+	"category": "doruva",
+	"icon": "grid-view",
+	"description": "Department or service cards with a drawn icon, a short summary, common conditions and a link.",
+	"keywords": [
+		"department",
+		"service",
+		"clinic",
+		"specialty"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"columns": {
+			"type": "number",
+			"default": 3
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

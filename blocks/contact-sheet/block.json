@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/contact-sheet",
+	"version": "1.11.0",
+	"title": "Contact sheet",
+	"category": "doruva",
+	"icon": "grid-view",
+	"description": "Frames laid out like a contact sheet: frame numbers, edge printing and the photographer's grease-pencil marks (chosen, maybe, rejected), with a legend that counts them. Each frame can link to a series or a page.",
+	"keywords": [ "contact sheet", "frames", "film", "photography", "edit", "selection", "grid" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"edge": { "type": "string", "default": "" },
+		"columns": { "type": "number", "default": 6 },
+		"tone": { "type": "string", "default": "dark" },
+		"showLegend": { "type": "boolean", "default": true },
+		"showNotes": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

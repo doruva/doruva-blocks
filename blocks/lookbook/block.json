@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/lookbook",
+	"version": "1.9.0",
+	"title": "Lookbook viewer",
+	"category": "doruva",
+	"icon": "images-alt2",
+	"description": "A fashion lookbook as a full-bleed sequence of looks: look numbers, the pieces in each look with links, and a shop-the-look link. A scrollable rail with previous and next buttons, or an editorial stack with alternating frames.",
+	"keywords": [ "lookbook", "fashion", "collection", "look", "campaign", "shop the look" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"layout": { "type": "string", "default": "rail" },
+		"label": { "type": "string", "default": "" },
+		"linkText": { "type": "string", "default": "" },
+		"priority": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

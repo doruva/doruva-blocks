@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/marquee",
+	"version": "1.6.0",
+	"title": "Text marquee",
+	"category": "doruva",
+	"icon": "leftright",
+	"description": "A band of large words that loops sideways, for services, values or a slogan. Screen readers hear the words once; with reduced motion the band stands still.",
+	"keywords": [ "marquee", "ticker", "words", "band", "agency" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"words": { "type": "string", "default": "" },
+		"separator": { "type": "string", "default": "slash" },
+		"size": { "type": "string", "default": "large" },
+		"style": { "type": "string", "default": "mixed" },
+		"direction": { "type": "string", "default": "left" },
+		"speed": { "type": "number", "default": 32 },
+		"label": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

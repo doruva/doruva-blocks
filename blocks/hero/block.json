@@ -1,0 +1,72 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/hero",
+	"version": "1.0.0",
+	"title": "Hero",
+	"category": "doruva",
+	"icon": "cover-image",
+	"description": "Opening section with a large, art-directed photo, your heading and buttons, and an optional key-figures card.",
+	"keywords": [
+		"hero",
+		"cover",
+		"header",
+		"banner"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"mediaId": {
+			"type": "number",
+			"default": 0
+		},
+		"focalX": {
+			"type": "number",
+			"default": 50
+		},
+		"focalY": {
+			"type": "number",
+			"default": 50
+		},
+		"overlay": {
+			"type": "number",
+			"default": 60
+		},
+		"height": {
+			"type": "string",
+			"default": "tall"
+		},
+		"variant": {
+			"type": "string",
+			"default": "framed"
+		},
+		"asideTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"asideItems": {
+			"type": "array",
+			"default": []
+		},
+		"scrollCue": {
+			"type": "boolean",
+			"default": true
+		},
+		"priority": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

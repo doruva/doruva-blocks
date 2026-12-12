@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/feed-grid",
+	"version": "1.12.0",
+	"title": "Feed grid",
+	"category": "doruva",
+	"icon": "grid-view",
+	"description": "Your own photos as a square social-feed grid with a hover overlay (likes, comments, type) and a lightbox with captions, arrow keys and Esc. Nothing is fetched from any platform; without JavaScript each tile links to the full image.",
+	"keywords": [ "feed", "grid", "gallery", "lightbox", "creator", "influencer", "photos" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"columns": { "type": "number", "default": 3 },
+		"label": { "type": "string", "default": "" },
+		"handle": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "" },
+		"buttonUrl": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

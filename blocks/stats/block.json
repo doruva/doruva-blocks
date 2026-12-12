@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/stats",
+	"version": "1.0.0",
+	"title": "Key figures",
+	"category": "doruva",
+	"icon": "chart-bar",
+	"description": "Large numbers with context. Counts up once when scrolled into view; always shows the final value without JavaScript.",
+	"keywords": [
+		"stats",
+		"numbers",
+		"counter",
+		"figures"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"tone": {
+			"type": "string",
+			"default": "light"
+		},
+		"columns": {
+			"type": "number",
+			"default": 4
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,65 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/status",
+	"version": "1.10.0",
+	"title": "Status strip",
+	"category": "doruva",
+	"icon": "heart",
+	"description": "Service status and uptime: an overall state, components with their uptime and a bar for each of the last days, and a link to the full status page. A one-line strip or a full panel.",
+	"keywords": [
+		"status",
+		"uptime",
+		"availability",
+		"incidents",
+		"sla"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"title": {
+			"type": "string",
+			"default": ""
+		},
+		"state": {
+			"type": "string",
+			"default": "ok"
+		},
+		"layout": {
+			"type": "string",
+			"default": "full"
+		},
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"period": {
+			"type": "string",
+			"default": ""
+		},
+		"note": {
+			"type": "string",
+			"default": ""
+		},
+		"linkText": {
+			"type": "string",
+			"default": ""
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

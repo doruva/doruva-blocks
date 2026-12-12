@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/now-list",
+	"version": "1.5.0",
+	"title": "Now list",
+	"category": "doruva",
+	"icon": "clock",
+	"description": "A \"now\" page list: what you are reading, cooking, growing or working on at the moment, with the date of the last update and the place.",
+	"keywords": [ "now", "now page", "currently", "status", "personal" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "items": { "type": "array", "default": [] }, "updated": { "type": "string", "default": "" }, "place": { "type": "string", "default": "" }, "layout": { "type": "string", "default": "list" }, "headingLevel": { "type": "number", "default": 3 } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

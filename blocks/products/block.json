@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/products",
+	"version": "1.2.0",
+	"title": "Product cards",
+	"category": "doruva",
+	"icon": "products",
+	"description": "Catalogue cards for products without a shop: a second photo (another angle or a detail) on hover and focus, collection, material, finish dots and a price from.",
+	"keywords": [ "product", "catalogue", "furniture", "collection" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"columns": { "type": "number", "default": 3 },
+		"layout": { "type": "string", "default": "grid" },
+		"label": { "type": "string", "default": "" },
+		"headingLevel": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

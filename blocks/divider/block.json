@@ -1,0 +1,50 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/divider",
+	"version": "1.0.0",
+	"title": "Section transition",
+	"category": "doruva",
+	"icon": "minus",
+	"description": "A shaped edge that blends one section colour into the next: contour lines, a soft wave, a slant, a dovetail joint or a truss girder.",
+	"keywords": [
+		"divider",
+		"shape",
+		"transition",
+		"wave"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"shape": {
+			"type": "string",
+			"default": "contour"
+		},
+		"from": {
+			"type": "string",
+			"default": "base"
+		},
+		"to": {
+			"type": "string",
+			"default": "contrast"
+		},
+		"height": {
+			"type": "number",
+			"default": 120
+		},
+		"flip": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"supports": {
+		"align": [
+			"full"
+		],
+		"anchor": false,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"render": "file:./render.php"
+}

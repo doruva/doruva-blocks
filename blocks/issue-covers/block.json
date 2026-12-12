@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/issue-covers",
+	"version": "1.4.0",
+	"title": "Issue covers",
+	"category": "doruva",
+	"icon": "book-alt",
+	"description": "An archive of magazine issues as covers: the photo, the masthead, the issue number, date and theme, and the cover lines. The current issue can be marked.",
+	"keywords": [ "issues", "covers", "archive", "magazine", "back issues" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "items": { "type": "array", "default": [] }, "masthead": { "type": "string", "default": "" }, "columns": { "type": "number", "default": 4 }, "currentLabel": { "type": "string", "default": "" } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

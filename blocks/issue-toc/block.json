@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/issue-toc",
+	"version": "1.4.0",
+	"title": "Issue contents",
+	"category": "doruva",
+	"icon": "editor-ol",
+	"description": "The table of contents of a magazine issue: issue number, theme and date, then every story with its number, section, author and reading time. Lists the posts of a tag automatically, or the stories you add by hand.",
+	"keywords": [ "issue", "contents", "table of contents", "magazine", "toc" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "number": { "type": "string", "default": "" }, "theme": { "type": "string", "default": "" }, "date": { "type": "string", "default": "" }, "intro": { "type": "string", "default": "" }, "tag": { "type": "string", "default": "" }, "items": { "type": "array", "default": [] }, "linkText": { "type": "string", "default": "" }, "linkUrl": { "type": "string", "default": "" } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

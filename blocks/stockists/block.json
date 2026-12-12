@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/stockists",
+	"version": "1.9.0",
+	"title": "Stockists",
+	"category": "doruva",
+	"icon": "store",
+	"description": "Where to see and buy the collection: your own showroom and the shops that carry it, grouped by city with a city filter, address, hours, phone, what each shop carries and a map link.",
+	"keywords": [ "stockists", "stores", "retailers", "where to buy", "showroom", "map" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"filter": { "type": "boolean", "default": true },
+		"label": { "type": "string", "default": "" },
+		"mapText": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

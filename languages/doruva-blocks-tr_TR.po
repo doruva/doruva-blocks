@@ -1,0 +1,6720 @@
+# Copyright (C) 2026 Doruva
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Doruva Blocks 1.12.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/doruva-blocks\n"
+"POT-Creation-Date: 2026-11-18T07:08:34+00:00\n"
+"PO-Revision-Date: 2026-11-18 03:00+0300\n"
+"Last-Translator: Doruva\n"
+"Language-Team: Türkçe\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: doruva-blocks\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: doruva-blocks.php
+msgid "Doruva Blocks"
+msgstr "Doruva Blocks"
+
+#. Plugin URI of the plugin
+#: doruva-blocks.php
+msgid "https://doruva.com/en/products/wordpress-plugins/doruva-blocks/"
+msgstr "https://doruva.com/urunler/wordpress-eklentileri/doruva-blocks/"
+
+#. Description of the plugin
+#: doruva-blocks.php
+msgid ""
+"Server-rendered design blocks for agency sites: corporate, clinic, product, "
+"engineering, magazine, blog, agency, architecture, restaurant, fashion, "
+"software, photography and content-creator blocks. Edited from the block "
+"sidebar, so content never breaks in the editor."
+msgstr ""
+"Ajans siteleri için sunucuda oluşturulan tasarım blokları: kurumsal, klinik,"
+" ürün, mühendislik, dergi, blog, ajans, mimarlık, restoran, moda, yazılım, "
+"fotoğraf ve içerik üretici blokları. Blok kenar çubuğundan düzenlenir, "
+"böylece içerik düzenleyicide asla bozulmaz."
+
+#. Author of the plugin
+#: doruva-blocks.php includes/class-plugin.php:49
+msgid "Doruva"
+msgstr "Doruva"
+
+#. Author URI of the plugin
+#: doruva-blocks.php
+msgid "https://doruva.com"
+msgstr "https://doruva.com"
+
+#: blocks/author-cards/render.php:30
+msgid "Add authors by their username in the block settings."
+msgstr "Blok ayarlarından yazarları kullanıcı adlarıyla ekleyin."
+
+#. translators: %d: number of articles.
+#: blocks/author-cards/render.php:88
+#, php-format
+msgid "%d article"
+msgid_plural "%d articles"
+msgstr[0] "%d yazı"
+msgstr[1] "%d yazı"
+
+#: blocks/author-cards/render.php:93
+msgid "Latest"
+msgstr "Son yazısı"
+
+#: blocks/awards/render.php:23
+msgid "Add awards in the block settings."
+msgstr "Blok ayarlarından ödül ekleyin."
+
+#. translators: 1: number of award programmes, 2: first year, 3: last year.
+#: blocks/awards/render.php:48
+#, php-format
+msgid "awards from %1$d programme, %2$d–%3$d"
+msgid_plural "awards from %1$d programmes, %2$d–%3$d"
+msgstr[0] "ödül, %1$d ödül programından, %2$d–%3$d"
+msgstr[1] "ödül, %1$d ödül programından, %2$d–%3$d"
+
+#: blocks/case-cards/render.php:23 blocks/work-grid/render.php:34
+msgid "Add case studies in the block settings."
+msgstr "Blok ayarlarından vaka ekleyin."
+
+#: blocks/case-cards/render.php:68
+msgid "Read the case"
+msgstr "Vakayı okuyun"
+
+#: blocks/certifications/render.php:25
+msgid "Add certificates in the block settings."
+msgstr "Blok ayarlarından belge ekleyin."
+
+#: blocks/certifications/render.php:77
+msgid "Certificate"
+msgstr "Belge no."
+
+#: blocks/certifications/render.php:80
+msgid "Valid until"
+msgstr "Geçerlilik"
+
+#: blocks/changelog/render.php:24
+msgid "Add releases in the block settings."
+msgstr "Blok ayarlarından sürüm ekleyin."
+
+#: blocks/changelog/render.php:34
+msgid "New"
+msgstr "Yeni"
+
+#: blocks/changelog/render.php:35
+msgid "Improved"
+msgstr "İyileştirme"
+
+#: blocks/changelog/render.php:36
+msgid "Fixed"
+msgstr "Düzeltme"
+
+#: blocks/changelog/render.php:37
+msgid "Security"
+msgstr "Güvenlik"
+
+#: blocks/compare/render.php:26
+msgid "Add the plan names and the feature rows in the block settings."
+msgstr "Blok ayarlarından paket adlarını ve özellik satırlarını ekleyin."
+
+#: blocks/compare/render.php:56
+msgid "Feature comparison"
+msgstr "Özellik karşılaştırması"
+
+#: blocks/compare/render.php:91 blocks/packages/render.php:112
+msgid "Included"
+msgstr "Dahil"
+
+#: blocks/compare/render.php:93 blocks/packages/render.php:114
+msgid "Not included"
+msgstr "Dahil değil"
+
+#: blocks/contact-sheet/render.php:26 blocks/reel/render.php:26
+#: blocks/series/render.php:31
+msgid "Add frames in the block settings."
+msgstr "Blok ayarlarından kare ekleyin."
+
+#: blocks/contact-sheet/render.php:36
+msgid "Chosen"
+msgstr "Seçildi"
+
+#: blocks/contact-sheet/render.php:37
+msgid "Maybe"
+msgstr "Belki"
+
+#: blocks/contact-sheet/render.php:38
+msgid "Rejected"
+msgstr "Elendi"
+
+#. translators: %s: number of frames on the sheet.
+#: blocks/contact-sheet/render.php:119
+#, php-format
+msgid "%s frame on the sheet"
+msgid_plural "%s frames on the sheet"
+msgstr[0] "Temas baskısında %s kare"
+msgstr[1] "Temas baskısında %s kare"
+
+#: blocks/credits/render.php:32
+msgid "Add credit groups in the block settings."
+msgstr "Blok ayarlarından künye grupları ekleyin."
+
+#: blocks/data-sheet/render.php:24
+msgid "Add specification rows in the block settings."
+msgstr "Blok ayarlarından özellik satırları ekleyin."
+
+#: blocks/departments/render.php:23
+msgid "Add departments in the block settings."
+msgstr "Blok ayarlarından bölüm ekleyin."
+
+#: blocks/departments/render.php:53
+msgid "Common reasons to visit"
+msgstr "Sık başvuru nedenleri"
+
+#: blocks/departments/render.php:60
+msgid "Learn more"
+msgstr "Ayrıntılar"
+
+#: blocks/doctors/render.php:24
+msgid "Add doctors in the block settings."
+msgstr "Blok ayarlarından hekim ekleyin."
+
+#: blocks/doctors/render.php:65 blocks/doctors/render.php:123
+msgid "Areas of focus"
+msgstr "Odaklandığı konular"
+
+#: blocks/doctors/render.php:72 blocks/doctors/render.php:154
+msgid "View profile"
+msgstr "Profili görün"
+
+#: blocks/doctors/render.php:107 assets/js/editor.js:431
+msgid "Clinic days"
+msgstr "Muayene günleri"
+
+#: blocks/doctors/render.php:110 assets/js/editor.js:432
+msgid "Languages"
+msgstr "Diller"
+
+#: blocks/doctors/render.php:131
+msgid "Education and experience"
+msgstr "Eğitim ve deneyim"
+
+#: blocks/drawings/render.php:34
+msgid "Add drawings (SVG) in the block settings."
+msgstr "Blok ayarlarından çizim (SVG) ekleyin."
+
+#: blocks/drawings/render.php:60 assets/js/editor.js:944
+msgid "Drawings"
+msgstr "Çizimler"
+
+#: blocks/editions/render.php:27
+msgid "Add prints in the block settings."
+msgstr "Blok ayarlarından baskı ekleyin."
+
+#. translators: %s: title of the print.
+#: blocks/editions/render.php:39
+#, php-format
+msgid "Hello, I would like to ask about the print “%s”."
+msgstr "Merhaba, “%s” baskısı hakkında bilgi almak istiyorum."
+
+#: blocks/editions/render.php:41
+msgid "Ask about this print"
+msgstr "Bu baskıyı sorun"
+
+#. translators: %s: title of the print.
+#: blocks/editions/render.php:105
+#, php-format
+msgid "Sizes, editions and prices of “%s”"
+msgstr "“%s” için boyutlar, edisyonlar ve fiyatlar"
+
+#: blocks/editions/render.php:110 blocks/size-guide/render.php:37
+#: assets/js/editor.js:864 assets/js/editor.js:873 assets/js/editor.js:1079
+msgid "Size"
+msgstr "Boyut"
+
+#: blocks/editions/render.php:111
+msgid "Edition"
+msgstr "Edisyon"
+
+#: blocks/editions/render.php:112 assets/js/editor.js:362
+#: assets/js/editor.js:489 assets/js/editor.js:516 assets/js/editor.js:574
+msgid "Price"
+msgstr "Fiyat"
+
+#: blocks/editions/render.php:113
+msgid "Available"
+msgstr "Kalan"
+
+#: blocks/events/render.php:46
+msgid "Add upcoming events in the block settings."
+msgstr "Blok ayarlarından yaklaşan etkinlikleri ekleyin."
+
+#: blocks/events/render.php:52 assets/js/editor.js:1045
+msgid "Seats available"
+msgstr "Yer var"
+
+#: blocks/events/render.php:53 assets/js/editor.js:1045
+msgid "Last seats"
+msgstr "Son yerler"
+
+#: blocks/events/render.php:54 assets/js/editor.js:1045
+msgid "Sold out"
+msgstr "Doldu"
+
+#: blocks/events/render.php:100
+msgid "Past event"
+msgstr "Geçmiş etkinlik"
+
+#: blocks/events/render.php:104
+msgid "Reserve a seat"
+msgstr "Yer ayırtın"
+
+#: blocks/facts/render.php:23
+msgid "Add facts in the block settings."
+msgstr "Blok ayarlarından bilgi ekleyin."
+
+#: blocks/feed-grid/render.php:27 blocks/photo-diary/render.php:24
+msgid "Add photos in the block settings."
+msgstr "Blok ayarlarından fotoğraf ekleyin."
+
+#: blocks/feed-grid/render.php:34
+msgid "Photo feed"
+msgstr "Fotoğraf akışı"
+
+#: blocks/feed-grid/render.php:36 assets/js/editor.js:1304
+#: assets/js/editor.js:1382
+msgid "Video"
+msgstr "Video"
+
+#: blocks/feed-grid/render.php:37 assets/js/editor.js:1382
+msgid "Several photos"
+msgstr "Birden çok fotoğraf"
+
+#: blocks/feed-grid/render.php:83
+msgid "Likes:"
+msgstr "Beğeni:"
+
+#: blocks/feed-grid/render.php:86
+msgid "Comments:"
+msgstr "Yorum:"
+
+#: blocks/hero/render.php:63
+msgid "Key figures"
+msgstr "Temel rakamlar"
+
+#: blocks/hotspots/render.php:39
+msgid "Choose a photo and add points in the block settings."
+msgstr "Blok ayarlarından bir fotoğraf seçin ve işaret ekleyin."
+
+#: blocks/hours/render.php:28
+msgid "Add opening hours in the block settings."
+msgstr "Blok ayarlarından çalışma saatlerini ekleyin."
+
+#: blocks/hours/render.php:35
+msgid "Opening hours"
+msgstr "Çalışma saatleri"
+
+#: blocks/hours/render.php:81
+msgid "Write on WhatsApp"
+msgstr "WhatsApp’tan yazın"
+
+#: blocks/hours/render.php:81 blocks/location/render.php:83
+#: blocks/request-form/render.php:85 blocks/reservation/render.php:33
+#: blocks/reservation/render.php:80 blocks/reservation/render.php:164
+msgid "(opens in a new tab)"
+msgstr "(yeni sekmede açılır)"
+
+#: blocks/hse-stats/render.php:36
+msgid "Add indicators or a start date in the block settings."
+msgstr "Blok ayarlarından gösterge ya da başlangıç tarihi ekleyin."
+
+#: blocks/hse-stats/render.php:70
+msgid "days without a lost-time injury"
+msgstr "gündür kayıp günlü iş kazası yok"
+
+#. translators: %s: date.
+#: blocks/hse-stats/render.php:74
+#, php-format
+msgid "Counted since %s, updated every day."
+msgstr "%s tarihinden beri sayılıyor, her gün güncellenir."
+
+#: blocks/hse-stats/render.php:101
+msgid "the previous period"
+msgstr "önceki dönem"
+
+#. translators: 1: signed percentage change, 2: previous period, e.g. 2024.
+#: blocks/hse-stats/render.php:103
+#, php-format
+msgid "%1$s against %2$s"
+msgstr "%2$s yılına göre %1$s"
+
+#. translators: %s: target value.
+#: blocks/hse-stats/render.php:144
+#, php-format
+msgid "Target %s"
+msgstr "Hedef %s"
+
+#: blocks/integrations/render.php:25
+msgid "Add integrations in the block settings."
+msgstr "Blok ayarlarından entegrasyon ekleyin."
+
+#: blocks/integrations/render.php:46
+msgid "Filter by category"
+msgstr "Kategoriye göre süzün"
+
+#: blocks/integrations/render.php:47 blocks/project-grid/render.php:80
+#: blocks/stockists/render.php:50
+msgid "All"
+msgstr "Tümü"
+
+#: blocks/issue-covers/render.php:25
+msgid "Add issues in the block settings."
+msgstr "Blok ayarlarından sayı ekleyin."
+
+#: blocks/issue-covers/render.php:32 assets/js/editor.js:757
+msgid "Current issue"
+msgstr "Güncel sayı"
+
+#: blocks/issue-toc/render.php:54
+msgid "Choose a tag or add stories in the block settings."
+msgstr "Blok ayarlarından bir etiket seçin ya da yazı ekleyin."
+
+#: blocks/issue-toc/render.php:59 blocks/issue-toc/render.php:70
+msgid "In this issue"
+msgstr "Bu sayıda"
+
+#: blocks/jobs/render.php:25
+msgid "Add positions in the block settings."
+msgstr "Blok ayarlarından pozisyon ekleyin."
+
+#: blocks/jobs/render.php:64 assets/js/editor.js:476
+msgid "Closed"
+msgstr "Kapalı"
+
+#. translators: %s: closing date.
+#: blocks/jobs/render.php:67
+#, php-format
+msgid "Apply by %s"
+msgstr "Son başvuru %s"
+
+#: blocks/jobs/render.php:80
+msgid "What you will do"
+msgstr "Sorumluluklar"
+
+#: blocks/jobs/render.php:81
+msgid "What we look for"
+msgstr "Aranan nitelikler"
+
+#: blocks/jobs/render.php:99
+msgid "Apply for this position"
+msgstr "Bu pozisyona başvurun"
+
+#: blocks/kinetic/render.php:22
+msgid "Write the heading and the changing words in the block settings."
+msgstr "Başlığı ve değişen kelimeleri blok ayarlarından yazın."
+
+#: blocks/link-bio/render.php:26
+msgid "Add a name and links in the block settings."
+msgstr "Blok ayarlarından bir ad ve bağlantılar ekleyin."
+
+#: blocks/location/render.php:18
+msgid "Add the address in the block settings."
+msgstr "Blok ayarlarından adresi ekleyin."
+
+#: blocks/location/render.php:73 assets/js/editor.js:471
+#: assets/js/editor.js:474 assets/js/editor.js:683 assets/js/editor.js:1113
+msgid "Hours"
+msgstr "Saatler"
+
+#: blocks/location/render.php:76 assets/js/editor.js:400
+#: assets/js/editor.js:681 assets/js/editor.js:1012 assets/js/editor.js:1114
+#: assets/js/editor.js:1166 assets/js/editor.js:1237
+msgid "Phone"
+msgstr "Telefon"
+
+#: blocks/location/render.php:79 assets/js/editor.js:401
+#: assets/js/editor.js:682 assets/js/editor.js:1237 assets/js/editor.js:1306
+msgid "Email"
+msgstr "E-posta"
+
+#: blocks/location/render.php:83
+msgid "Open in maps"
+msgstr "Haritada açın"
+
+#: blocks/logo-wall/render.php:32
+msgid "Add logos in the block settings."
+msgstr "Blok ayarlarından logo ekleyin."
+
+#: blocks/lookbook/render.php:28
+msgid "Add looks in the block settings."
+msgstr "Blok ayarlarından görünüm ekleyin."
+
+#: blocks/lookbook/render.php:35
+msgid "Lookbook"
+msgstr "Lookbook"
+
+#: blocks/lookbook/render.php:37
+msgid "Shop the look"
+msgstr "Görünümün parçaları"
+
+#: blocks/lookbook/render.php:48
+msgid "Previous look"
+msgstr "Önceki görünüm"
+
+#: blocks/lookbook/render.php:49
+msgid "Next look"
+msgstr "Sonraki görünüm"
+
+#. translators: %s: look number, e.g. 04.
+#: blocks/lookbook/render.php:84 blocks/lookbook/render.php:110
+#, php-format
+msgid "Look %s"
+msgstr "Görünüm %s"
+
+#: blocks/marquee/render.php:17
+msgid "Add words in the block settings, one per line."
+msgstr ""
+"Blok ayarlarından kelimeleri her satıra bir tane olacak şekilde ekleyin."
+
+#: blocks/materials/render.php:23
+msgid "Add materials in the block settings."
+msgstr "Blok ayarlarından malzeme ekleyin."
+
+#: blocks/materials/render.php:31 assets/js/editor.js:964
+msgid "Origin"
+msgstr "Kaynak"
+
+#: blocks/materials/render.php:32 assets/js/editor.js:965
+msgid "Finish"
+msgstr "Yüzey"
+
+#: blocks/materials/render.php:33 assets/js/editor.js:966
+msgid "Used for"
+msgstr "Kullanım"
+
+#: blocks/media-kit/render.php:33
+msgid "Add platforms and audience figures in the block settings."
+msgstr "Blok ayarlarından platformları ve kitle rakamlarını ekleyin."
+
+#: blocks/menu/render.php:26
+msgid "Add dishes in the block settings."
+msgstr "Blok ayarlarından yemek ekleyin."
+
+#: blocks/menu/render.php:32
+msgid "Vegan"
+msgstr "Vegan"
+
+#: blocks/menu/render.php:33
+msgid "Vegetarian"
+msgstr "Vejetaryen"
+
+#: blocks/menu/render.php:34
+msgid "Gluten-free"
+msgstr "Glutensiz"
+
+#: blocks/menu/render.php:35
+msgid "Spicy"
+msgstr "Acı"
+
+#: blocks/menu/render.php:38
+msgid "Gluten"
+msgstr "Gluten"
+
+#: blocks/menu/render.php:39
+msgid "Crustaceans"
+msgstr "Kabuklular"
+
+#: blocks/menu/render.php:40
+msgid "Eggs"
+msgstr "Yumurta"
+
+#: blocks/menu/render.php:41
+msgid "Fish"
+msgstr "Balık"
+
+#: blocks/menu/render.php:42
+msgid "Peanuts"
+msgstr "Yer fıstığı"
+
+#: blocks/menu/render.php:43
+msgid "Soy"
+msgstr "Soya"
+
+#: blocks/menu/render.php:44
+msgid "Milk"
+msgstr "Süt"
+
+#: blocks/menu/render.php:45
+msgid "Tree nuts"
+msgstr "Sert kabuklu yemişler"
+
+#: blocks/menu/render.php:46
+msgid "Celery"
+msgstr "Kereviz"
+
+#: blocks/menu/render.php:47
+msgid "Mustard"
+msgstr "Hardal"
+
+#: blocks/menu/render.php:48
+msgid "Sesame"
+msgstr "Susam"
+
+#: blocks/menu/render.php:49
+msgid "Sulphites"
+msgstr "Sülfitler"
+
+#: blocks/menu/render.php:50
+msgid "Lupin"
+msgstr "Acı bakla"
+
+#: blocks/menu/render.php:51
+msgid "Molluscs"
+msgstr "Yumuşakçalar"
+
+#: blocks/menu/render.php:161
+msgid "Chef’s signature:"
+msgstr "Şefin imza tabağı:"
+
+#: blocks/menu/render.php:187
+msgid "Allergens:"
+msgstr "Alerjenler:"
+
+#: blocks/menu/render.php:206
+msgid "Chef’s signature"
+msgstr "Şefin imza tabağı"
+
+#: blocks/menu/render.php:216
+msgid "Allergens"
+msgstr "Alerjenler"
+
+#: blocks/menu/render.php:260
+msgid "Menu"
+msgstr "Menü"
+
+#: blocks/newsletter/render.php:18
+msgid ""
+"This form is a preview: no address was sent or stored. Connect it to your "
+"mailing service in the block settings."
+msgstr ""
+"Bu form bir önizleme: hiçbir adres gönderilmedi ya da kaydedilmedi. Blok "
+"ayarlarından bülten servisinize bağlayın."
+
+#: blocks/newsletter/render.php:38
+msgid "Email address"
+msgstr "E-posta adresi"
+
+#: blocks/newsletter/render.php:41
+msgid "Subscribe"
+msgstr "Abone ol"
+
+#: blocks/now-list/render.php:24
+msgid "Add what you are doing now in the block settings."
+msgstr "Şu sıralar neyle uğraştığınızı blok ayarlarından ekleyin."
+
+#: blocks/now-list/render.php:39
+msgid "Last updated"
+msgstr "Son güncelleme"
+
+#: blocks/offices/render.php:27
+msgid "Add offices in the block settings."
+msgstr "Blok ayarlarından ofis ekleyin."
+
+#: blocks/offices/render.php:273
+msgid "(opens a map in a new tab)"
+msgstr "(haritayı yeni sekmede açar)"
+
+#: blocks/packages/render.php:36
+msgid "Add packages in the block settings."
+msgstr "Blok ayarlarından paket ekleyin."
+
+#: blocks/packages/render.php:43
+msgid "What each package includes"
+msgstr "Her pakette neler var?"
+
+#: blocks/packages/render.php:80 assets/js/editor.js:498
+msgid "Examination or test"
+msgstr "Muayene ya da test"
+
+#: blocks/price-table/render.php:25 blocks/pricing/render.php:24
+msgid "Add plans in the block settings."
+msgstr "Blok ayarlarından paket ekleyin."
+
+#: blocks/price-table/render.php:72
+msgid "Billing period"
+msgstr "Faturalama dönemi"
+
+#: blocks/pricing/render.php:35
+msgid "Price set"
+msgstr "Fiyat grubu"
+
+#: blocks/process/render.php:24
+msgid "Add steps in the block settings."
+msgstr "Blok ayarlarından adım ekleyin."
+
+#: blocks/products/render.php:25
+msgid "Add products in the block settings."
+msgstr "Blok ayarlarından ürün ekleyin."
+
+#: blocks/products/render.php:41 assets/js/editor.js:511
+msgid "Products"
+msgstr "Ürünler"
+
+#: blocks/products/render.php:101
+msgid "Available finishes"
+msgstr "Yüzey seçenekleri"
+
+#: blocks/project-data/render.php:27
+msgid "Add figures and rows in the block settings."
+msgstr "Blok ayarlarından rakam ve satır ekleyin."
+
+#: blocks/project-grid/render.php:27 blocks/project-index/render.php:34
+msgid "Add projects in the block settings."
+msgstr "Blok ayarlarından proje ekleyin."
+
+#. translators: %d: number of projects shown.
+#. translators: %d: number of case studies shown.
+#: blocks/project-grid/render.php:97 blocks/project-grid/render.php:122
+#: blocks/project-index/render.php:188 blocks/project-index/render.php:191
+#: blocks/work-grid/render.php:95 blocks/work-grid/render.php:98
+#, php-format
+msgid "%d project"
+msgid_plural "%d projects"
+msgstr[0] "%d proje"
+msgstr[1] "%d proje"
+
+#: blocks/project-grid/render.php:101
+msgid "Filter projects"
+msgstr "Projeleri süz"
+
+#: blocks/project-grid/render.php:104 assets/js/editor.js:334
+msgid "Sector"
+msgstr "Sektör"
+
+#: blocks/project-grid/render.php:105
+msgid "Country"
+msgstr "Ülke"
+
+#: blocks/project-grid/render.php:173
+msgid "No project matches this combination. Choose another sector or country."
+msgstr "Bu birleşime uyan proje yok. Başka bir sektör ya da ülke seçin."
+
+#: blocks/project-grid/render.php:173 blocks/project-index/render.php:234
+msgid "Show all projects"
+msgstr "Bütün projeleri göster"
+
+#: blocks/project-index/render.php:64
+msgid "All projects"
+msgstr "Bütün projeler"
+
+#: blocks/project-index/render.php:66 assets/js/editor.js:931
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#: blocks/project-index/render.php:67 assets/js/editor.js:931
+msgid "Under construction"
+msgstr "Yapımda"
+
+#: blocks/project-index/render.php:68 assets/js/editor.js:931
+msgid "In design"
+msgstr "Tasarımda"
+
+#: blocks/project-index/render.php:69 assets/js/editor.js:931
+msgid "Competition"
+msgstr "Yarışma"
+
+#: blocks/project-index/render.php:111
+msgid "Filter by typology"
+msgstr "Tipolojiye göre süz"
+
+#: blocks/project-index/render.php:127 blocks/series/render.php:106
+#: blocks/work-grid/render.php:63
+msgid "View"
+msgstr "Görünüm"
+
+#: blocks/project-index/render.php:128
+msgid "Index"
+msgstr "Dizin"
+
+#: blocks/project-index/render.php:129
+msgid "Images"
+msgstr "Görseller"
+
+#: blocks/project-index/render.php:142 assets/js/editor.js:607
+#: assets/js/editor.js:795 assets/js/editor.js:814 assets/js/editor.js:846
+#: assets/js/editor.js:907 assets/js/editor.js:928 assets/js/editor.js:1295
+msgid "Year"
+msgstr "Yıl"
+
+#: blocks/project-index/render.php:143 assets/js/editor.js:910
+msgid "Project"
+msgstr "Proje"
+
+#: blocks/project-index/render.php:144 assets/js/editor.js:658
+#: assets/js/editor.js:929 assets/js/editor.js:1331
+msgid "Location"
+msgstr "Konum"
+
+#: blocks/project-index/render.php:145
+msgid "Typology"
+msgstr "Tipoloji"
+
+#: blocks/project-index/render.php:146 assets/js/editor.js:797
+msgid "Status"
+msgstr "Durum"
+
+#: blocks/project-index/render.php:147
+msgid "Area (m²)"
+msgstr "Alan (m²)"
+
+#: blocks/project-index/render.php:234
+msgid "No project of this typology yet."
+msgstr "Bu tipolojide henüz proje yok."
+
+#: blocks/promo-codes/render.php:25
+msgid "Add discount codes in the block settings."
+msgstr "Blok ayarlarından indirim kodlarını ekleyin."
+
+#: blocks/promo-codes/render.php:33
+msgid "Copy"
+msgstr "Kopyala"
+
+#: blocks/promo-codes/render.php:35
+msgid "Copied"
+msgstr "Kopyalandı"
+
+#: blocks/promo-codes/render.php:74
+msgid "Code:"
+msgstr "Kod:"
+
+#. translators: %s: discount code.
+#: blocks/promo-codes/render.php:82
+#, php-format
+msgid "the code %s"
+msgstr "%s kodunu"
+
+#: blocks/promo-codes/render.php:93
+msgid "Go to the shop"
+msgstr "Mağazaya git"
+
+#: blocks/reading-list/render.php:24
+msgid "Add books in the block settings."
+msgstr "Blok ayarlarından kitap ekleyin."
+
+#: blocks/reading-list/render.php:33 assets/js/editor.js:797
+msgid "Reading now"
+msgstr "Şu an okuyorum"
+
+#: blocks/reading-list/render.php:34 assets/js/editor.js:797
+msgid "Read"
+msgstr "Okudum"
+
+#: blocks/reading-list/render.php:35 assets/js/editor.js:797
+msgid "Up next"
+msgstr "Sırada"
+
+#: blocks/reading-list/render.php:36 assets/js/editor.js:797
+msgid "Set aside"
+msgstr "Yarım bıraktım"
+
+#: blocks/reading-list/render.php:37 assets/js/editor.js:797
+msgid "Rereading"
+msgstr "Yeniden okuyorum"
+
+#: blocks/reading-list/render.php:40 assets/js/editor.js:796
+msgid "Book"
+msgstr "Kitap"
+
+#: blocks/reading-list/render.php:41 assets/js/editor.js:796
+msgid "Record"
+msgstr "Plak"
+
+#: blocks/reading-list/render.php:42 assets/js/editor.js:796
+msgid "Podcast"
+msgstr "Podcast"
+
+#. translators: %d: rating out of five.
+#: blocks/reading-list/render.php:101
+#, php-format
+msgid "%d out of 5"
+msgstr "5 üzerinden %d"
+
+#: blocks/reels/render.php:27
+msgid "Add videos and poster images in the block settings."
+msgstr "Blok ayarlarından videoları ve kapak görsellerini ekleyin."
+
+#: blocks/reels/render.php:36
+msgid "Short videos"
+msgstr "Kısa videolar"
+
+#. translators: %s: video title.
+#: blocks/reels/render.php:88
+#, php-format
+msgid "Watch: %s"
+msgstr "İzle: %s"
+
+#. translators: %s: video title.
+#: blocks/reels/render.php:88
+#, php-format
+msgid "Open: %s"
+msgstr "Aç: %s"
+
+#. translators: %s: video title.
+#: blocks/reels/render.php:100 includes/class-plugin.php:113
+#, php-format
+msgid "Play: %s"
+msgstr "Oynat: %s"
+
+#: blocks/reels/render.php:106
+msgid "Length:"
+msgstr "Süre:"
+
+#: blocks/request-form/render.php:27
+msgid ""
+"Add fields and a WhatsApp number or an email address in the block settings."
+msgstr ""
+"Blok ayarlarından alanları ve bir WhatsApp numarası ya da e-posta adresi "
+"ekleyin."
+
+#: blocks/request-form/render.php:36
+msgid "Write the message on WhatsApp"
+msgstr "Mesajı WhatsApp’ta yazın"
+
+#: blocks/request-form/render.php:36
+msgid "Write the email"
+msgstr "E-postayı yazın"
+
+#: blocks/request-form/render.php:90
+msgid ""
+"Nothing is stored on this site: the button opens WhatsApp with your answers "
+"written out, and you decide whether to send it."
+msgstr ""
+"Bu sitede hiçbir şey saklanmaz: düğme WhatsApp’ı yanıtlarınız yazılmış "
+"olarak açar; göndermek size kalmış."
+
+#: blocks/request-form/render.php:90
+msgid ""
+"Nothing is stored on this site: the button opens your email app with your "
+"answers written out, and you decide whether to send it."
+msgstr ""
+"Bu sitede hiçbir şey saklanmaz: düğme e-posta uygulamanızı yanıtlarınız "
+"yazılmış olarak açar; göndermek size kalmış."
+
+#: blocks/reservation/render.php:23
+msgid ""
+"Add a phone number, a WhatsApp number or a booking page in the block "
+"settings."
+msgstr ""
+"Blok ayarlarından bir telefon, bir WhatsApp numarası ya da bir rezervasyon "
+"sayfası ekleyin."
+
+#: blocks/reservation/render.php:32
+msgid "Book a table"
+msgstr "Masa ayırtın"
+
+#: blocks/reservation/render.php:64 blocks/reservation/render.php:80
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: blocks/reservation/render.php:75
+msgid "Reservations"
+msgstr "Rezervasyon"
+
+#: blocks/reservation/render.php:83
+msgid "Call"
+msgstr "Arayın"
+
+#: blocks/reservation/render.php:124
+msgid "Date"
+msgstr "Tarih"
+
+#: blocks/reservation/render.php:129
+msgid "Time"
+msgstr "Saat"
+
+#: blocks/reservation/render.php:138
+msgid "Guests"
+msgstr "Kişi"
+
+#. translators: %d: largest party size in the list.
+#: blocks/reservation/render.php:143
+#, php-format
+msgid "More than %d"
+msgstr "%d kişiden fazla"
+
+#: blocks/reservation/render.php:148
+msgid "Occasion"
+msgstr "Vesile"
+
+#: blocks/reservation/render.php:157
+msgid "Requests (allergies, a high chair, a table by the fire)"
+msgstr "İstekler (alerji, çocuk sandalyesi, ocağa yakın masa)"
+
+#: blocks/reservation/render.php:164
+msgid "Send the request on WhatsApp"
+msgstr "İsteği WhatsApp’tan gönderin"
+
+#: blocks/reservation/render.php:170
+msgid ""
+"Nothing is stored on this site: the button opens WhatsApp with your request "
+"written out, and you decide whether to send it."
+msgstr ""
+"Bu sitede hiçbir şey kaydedilmez: düğme WhatsApp’ı isteğiniz yazılmış olarak"
+" açar, göndermek size kalmıştır."
+
+#: blocks/series/render.php:38 assets/js/editor.js:1294
+msgid "Series"
+msgstr "Seri"
+
+#. translators: %s: number of frames in the series.
+#: blocks/series/render.php:98
+#, php-format
+msgid "%s frame"
+msgid_plural "%s frames"
+msgstr[0] "%s kare"
+msgstr[1] "%s kare"
+
+#: blocks/series/render.php:107 assets/js/editor.js:1249
+msgid "Sequence"
+msgstr "Sekans"
+
+#: blocks/series/render.php:108 includes/class-plugin.php:108
+#: assets/js/editor.js:1249
+msgid "Contact sheet"
+msgstr "Temas baskısı"
+
+#: blocks/series/render.php:112
+msgid "Full screen"
+msgstr "Tam ekran"
+
+#. translators: 1: frame number, 2: number of frames.
+#: blocks/series/render.php:144
+#, php-format
+msgid "Open frame %1$s of %2$s"
+msgstr "%2$s kareden %1$s. kareyi açın"
+
+#: blocks/sidenote/render.php:15
+msgid "Write the note in the block settings."
+msgstr "Notu blok ayarlarından yazın."
+
+#: blocks/sidenote/render.php:25 assets/js/editor.js:404
+#: assets/js/editor.js:469 assets/js/editor.js:475 assets/js/editor.js:684
+#: assets/js/editor.js:727 assets/js/editor.js:974 assets/js/editor.js:1021
+#: assets/js/editor.js:1091 assets/js/editor.js:1233 assets/js/editor.js:1276
+#: assets/js/editor.js:1298 assets/js/editor.js:1426
+msgid "Note"
+msgstr "Not"
+
+#: blocks/size-guide/render.php:31
+msgid "Add sizes in the block settings."
+msgstr "Blok ayarlarından beden ekleyin."
+
+#: blocks/size-guide/render.php:77
+msgid "All measurements in centimetres (1 inch = 2.54 cm)."
+msgstr "Bütün ölçüler santimetredir (1 inç = 2,54 cm)."
+
+#: blocks/size-guide/render.php:79
+msgid "Units"
+msgstr "Birim"
+
+#: blocks/size-guide/render.php:80
+msgid "cm"
+msgstr "cm"
+
+#: blocks/size-guide/render.php:81
+msgid "inch"
+msgstr "inç"
+
+#: blocks/size-guide/render.php:85
+msgid "Size guide"
+msgstr "Beden rehberi"
+
+#: blocks/spec-sheet/render.php:215
+msgid "Front"
+msgstr "Önden"
+
+#: blocks/spec-sheet/render.php:222
+msgid "Plan"
+msgstr "Üstten"
+
+#: blocks/spec-sheet/render.php:227
+msgid "Side"
+msgstr "Yandan"
+
+#. translators: 1: width, 2: depth, 3: height.
+#: blocks/spec-sheet/render.php:231
+#, php-format
+msgid "Measured drawing: width %1$s, depth %2$s, height %3$s."
+msgstr "Ölçülü çizim: genişlik %1$s, derinlik %2$s, yükseklik %3$s."
+
+#. translators: %s: seat height.
+#: blocks/spec-sheet/render.php:234
+#, php-format
+msgid "Seat height %s."
+msgstr "Oturma yüksekliği %s."
+
+#: blocks/spec-sheet/render.php:242 blocks/spec-sheet/render.php:246
+msgid "Dimensions"
+msgstr "Ölçüler"
+
+#. translators: 1: diameter, 2: height.
+#: blocks/spec-sheet/render.php:251
+#, php-format
+msgid "Diameter %1$s · height %2$s"
+msgstr "Çap %1$s · yükseklik %2$s"
+
+#. translators: 1: width, 2: depth, 3: height.
+#: blocks/spec-sheet/render.php:254
+#, php-format
+msgid "W %1$s · D %2$s · H %3$s"
+msgstr "G %1$s · D %2$s · Y %3$s"
+
+#. translators: %s: seat height.
+#: blocks/spec-sheet/render.php:258
+#, php-format
+msgid "seat %s"
+msgstr "oturma %s"
+
+#: blocks/stats/render.php:24
+msgid "Add figures in the block settings."
+msgstr "Blok ayarlarından rakam ekleyin."
+
+#: blocks/status/render.php:24 assets/js/editor.js:1194
+msgid "All systems operational"
+msgstr "Bütün sistemler çalışıyor"
+
+#: blocks/status/render.php:25 assets/js/editor.js:1194
+msgid "Partial disruption"
+msgstr "Kısmi aksama"
+
+#: blocks/status/render.php:26 assets/js/editor.js:1194
+msgid "Service outage"
+msgstr "Hizmet kesintisi"
+
+#: blocks/status/render.php:27 assets/js/editor.js:1194
+msgid "Scheduled maintenance"
+msgstr "Planlı bakım"
+
+#. translators: 1: number of days, 2: days with a disruption, 3: days with an
+#. outage.
+#: blocks/status/render.php:89
+#, php-format
+msgid "Last %1$d days: %2$d with a partial disruption, %3$d with an outage."
+msgstr "Son %1$d gün: %2$d gün kısmi aksama, %3$d gün kesinti."
+
+#: blocks/stockists/render.php:25
+msgid "Add shops in the block settings."
+msgstr "Blok ayarlarından mağaza ekleyin."
+
+#: blocks/stockists/render.php:33
+msgid "Other"
+msgstr "Diğer"
+
+#: blocks/stockists/render.php:37 assets/js/editor.js:1109
+msgid "Own showroom"
+msgstr "Kendi showroom’umuz"
+
+#: blocks/stockists/render.php:38 assets/js/editor.js:1109
+msgid "Stockist"
+msgstr "Satış noktası"
+
+#: blocks/stockists/render.php:39 assets/js/editor.js:1109
+msgid "By appointment"
+msgstr "Randevuyla"
+
+#: blocks/stockists/render.php:40 assets/js/editor.js:1109
+msgid "Online"
+msgstr "Çevrimiçi"
+
+#: blocks/stockists/render.php:43
+msgid "Map"
+msgstr "Harita"
+
+#: blocks/stockists/render.php:49
+msgid "Filter by city"
+msgstr "Şehre göre süzün"
+
+#: blocks/story-grid/render.php:44
+msgid "No published stories match these settings yet."
+msgstr "Bu ayarlara uyan yayımlanmış bir yazı henüz yok."
+
+#: blocks/swatches/render.php:30
+msgid "Add finishes in the block settings."
+msgstr "Blok ayarlarından yüzey ekleyin."
+
+#: blocks/swatches/render.php:43
+msgid "Finishes"
+msgstr "Yüzeyler"
+
+#: blocks/tabs/render.php:25
+msgid "Add tabs in the block settings."
+msgstr "Blok ayarlarından sekme ekleyin."
+
+#: blocks/team/render.php:23
+msgid "Add people in the block settings."
+msgstr "Blok ayarlarından kişi ekleyin."
+
+#: blocks/team/render.php:55
+msgid "Profile"
+msgstr "Profil"
+
+#: blocks/testimonials/render.php:24
+msgid "Add quotes in the block settings."
+msgstr "Blok ayarlarından alıntı ekleyin."
+
+#: blocks/testimonials/render.php:33
+msgid "Client quotes"
+msgstr "Müşteri yorumları"
+
+#: blocks/tour/render.php:26
+msgid "Add screens in the block settings."
+msgstr "Blok ayarlarından ekran ekleyin."
+
+#: blocks/trace/render.php:26
+msgid "Add the stages in the block settings."
+msgstr "Blok ayarlarından aşamaları ekleyin."
+
+#: blocks/trace/render.php:75
+msgid "The next step is in the same place"
+msgstr "Sonraki adım aynı yerde"
+
+#. translators: 1: distance, 2: unit (km).
+#: blocks/trace/render.php:78
+#, php-format
+msgid "+%1$s %2$s to the next step"
+msgstr "sonraki adıma +%1$s %2$s"
+
+#: blocks/trace/render.php:90
+msgid "Distance travelled"
+msgstr "Toplam yol"
+
+#: blocks/work-grid/render.php:62
+msgid "All work"
+msgstr "Bütün işler"
+
+#: blocks/work-grid/render.php:82
+msgid "Filter by discipline"
+msgstr "Disipline göre süz"
+
+#: blocks/work-grid/render.php:174
+msgid "No project in this discipline yet."
+msgstr "Bu disiplinde henüz proje yok."
+
+#: blocks/work-grid/render.php:174
+msgid "Show all work"
+msgstr "Bütün işleri göster"
+
+#: blocks/year-archive/render.php:39
+msgid "No published posts yet."
+msgstr "Henüz yayımlanmış yazı yok."
+
+#: blocks/year-archive/render.php:52
+msgid "Milestone"
+msgstr "Dönüm noktası"
+
+#: blocks/year-archive/render.php:58
+msgid "Years"
+msgstr "Yıllar"
+
+#. translators: %s: number of posts.
+#: blocks/year-archive/render.php:75
+#, php-format
+msgid "%s post"
+msgid_plural "%s posts"
+msgstr[0] "%s yazı"
+msgstr[1] "%s yazı"
+
+#: includes/class-avatars.php:93 assets/js/editor.js:1328
+msgid "Profile photo"
+msgstr "Profil fotoğrafı"
+
+#: includes/class-avatars.php:96
+msgid "Media library image ID"
+msgstr "Ortam kütüphanesi görsel kimliği"
+
+#: includes/class-avatars.php:104
+msgid ""
+"Shown instead of an external avatar in author bios and structured data. "
+"Leave empty to use the default avatar."
+msgstr ""
+"Yazar kutularında ve yapılandırılmış veride harici avatar yerine gösterilir."
+" Varsayılan avatarı kullanmak için boş bırakın."
+
+#: includes/class-plugin.php:90
+msgid "Previous"
+msgstr "Önceki"
+
+#: includes/class-plugin.php:91
+msgid "Next"
+msgstr "Sonraki"
+
+#: includes/class-plugin.php:92
+msgid "slide"
+msgstr "slayt"
+
+#: includes/class-plugin.php:93
+msgid "Today"
+msgstr "Bugün"
+
+#: includes/class-plugin.php:94
+msgid "Pause the reel"
+msgstr "Kareleri duraklat"
+
+#: includes/class-plugin.php:95
+msgid "Play the reel"
+msgstr "Kareleri oynat"
+
+#: includes/class-plugin.php:96
+msgid "Pause"
+msgstr "Durdur"
+
+#: includes/class-plugin.php:97
+msgid "Play"
+msgstr "Oynat"
+
+#. translators: %s: closing time, e.g. 00:00.
+#: includes/class-plugin.php:99
+#, php-format
+msgid "Open now · closes at %s"
+msgstr "Şu an açık · kapanış %s"
+
+#. translators: 1: day (today, tomorrow or a weekday), 2: opening time.
+#: includes/class-plugin.php:101
+#, php-format
+msgid "Closed now · opens %1$s at %2$s"
+msgstr "Şu an kapalı · açılış %1$s %2$s"
+
+#: includes/class-plugin.php:102
+msgid "today"
+msgstr "bugün"
+
+#: includes/class-plugin.php:103
+msgid "tomorrow"
+msgstr "yarın"
+
+#: includes/class-plugin.php:104
+msgid "Image viewer"
+msgstr "Fotoğraf izleyici"
+
+#: includes/class-plugin.php:105
+msgid "Close"
+msgstr "Kapat"
+
+#: includes/class-plugin.php:106
+msgid "Previous frame"
+msgstr "Önceki kare"
+
+#: includes/class-plugin.php:107
+msgid "Next frame"
+msgstr "Sonraki kare"
+
+#. translators: 1: frame number, 2: number of frames.
+#: includes/class-plugin.php:110
+#, php-format
+msgid "Frame %1$s of %2$s"
+msgstr "Kare %1$s / %2$s"
+
+#: includes/class-plugin.php:111
+msgid "← → previous and next · G contact sheet · Esc close"
+msgstr "← → önceki ve sonraki · G temas baskısı · Esc kapat"
+
+#. translators: %s: video title.
+#: includes/class-plugin.php:115
+#, php-format
+msgid "Pause: %s"
+msgstr "Duraklat: %s"
+
+#: includes/class-plugin.php:116 assets/js/editor.js:324
+#: assets/js/editor.js:1303 assets/js/editor.js:1468
+msgid "Photo"
+msgstr "Fotoğraf"
+
+#: includes/class-plugin.php:117
+msgid "Select the code and copy it"
+msgstr "Kodu seçip kopyalayın"
+
+#. translators: %d: reading time in minutes.
+#: includes/helpers.php:340
+#, php-format
+msgid "%d min read"
+msgid_plural "%d min read"
+msgstr[0] "%d dk okuma"
+msgstr[1] "%d dk okuma"
+
+#: assets/js/editor.js:44
+msgid "Replace image"
+msgstr "Görseli değiştir"
+
+#: assets/js/editor.js:44
+msgid "Choose image"
+msgstr "Görsel seçin"
+
+#: assets/js/editor.js:50 assets/js/editor.js:78 assets/js/editor.js:183
+msgid "Remove"
+msgstr "Kaldır"
+
+#: assets/js/editor.js:72
+msgid "Replace video"
+msgstr "Videoyu değiştir"
+
+#: assets/js/editor.js:72
+msgid "Choose video"
+msgstr "Video seç"
+
+#. translators: %d: item number.
+#: assets/js/editor.js:165
+#, js-format
+msgid "Item %d"
+msgstr "Öğe %d"
+
+#: assets/js/editor.js:175
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+#: assets/js/editor.js:178
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+#: assets/js/editor.js:188
+msgid "Add item"
+msgstr "Öğe ekle"
+
+#: assets/js/editor.js:234
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: assets/js/editor.js:266
+msgid "Title"
+msgstr "Başlık"
+
+#: assets/js/editor.js:267 assets/js/editor.js:1237
+msgid "Text"
+msgstr "Metin"
+
+#: assets/js/editor.js:268
+msgid "Image"
+msgstr "Görsel"
+
+#: assets/js/editor.js:269
+msgid "Link URL"
+msgstr "Bağlantı adresi"
+
+#: assets/js/editor.js:270
+msgid "Link text"
+msgstr "Bağlantı metni"
+
+#: assets/js/editor.js:276
+msgid "Label above the logos"
+msgstr "Logoların üstündeki etiket"
+
+#: assets/js/editor.js:277 assets/js/editor.js:329 assets/js/editor.js:418
+#: assets/js/editor.js:506 assets/js/editor.js:617 assets/js/editor.js:692
+#: assets/js/editor.js:732 assets/js/editor.js:777 assets/js/editor.js:788
+#: assets/js/editor.js:821 assets/js/editor.js:835 assets/js/editor.js:1007
+#: assets/js/editor.js:1026 assets/js/editor.js:1053 assets/js/editor.js:1088
+#: assets/js/editor.js:1159 assets/js/editor.js:1196 assets/js/editor.js:1247
+#: assets/js/editor.js:1282 assets/js/editor.js:1357 assets/js/editor.js:1485
+msgid "Layout"
+msgstr "Düzen"
+
+#: assets/js/editor.js:277
+msgid "Marquee"
+msgstr "Kayan şerit"
+
+#: assets/js/editor.js:277 assets/js/editor.js:329 assets/js/editor.js:506
+#: assets/js/editor.js:732 assets/js/editor.js:1357
+msgid "Grid"
+msgstr "Izgara"
+
+#: assets/js/editor.js:278 assets/js/editor.js:289 assets/js/editor.js:317
+#: assets/js/editor.js:635 assets/js/editor.js:770 assets/js/editor.js:1410
+msgid "Tone"
+msgstr "Ton"
+
+#: assets/js/editor.js:278
+msgid "Muted"
+msgstr "Sönük"
+
+#: assets/js/editor.js:278
+msgid "Full contrast"
+msgstr "Tam kontrast"
+
+#: assets/js/editor.js:279 assets/js/editor.js:876
+msgid "Seconds per loop"
+msgstr "Tur başına saniye"
+
+#: assets/js/editor.js:281
+msgid "Logos"
+msgstr "Logolar"
+
+#: assets/js/editor.js:281
+msgid "Add logo"
+msgstr "Logo ekle"
+
+#: assets/js/editor.js:282
+msgid "Company name (used as accessible label)"
+msgstr "Şirket adı (erişilebilir etiket olarak kullanılır)"
+
+#: assets/js/editor.js:283
+msgid "SVG code"
+msgstr "SVG kodu"
+
+#: assets/js/editor.js:283 assets/js/editor.js:913 assets/js/editor.js:1219
+msgid ""
+"Paste an SVG that uses currentColor. Scripts and external references are "
+"removed."
+msgstr ""
+"currentColor kullanan bir SVG yapıştırın. Betikler ve dış bağlantılar "
+"temizlenir."
+
+#: assets/js/editor.js:289 assets/js/editor.js:317 assets/js/editor.js:635
+#: assets/js/editor.js:770 assets/js/editor.js:1410
+msgid "On light background"
+msgstr "Açık zemin üzerinde"
+
+#: assets/js/editor.js:289 assets/js/editor.js:317 assets/js/editor.js:635
+#: assets/js/editor.js:770 assets/js/editor.js:1410
+msgid "On dark background"
+msgstr "Koyu zemin üzerinde"
+
+#: assets/js/editor.js:290 assets/js/editor.js:374 assets/js/editor.js:387
+#: assets/js/editor.js:442 assets/js/editor.js:507 assets/js/editor.js:595
+#: assets/js/editor.js:747 assets/js/editor.js:789 assets/js/editor.js:822
+#: assets/js/editor.js:894 assets/js/editor.js:958 assets/js/editor.js:981
+#: assets/js/editor.js:1374
+msgid "Columns"
+msgstr "Sütunlar"
+
+#: assets/js/editor.js:292
+msgid "Figures"
+msgstr "Rakamlar"
+
+#: assets/js/editor.js:292 assets/js/editor.js:1503
+msgid "Add figure"
+msgstr "Rakam ekle"
+
+#: assets/js/editor.js:293 assets/js/editor.js:1237
+msgid "Number"
+msgstr "Sayı"
+
+#: assets/js/editor.js:294 assets/js/editor.js:640
+msgid "Decimals"
+msgstr "Ondalık basamak"
+
+#: assets/js/editor.js:295
+msgid "Before the number (e.g. %)"
+msgstr "Sayıdan önce (ör. %)"
+
+#: assets/js/editor.js:296
+msgid "After the number (e.g. +, pts)"
+msgstr "Sayıdan sonra (ör. +, puan)"
+
+#: assets/js/editor.js:297 assets/js/editor.js:559 assets/js/editor.js:588
+#: assets/js/editor.js:638 assets/js/editor.js:1236 assets/js/editor.js:1340
+#: assets/js/editor.js:1505
+msgid "Label"
+msgstr "Etiket"
+
+#: assets/js/editor.js:298
+msgid "Context / source"
+msgstr "Bağlam / kaynak"
+
+#: assets/js/editor.js:303 assets/js/editor.js:1158
+msgid "Accessible name of the tab list"
+msgstr "Sekme listesinin erişilebilir adı"
+
+#: assets/js/editor.js:305
+msgid "Tabs"
+msgstr "Sekmeler"
+
+#: assets/js/editor.js:305
+msgid "Add tab"
+msgstr "Sekme ekle"
+
+#: assets/js/editor.js:306 assets/js/editor.js:1162
+msgid "Tab label"
+msgstr "Sekme etiketi"
+
+#: assets/js/editor.js:309 assets/js/editor.js:1165
+msgid "Points (one per line)"
+msgstr "Maddeler (her satıra bir tane)"
+
+#: assets/js/editor.js:319
+msgid "Quotes"
+msgstr "Alıntılar"
+
+#: assets/js/editor.js:319
+msgid "Add quote"
+msgstr "Alıntı ekle"
+
+#: assets/js/editor.js:320
+msgid "Quote"
+msgstr "Alıntı"
+
+#: assets/js/editor.js:321 assets/js/editor.js:359 assets/js/editor.js:377
+#: assets/js/editor.js:425 assets/js/editor.js:486 assets/js/editor.js:531
+#: assets/js/editor.js:678 assets/js/editor.js:1108 assets/js/editor.js:1128
+#: assets/js/editor.js:1203 assets/js/editor.js:1215 assets/js/editor.js:1329
+msgid "Name"
+msgstr "Ad"
+
+#: assets/js/editor.js:322 assets/js/editor.js:378 assets/js/editor.js:739
+msgid "Role"
+msgstr "Görev"
+
+#: assets/js/editor.js:323
+msgid "Company"
+msgstr "Şirket"
+
+#: assets/js/editor.js:329
+msgid "Large list"
+msgstr "Büyük liste"
+
+#: assets/js/editor.js:331
+msgid "Case studies"
+msgstr "Vaka çalışmaları"
+
+#: assets/js/editor.js:331
+msgid "Add case study"
+msgstr "Vaka çalışması ekle"
+
+#: assets/js/editor.js:333 assets/js/editor.js:603 assets/js/editor.js:845
+msgid "Client"
+msgstr "Müşteri"
+
+#: assets/js/editor.js:335
+msgid "Headline result (e.g. +4.4 pts)"
+msgstr "Öne çıkan sonuç (ör. +4,4 puan)"
+
+#: assets/js/editor.js:336 assets/js/editor.js:850
+msgid "What the result measures"
+msgstr "Sonucun neyi ölçtüğü"
+
+#: assets/js/editor.js:344
+msgid "Style"
+msgstr "Biçim"
+
+#: assets/js/editor.js:344
+msgid "Numbered steps"
+msgstr "Numaralı adımlar"
+
+#: assets/js/editor.js:344
+msgid "Timeline (label = year)"
+msgstr "Zaman çizelgesi (etiket = yıl)"
+
+#: assets/js/editor.js:346
+msgid "Steps"
+msgstr "Adımlar"
+
+#: assets/js/editor.js:346
+msgid "Add step"
+msgstr "Adım ekle"
+
+#: assets/js/editor.js:347
+msgid "Label (duration or year)"
+msgstr "Etiket (süre ya da yıl)"
+
+#: assets/js/editor.js:354
+msgid "Show a switch between two price sets"
+msgstr "İki fiyat grubu arasında geçiş anahtarı göster"
+
+#: assets/js/editor.js:355
+msgid "First set label"
+msgstr "Birinci grup etiketi"
+
+#: assets/js/editor.js:356
+msgid "Second set label"
+msgstr "İkinci grup etiketi"
+
+#: assets/js/editor.js:358 assets/js/editor.js:1127
+msgid "Plans"
+msgstr "Paketler"
+
+#: assets/js/editor.js:358 assets/js/editor.js:1127
+msgid "Add plan"
+msgstr "Paket ekle"
+
+#: assets/js/editor.js:360 assets/js/editor.js:487 assets/js/editor.js:517
+msgid "Badge"
+msgstr "Rozet"
+
+#: assets/js/editor.js:361 assets/js/editor.js:488 assets/js/editor.js:535
+#: assets/js/editor.js:996
+msgid "Description"
+msgstr "Açıklama"
+
+#: assets/js/editor.js:363
+msgid "Price note (period, terms)"
+msgstr "Fiyat notu (süre, koşullar)"
+
+#: assets/js/editor.js:364
+msgid "Price (second set)"
+msgstr "Fiyat (ikinci grup)"
+
+#: assets/js/editor.js:365
+msgid "Price note (second set)"
+msgstr "Fiyat notu (ikinci grup)"
+
+#: assets/js/editor.js:366
+msgid "Included (one per line)"
+msgstr "Dahil olanlar (her satıra bir tane)"
+
+#: assets/js/editor.js:367 assets/js/editor.js:492 assets/js/editor.js:666
+#: assets/js/editor.js:766 assets/js/editor.js:1138 assets/js/editor.js:1231
+#: assets/js/editor.js:1287 assets/js/editor.js:1376
+msgid "Button text"
+msgstr "Düğme metni"
+
+#: assets/js/editor.js:368 assets/js/editor.js:493
+msgid "Button URL"
+msgstr "Düğme adresi"
+
+#: assets/js/editor.js:369 assets/js/editor.js:1140
+msgid "Highlight this plan"
+msgstr "Bu paketi öne çıkar"
+
+#: assets/js/editor.js:376
+msgid "People"
+msgstr "Kişiler"
+
+#: assets/js/editor.js:376
+msgid "Add person"
+msgstr "Kişi ekle"
+
+#: assets/js/editor.js:379 assets/js/editor.js:428 assets/js/editor.js:1332
+msgid "Short bio"
+msgstr "Kısa özgeçmiş"
+
+#: assets/js/editor.js:380 assets/js/editor.js:427
+msgid "Portrait"
+msgstr "Portre"
+
+#: assets/js/editor.js:381 assets/js/editor.js:434
+msgid "Profile URL"
+msgstr "Profil adresi"
+
+#: assets/js/editor.js:389
+msgid "Facts"
+msgstr "Bilgiler"
+
+#: assets/js/editor.js:389
+msgid "Add fact"
+msgstr "Bilgi ekle"
+
+#: assets/js/editor.js:390
+msgid "Term"
+msgstr "Terim"
+
+#: assets/js/editor.js:391 assets/js/editor.js:560 assets/js/editor.js:589
+#: assets/js/editor.js:1504
+msgid "Value"
+msgstr "Değer"
+
+#: assets/js/editor.js:397
+msgid "Label next to the map pin"
+msgstr "Harita iğnesinin yanındaki etiket"
+
+#: assets/js/editor.js:398 assets/js/editor.js:680
+msgid "Address (one line per row)"
+msgstr "Adres (her satıra bir satır)"
+
+#: assets/js/editor.js:399
+msgid "Hours (one line per row)"
+msgstr "Saatler (her satıra bir satır)"
+
+#: assets/js/editor.js:402
+msgid "Map link (opens in a new tab)"
+msgstr "Harita bağlantısı (yeni sekmede açılır)"
+
+#: assets/js/editor.js:403 assets/js/editor.js:1105
+msgid "Map link text"
+msgstr "Harita bağlantısı metni"
+
+#: assets/js/editor.js:409
+msgid "Shape"
+msgstr "Şekil"
+
+#: assets/js/editor.js:409
+msgid "Contour lines"
+msgstr "Kerte hatları"
+
+#: assets/js/editor.js:409
+msgid "Wave"
+msgstr "Dalga"
+
+#: assets/js/editor.js:409
+msgid "Slant"
+msgstr "Eğim"
+
+#: assets/js/editor.js:409
+msgid "Soft arc"
+msgstr "Yumuşak kavis"
+
+#: assets/js/editor.js:409
+msgid "Dovetail joint"
+msgstr "Kırlangıç kuyruğu geçme"
+
+#: assets/js/editor.js:410
+msgid "Colour above"
+msgstr "Üstteki renk"
+
+#: assets/js/editor.js:411
+msgid "Colour below"
+msgstr "Alttaki renk"
+
+#: assets/js/editor.js:412
+msgid "Height (px)"
+msgstr "Yükseklik (px)"
+
+#: assets/js/editor.js:413
+msgid "Flip horizontally"
+msgstr "Yatay çevir"
+
+#: assets/js/editor.js:418 assets/js/editor.js:777
+msgid "Cards"
+msgstr "Kartlar"
+
+#: assets/js/editor.js:418
+msgid "Full profiles"
+msgstr "Tam profiller"
+
+#: assets/js/editor.js:419
+msgid "Columns (cards)"
+msgstr "Sütunlar (kartlar)"
+
+#: assets/js/editor.js:420
+msgid "Appointment button text (profiles)"
+msgstr "Randevu düğmesi metni (profiller)"
+
+#: assets/js/editor.js:421
+msgid "Appointment link (tel:, WhatsApp or a page)"
+msgstr "Randevu bağlantısı (tel:, WhatsApp ya da bir sayfa)"
+
+#: assets/js/editor.js:423
+msgid "Doctors"
+msgstr "Hekimler"
+
+#: assets/js/editor.js:423
+msgid "Add doctor"
+msgstr "Hekim ekle"
+
+#: assets/js/editor.js:424
+msgid "Title (e.g. Assoc. Prof. Dr.)"
+msgstr "Unvan (ör. Doç. Dr.)"
+
+#: assets/js/editor.js:426
+msgid "Specialty"
+msgstr "Uzmanlık"
+
+#: assets/js/editor.js:429
+msgid "Areas of focus (one per line)"
+msgstr "Odaklandığı konular (her satıra bir tane)"
+
+#: assets/js/editor.js:430
+msgid "Education and experience (one per line, \"Year · Text\")"
+msgstr "Eğitim ve deneyim (her satıra bir tane, \"Yıl · Metin\")"
+
+#: assets/js/editor.js:433
+msgid "Profile anchor (for links to #name)"
+msgstr "Profil çapası (#isim bağlantıları için)"
+
+#: assets/js/editor.js:436
+msgid "Own appointment button text"
+msgstr "Kişiye özel randevu düğmesi metni"
+
+#: assets/js/editor.js:437
+msgid "Own appointment link"
+msgstr "Kişiye özel randevu bağlantısı"
+
+#: assets/js/editor.js:444
+msgid "Departments"
+msgstr "Bölümler"
+
+#: assets/js/editor.js:444
+msgid "Add department"
+msgstr "Bölüm ekle"
+
+#: assets/js/editor.js:445 assets/js/editor.js:1343 assets/js/editor.js:1350
+#: assets/js/editor.js:1417
+msgid "Icon"
+msgstr "Simge"
+
+#: assets/js/editor.js:446 assets/js/editor.js:1274 assets/js/editor.js:1322
+msgid "None"
+msgstr "Yok"
+
+#: assets/js/editor.js:447 assets/js/editor.js:1319
+msgid "Heart"
+msgstr "Kalp"
+
+#: assets/js/editor.js:448
+msgid "Stethoscope"
+msgstr "Steteskop"
+
+#: assets/js/editor.js:449
+msgid "Movement"
+msgstr "Hareket"
+
+#: assets/js/editor.js:450
+msgid "Skin check"
+msgstr "Cilt kontrolü"
+
+#: assets/js/editor.js:451
+msgid "Leaf"
+msgstr "Yaprak"
+
+#: assets/js/editor.js:452
+msgid "Check-up"
+msgstr "Check-up"
+
+#: assets/js/editor.js:453
+msgid "Laboratory"
+msgstr "Laboratuvar"
+
+#: assets/js/editor.js:454
+msgid "Calendar"
+msgstr "Takvim"
+
+#: assets/js/editor.js:457 assets/js/editor.js:662 assets/js/editor.js:1188
+msgid "Summary"
+msgstr "Özet"
+
+#: assets/js/editor.js:458
+msgid "Common reasons to visit (one per line)"
+msgstr "Sık başvuru nedenleri (her satıra bir tane)"
+
+#: assets/js/editor.js:466
+msgid "Appointment phone"
+msgstr "Randevu telefonu"
+
+#: assets/js/editor.js:467 assets/js/editor.js:1013
+msgid "WhatsApp number"
+msgstr "WhatsApp numarası"
+
+#: assets/js/editor.js:468 assets/js/editor.js:1014
+msgid "Pre-filled WhatsApp message"
+msgstr "Hazır WhatsApp mesajı"
+
+#: assets/js/editor.js:471 assets/js/editor.js:496 assets/js/editor.js:558
+#: assets/js/editor.js:586 assets/js/editor.js:1149
+msgid "Add row"
+msgstr "Satır ekle"
+
+#: assets/js/editor.js:472
+msgid "Days as shown (e.g. Monday to Friday)"
+msgstr "Gösterilecek günler (ör. Pazartesi – Cuma)"
+
+#: assets/js/editor.js:473
+msgid ""
+"Day numbers for the \"today\" mark (1 = Monday, 7 = Sunday; comma separated)"
+msgstr ""
+"\"Bugün\" işareti için gün numaraları (1 = Pazartesi, 7 = Pazar; virgülle "
+"ayırın)"
+
+#: assets/js/editor.js:481 assets/js/editor.js:922 assets/js/editor.js:1147
+msgid "Table caption"
+msgstr "Tablo başlığı"
+
+#: assets/js/editor.js:482 assets/js/editor.js:556 assets/js/editor.js:584
+msgid "Note under the table"
+msgstr "Tablo altı notu"
+
+#: assets/js/editor.js:485
+msgid "Packages"
+msgstr "Paketler"
+
+#: assets/js/editor.js:485
+msgid "Add package"
+msgstr "Paket ekle"
+
+#: assets/js/editor.js:490
+msgid "Price note (e.g. VAT included)"
+msgstr "Fiyat notu (ör. KDV dahil)"
+
+#: assets/js/editor.js:491
+msgid "Duration"
+msgstr "Süre"
+
+#: assets/js/editor.js:494
+msgid "Highlight this package"
+msgstr "Bu paketi öne çıkar"
+
+#: assets/js/editor.js:496
+msgid "Comparison rows"
+msgstr "Karşılaştırma satırları"
+
+#: assets/js/editor.js:496
+msgid ""
+"One value per package, separated by |. Use yes or no for a tick or a dash; "
+"any other text is shown as it is."
+msgstr ""
+"Her paket için bir değer, | ile ayrılmış. Onay işareti için yes, çizgi için "
+"no yazın; diğer metinler olduğu gibi gösterilir."
+
+#: assets/js/editor.js:497
+msgid "Group heading"
+msgstr "Grup başlığı"
+
+#: assets/js/editor.js:499 assets/js/editor.js:1152
+msgid "Short explanation"
+msgstr "Kısa açıklama"
+
+#: assets/js/editor.js:500
+msgid "Values (e.g. yes|yes|no)"
+msgstr "Değerler (ör. yes|yes|no)"
+
+#: assets/js/editor.js:506
+msgid "Horizontal rail (lookbook)"
+msgstr "Yatay şerit (lookbook)"
+
+#: assets/js/editor.js:508
+msgid "Heading level of product names"
+msgstr "Ürün adlarının başlık düzeyi"
+
+#: assets/js/editor.js:509
+msgid "Accessible name of the rail"
+msgstr "Şeridin erişilebilir adı"
+
+#: assets/js/editor.js:511
+msgid "Add product"
+msgstr "Ürün ekle"
+
+#: assets/js/editor.js:512
+msgid "Product name"
+msgstr "Ürün adı"
+
+#: assets/js/editor.js:513
+msgid "Collection"
+msgstr "Koleksiyon"
+
+#: assets/js/editor.js:514
+msgid "Material line"
+msgstr "Malzeme satırı"
+
+#: assets/js/editor.js:515
+msgid "Before the price (e.g. from)"
+msgstr "Fiyattan önce (ör. başlangıç)"
+
+#: assets/js/editor.js:518
+msgid "Main photo"
+msgstr "Ana fotoğraf"
+
+#: assets/js/editor.js:519
+msgid "Second photo (shown on hover and focus)"
+msgstr "İkinci fotoğraf (üzerine gelince ve odakta görünür)"
+
+#: assets/js/editor.js:520
+msgid "Finishes (one per line: Name|#hex)"
+msgstr "Yüzeyler (her satıra bir tane: Ad|#hex)"
+
+#: assets/js/editor.js:526
+msgid "Group label"
+msgstr "Grup etiketi"
+
+#: assets/js/editor.js:527
+msgid "Swatch size"
+msgstr "Örnek boyutu"
+
+#: assets/js/editor.js:527
+msgid "Small"
+msgstr "Küçük"
+
+#: assets/js/editor.js:527 assets/js/editor.js:873 assets/js/editor.js:1489
+msgid "Medium"
+msgstr "Orta"
+
+#: assets/js/editor.js:527 assets/js/editor.js:864 assets/js/editor.js:873
+msgid "Large"
+msgstr "Büyük"
+
+#: assets/js/editor.js:528
+msgid "Note under the swatches"
+msgstr "Örneklerin altındaki not"
+
+#: assets/js/editor.js:530
+msgid "Swatches"
+msgstr "Örnekler"
+
+#: assets/js/editor.js:530
+msgid "Add swatch"
+msgstr "Örnek ekle"
+
+#: assets/js/editor.js:532
+msgid "Short tag (e.g. price difference)"
+msgstr "Kısa etiket (ör. fiyat farkı)"
+
+#: assets/js/editor.js:533
+msgid "Colour (#hex, used when there is no photo)"
+msgstr "Renk (#hex, fotoğraf yoksa kullanılır)"
+
+#: assets/js/editor.js:534 assets/js/editor.js:963
+msgid "Sample photo"
+msgstr "Numune fotoğrafı"
+
+#: assets/js/editor.js:541
+msgid "Drawing"
+msgstr "Çizim"
+
+#: assets/js/editor.js:542
+msgid "Table"
+msgstr "Masa"
+
+#: assets/js/editor.js:543
+msgid "Round table"
+msgstr "Yuvarlak masa"
+
+#: assets/js/editor.js:544
+msgid "Coffee table"
+msgstr "Orta sehpa"
+
+#: assets/js/editor.js:545
+msgid "Chair"
+msgstr "Sandalye"
+
+#: assets/js/editor.js:546
+msgid "Sofa"
+msgstr "Kanepe"
+
+#: assets/js/editor.js:547
+msgid "Bed"
+msgstr "Karyola"
+
+#: assets/js/editor.js:548
+msgid "Lounger"
+msgstr "Şezlong"
+
+#: assets/js/editor.js:549
+msgid "Cabinet"
+msgstr "Dolap"
+
+#: assets/js/editor.js:551
+msgid "Width (or diameter)"
+msgstr "Genişlik (ya da çap)"
+
+#: assets/js/editor.js:552
+msgid "Depth"
+msgstr "Derinlik"
+
+#: assets/js/editor.js:553 assets/js/editor.js:1489
+msgid "Height"
+msgstr "Yükseklik"
+
+#: assets/js/editor.js:554
+msgid "Seat height (0 = none)"
+msgstr "Oturma yüksekliği (0 = yok)"
+
+#: assets/js/editor.js:555 assets/js/editor.js:590 assets/js/editor.js:641
+msgid "Unit"
+msgstr "Birim"
+
+#: assets/js/editor.js:558
+msgid "Specification rows"
+msgstr "Özellik satırları"
+
+#: assets/js/editor.js:565
+msgid "Room photo"
+msgstr "Oda fotoğrafı"
+
+#: assets/js/editor.js:566 assets/js/editor.js:671
+msgid "Title above the list"
+msgstr "Listenin üstündeki başlık"
+
+#: assets/js/editor.js:567 assets/js/editor.js:828 assets/js/editor.js:888
+#: assets/js/editor.js:948 assets/js/editor.js:1173 assets/js/editor.js:1381
+msgid "Caption"
+msgstr "Fotoğraf altı yazısı"
+
+#: assets/js/editor.js:569
+msgid "Points"
+msgstr "İşaretler"
+
+#: assets/js/editor.js:569
+msgid "Add point"
+msgstr "İşaret ekle"
+
+#: assets/js/editor.js:569
+msgid ""
+"Position each point in per cent from the left and from the top of the photo."
+msgstr ""
+"Her işaretin yerini fotoğrafın solundan ve üstünden yüzde olarak girin."
+
+#: assets/js/editor.js:570
+msgid "Piece"
+msgstr "Parça"
+
+#: assets/js/editor.js:571
+msgid "From the left (%)"
+msgstr "Soldan (%)"
+
+#: assets/js/editor.js:572
+msgid "From the top (%)"
+msgstr "Üstten (%)"
+
+#: assets/js/editor.js:583
+msgid "Reference code (e.g. project number)"
+msgstr "Referans kodu (ör. proje numarası)"
+
+#: assets/js/editor.js:586 assets/js/editor.js:1149
+msgid "Rows"
+msgstr "Satırlar"
+
+#: assets/js/editor.js:586
+msgid ""
+"Give a row a group name to start a new group of rows under that heading."
+msgstr ""
+"Bir satıra grup adı verirseniz, o başlık altında yeni bir satır grubu "
+"başlar."
+
+#: assets/js/editor.js:587
+msgid "Starts a group (group heading)"
+msgstr "Grup başlatır (grup başlığı)"
+
+#: assets/js/editor.js:596
+msgid "Show sector and country filters"
+msgstr "Sektör ve ülke süzgeçlerini göster"
+
+#: assets/js/editor.js:597
+msgid "Sector filter label"
+msgstr "Sektör süzgecinin etiketi"
+
+#: assets/js/editor.js:598
+msgid "Country filter label"
+msgstr "Ülke süzgecinin etiketi"
+
+#: assets/js/editor.js:599
+msgid "\"All\" label"
+msgstr "“Tümü” etiketi"
+
+#: assets/js/editor.js:601 assets/js/editor.js:843 assets/js/editor.js:926
+msgid "Projects"
+msgstr "Projeler"
+
+#: assets/js/editor.js:601 assets/js/editor.js:843 assets/js/editor.js:926
+msgid "Add project"
+msgstr "Proje ekle"
+
+#: assets/js/editor.js:604
+msgid "Sector (used as a filter)"
+msgstr "Sektör (süzgeçte kullanılır)"
+
+#: assets/js/editor.js:605
+msgid "Country (used as a filter)"
+msgstr "Ülke (süzgeçte kullanılır)"
+
+#: assets/js/editor.js:606
+msgid "City or region"
+msgstr "Şehir ya da bölge"
+
+#: assets/js/editor.js:608
+msgid "Status badge (e.g. Ongoing)"
+msgstr "Durum etiketi (ör. Devam ediyor)"
+
+#: assets/js/editor.js:609
+msgid "Key figure"
+msgstr "Öne çıkan rakam"
+
+#: assets/js/editor.js:610
+msgid "What the figure measures"
+msgstr "Rakamın ölçtüğü"
+
+#: assets/js/editor.js:617
+msgid "Row"
+msgstr "Tek sıra"
+
+#: assets/js/editor.js:617
+msgid "Grid with details"
+msgstr "Ayrıntılı ızgara"
+
+#: assets/js/editor.js:618
+msgid "Note under the certificates"
+msgstr "Belgelerin altındaki not"
+
+#: assets/js/editor.js:620
+msgid "Certificates"
+msgstr "Belgeler"
+
+#: assets/js/editor.js:620
+msgid "Add certificate"
+msgstr "Belge ekle"
+
+#: assets/js/editor.js:621
+msgid "Standard family (e.g. ISO, EN)"
+msgstr "Standart ailesi (ör. ISO, EN)"
+
+#: assets/js/editor.js:622
+msgid "Standard number (e.g. 9001)"
+msgstr "Standart numarası (ör. 9001)"
+
+#: assets/js/editor.js:623
+msgid "Edition (e.g. 2015)"
+msgstr "Baskı yılı (ör. 2015)"
+
+#: assets/js/editor.js:625
+msgid "Scope"
+msgstr "Kapsam"
+
+#: assets/js/editor.js:626
+msgid "Certificate number"
+msgstr "Belge numarası"
+
+#: assets/js/editor.js:627
+msgid "Valid until (as shown)"
+msgstr "Geçerlilik (gösterildiği gibi)"
+
+#: assets/js/editor.js:632
+msgid "Count days since (YYYY-MM-DD)"
+msgstr "Şu tarihten beri gün say (YYYY-AA-GG)"
+
+#: assets/js/editor.js:633
+msgid "Label of the day count"
+msgstr "Gün sayacının etiketi"
+
+#: assets/js/editor.js:634
+msgid "Note next to the day count"
+msgstr "Gün sayacının yanındaki not"
+
+#: assets/js/editor.js:637
+msgid "Indicators"
+msgstr "Göstergeler"
+
+#: assets/js/editor.js:637
+msgid "Add indicator"
+msgstr "Gösterge ekle"
+
+#: assets/js/editor.js:639
+msgid "Current value"
+msgstr "Güncel değer"
+
+#: assets/js/editor.js:642
+msgid "Trend values, oldest first, separated by ;"
+msgstr "Eğilim değerleri, en eskisi önce, ; ile ayrılmış"
+
+#: assets/js/editor.js:643
+msgid "Trend labels, separated by commas (e.g. 2021, 2022)"
+msgstr "Eğilim etiketleri, virgülle ayrılmış (ör. 2021, 2022)"
+
+#: assets/js/editor.js:644
+msgid "Target"
+msgstr "Hedef"
+
+#: assets/js/editor.js:645
+msgid "Lower is better"
+msgstr "Düşük olması iyi"
+
+#: assets/js/editor.js:646
+msgid "Definition or source"
+msgstr "Tanım ya da kaynak"
+
+#: assets/js/editor.js:651
+msgid "Application email (used when a position has no link)"
+msgstr "Başvuru e-postası (pozisyonun bağlantısı yoksa kullanılır)"
+
+#: assets/js/editor.js:652
+msgid "Note under the list"
+msgstr "Listenin altındaki not"
+
+#: assets/js/editor.js:654
+msgid "Positions"
+msgstr "Pozisyonlar"
+
+#: assets/js/editor.js:654
+msgid "Add position"
+msgstr "Pozisyon ekle"
+
+#: assets/js/editor.js:655
+msgid "Reference code"
+msgstr "Referans kodu"
+
+#: assets/js/editor.js:656
+msgid "Job title"
+msgstr "Pozisyon adı"
+
+#: assets/js/editor.js:657
+msgid "Department"
+msgstr "Birim"
+
+#: assets/js/editor.js:659
+msgid "Contract type"
+msgstr "Çalışma şekli"
+
+#: assets/js/editor.js:660
+msgid "Experience"
+msgstr "Deneyim"
+
+#: assets/js/editor.js:661
+msgid "Closing date (YYYY-MM-DD)"
+msgstr "Son başvuru tarihi (YYYY-AA-GG)"
+
+#: assets/js/editor.js:663
+msgid "Responsibilities (one per line)"
+msgstr "Sorumluluklar (her satıra bir tane)"
+
+#: assets/js/editor.js:664
+msgid "Requirements (one per line)"
+msgstr "Aranan nitelikler (her satıra bir tane)"
+
+#: assets/js/editor.js:665
+msgid "Application link"
+msgstr "Başvuru bağlantısı"
+
+#: assets/js/editor.js:672
+msgid "Map background"
+msgstr "Harita zemini"
+
+#: assets/js/editor.js:672
+msgid "Türkiye, Black Sea and Caspian (drawn coastline)"
+msgstr "Türkiye, Karadeniz ve Hazar (çizilmiş kıyı)"
+
+#: assets/js/editor.js:672
+msgid "Coordinate grid only"
+msgstr "Yalnızca koordinat ızgarası"
+
+#: assets/js/editor.js:673
+msgid "Extra map markers (one per line: Label|latitude|longitude)"
+msgstr "Ek harita işaretleri (her satıra bir tane: Etiket|enlem|boylam)"
+
+#: assets/js/editor.js:674
+msgid "Map caption"
+msgstr "Harita açıklaması"
+
+#: assets/js/editor.js:676
+msgid "Offices"
+msgstr "Ofisler"
+
+#: assets/js/editor.js:676
+msgid "Add office"
+msgstr "Ofis ekle"
+
+#: assets/js/editor.js:677
+msgid "Type (e.g. Head office, Plant)"
+msgstr "Tür (ör. Genel merkez, Tesis)"
+
+#: assets/js/editor.js:679
+msgid "Short name on the map"
+msgstr "Haritadaki kısa ad"
+
+#: assets/js/editor.js:685
+msgid "Latitude"
+msgstr "Enlem"
+
+#: assets/js/editor.js:686
+msgid "Longitude"
+msgstr "Boylam"
+
+#: assets/js/editor.js:687
+msgid "Main office (routes start here)"
+msgstr "Ana ofis (rotalar buradan başlar)"
+
+#: assets/js/editor.js:692
+msgid "Front: lead story and smaller stories"
+msgstr "Ön sayfa: manşet yazı ve küçük yazılar"
+
+#: assets/js/editor.js:692
+msgid "Row of equal cards"
+msgstr "Eşit kartlardan bir sıra"
+
+#: assets/js/editor.js:692
+msgid "Numbered list"
+msgstr "Numaralı liste"
+
+#: assets/js/editor.js:692
+msgid "Text index (no photos)"
+msgstr "Metin dizini (fotoğrafsız)"
+
+#: assets/js/editor.js:693
+msgid "Number of stories"
+msgstr "Yazı sayısı"
+
+#: assets/js/editor.js:694
+msgid "Skip the newest (offset)"
+msgstr "En yenileri atla (kaydırma)"
+
+#: assets/js/editor.js:695
+msgid "Only this section (category slug)"
+msgstr "Yalnızca bu bölüm (kategori kısa adı)"
+
+#: assets/js/editor.js:696
+msgid "Only this tag (tag slug, e.g. an issue)"
+msgstr "Yalnızca bu etiket (etiket kısa adı, ör. bir sayı)"
+
+#: assets/js/editor.js:697
+msgid "Only these stories (post slugs, comma separated, in this order)"
+msgstr "Yalnızca bu yazılar (yazı kısa adları, virgülle ayrılmış, bu sırayla)"
+
+#: assets/js/editor.js:698
+msgid "Heading level of story titles"
+msgstr "Yazı başlıklarının başlık düzeyi"
+
+#: assets/js/editor.js:699
+msgid "Show the standfirst (excerpt)"
+msgstr "Spotu (özet) göster"
+
+#: assets/js/editor.js:700
+msgid "Show the author"
+msgstr "Yazarı göster"
+
+#: assets/js/editor.js:701
+msgid "Leave out the story being read"
+msgstr "Okunmakta olan yazıyı dahil etme"
+
+#: assets/js/editor.js:702
+msgid "Load the lead photo first (use at the top of a page)"
+msgstr "Manşet fotoğrafını önce yükle (sayfanın en üstünde kullanın)"
+
+#: assets/js/editor.js:707
+msgid "Issue number (e.g. Issue 112)"
+msgstr "Sayı numarası (ör. Sayı 112)"
+
+#: assets/js/editor.js:708
+msgid "Theme of the issue"
+msgstr "Sayının teması"
+
+#: assets/js/editor.js:709 assets/js/editor.js:752 assets/js/editor.js:826
+msgid "Date (as shown)"
+msgstr "Tarih (gösterildiği gibi)"
+
+#: assets/js/editor.js:710 assets/js/editor.js:980
+msgid "Introduction"
+msgstr "Giriş"
+
+#: assets/js/editor.js:711
+msgid "List the posts of this tag (tag slug)"
+msgstr "Bu etiketin yazılarını listele (etiket kısa adı)"
+
+#: assets/js/editor.js:715
+msgid "Stories added by hand"
+msgstr "Elle eklenen yazılar"
+
+#: assets/js/editor.js:715
+msgid "Add story"
+msgstr "Yazı ekle"
+
+#: assets/js/editor.js:716
+msgid "Section"
+msgstr "Bölüm"
+
+#: assets/js/editor.js:718
+msgid "Author"
+msgstr "Yazar"
+
+#: assets/js/editor.js:719
+msgid "Reading time (minutes)"
+msgstr "Okuma süresi (dakika)"
+
+#: assets/js/editor.js:725
+msgid "Note number or mark (e.g. 1 or *)"
+msgstr "Not numarası ya da işareti (ör. 1 ya da *)"
+
+#: assets/js/editor.js:726
+msgid "Label (optional)"
+msgstr "Etiket (isteğe bağlı)"
+
+#: assets/js/editor.js:732 assets/js/editor.js:777 assets/js/editor.js:788
+#: assets/js/editor.js:1026
+msgid "List"
+msgstr "Liste"
+
+#: assets/js/editor.js:733
+msgid "Show the number of articles"
+msgstr "Yazı sayısını göster"
+
+#: assets/js/editor.js:734
+msgid "Show the latest article"
+msgstr "Son yazıyı göster"
+
+#: assets/js/editor.js:736
+msgid "Authors"
+msgstr "Yazarlar"
+
+#: assets/js/editor.js:736
+msgid "Add author"
+msgstr "Yazar ekle"
+
+#: assets/js/editor.js:737
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+#: assets/js/editor.js:738
+msgid "Name (for people without a user account)"
+msgstr "Ad (kullanıcı hesabı olmayanlar için)"
+
+#: assets/js/editor.js:740
+msgid "Short biography (replaces the profile biography)"
+msgstr "Kısa biyografi (profildeki biyografinin yerine geçer)"
+
+#: assets/js/editor.js:741
+msgid "Photo (for people without a user account)"
+msgstr "Fotoğraf (kullanıcı hesabı olmayanlar için)"
+
+#: assets/js/editor.js:746
+msgid "Masthead on the covers"
+msgstr "Kapaklardaki dergi adı"
+
+#: assets/js/editor.js:748
+msgid "Badge of the current issue"
+msgstr "Güncel sayının rozeti"
+
+#: assets/js/editor.js:750
+msgid "Issues"
+msgstr "Sayılar"
+
+#: assets/js/editor.js:750
+msgid "Add issue"
+msgstr "Sayı ekle"
+
+#: assets/js/editor.js:751
+msgid "Issue number"
+msgstr "Sayı numarası"
+
+#: assets/js/editor.js:753
+msgid "Theme"
+msgstr "Tema"
+
+#: assets/js/editor.js:754
+msgid "Cover lines (one per line)"
+msgstr "Kapak başlıkları (her satıra bir tane)"
+
+#: assets/js/editor.js:755
+msgid "Cover photo"
+msgstr "Kapak fotoğrafı"
+
+#: assets/js/editor.js:764
+msgid "What subscribers get (one per line)"
+msgstr "Abonelerin alacakları (her satıra bir tane)"
+
+#: assets/js/editor.js:765
+msgid "Placeholder in the email field"
+msgstr "E-posta alanındaki yer tutucu metin"
+
+#: assets/js/editor.js:767
+msgid "Note under the field (privacy, frequency)"
+msgstr "Alanın altındaki not (gizlilik, sıklık)"
+
+#: assets/js/editor.js:768
+msgid "Form address of your mailing service (empty = preview only)"
+msgstr "Bülten servisinizin form adresi (boş = yalnızca önizleme)"
+
+#: assets/js/editor.js:769
+msgid "Message shown in preview mode"
+msgstr "Önizleme modunda gösterilen mesaj"
+
+#: assets/js/editor.js:775
+msgid "Last updated (as shown)"
+msgstr "Son güncelleme (göründüğü gibi)"
+
+#: assets/js/editor.js:776 assets/js/editor.js:827 assets/js/editor.js:1096
+#: assets/js/editor.js:1257
+msgid "Place"
+msgstr "Yer"
+
+#: assets/js/editor.js:777
+msgid "Compact"
+msgstr "Sıkışık"
+
+#: assets/js/editor.js:778
+msgid "Heading level of the labels (cards)"
+msgstr "Etiketlerin başlık düzeyi (kartlar)"
+
+#: assets/js/editor.js:780
+msgid "Now"
+msgstr "Şu sıralar"
+
+#: assets/js/editor.js:780
+msgid "Add line"
+msgstr "Satır ekle"
+
+#: assets/js/editor.js:781
+msgid "Label (e.g. Reading, Cooking)"
+msgstr "Etiket (ör. Okuyorum, Pişiriyorum)"
+
+#: assets/js/editor.js:783
+msgid "Small note"
+msgstr "Küçük not"
+
+#: assets/js/editor.js:788
+msgid "Shelf of covers"
+msgstr "Kapaklardan bir raf"
+
+#: assets/js/editor.js:790
+msgid "Show the status"
+msgstr "Durumu göster"
+
+#: assets/js/editor.js:792
+msgid "Books"
+msgstr "Kitaplar"
+
+#: assets/js/editor.js:792
+msgid "Add book"
+msgstr "Kitap ekle"
+
+#: assets/js/editor.js:794
+msgid "Author or artist"
+msgstr "Yazar ya da sanatçı"
+
+#: assets/js/editor.js:796 assets/js/editor.js:1109
+msgid "Kind"
+msgstr "Tür"
+
+#: assets/js/editor.js:798
+msgid "Rating (0–5)"
+msgstr "Puan (0–5)"
+
+#: assets/js/editor.js:799
+msgid "Cover colour"
+msgstr "Kapak rengi"
+
+#: assets/js/editor.js:799
+msgid "Automatic"
+msgstr "Otomatik"
+
+#: assets/js/editor.js:799
+msgid "Indigo"
+msgstr "Çivit"
+
+#: assets/js/editor.js:799
+msgid "Red"
+msgstr "Kırmızı"
+
+#: assets/js/editor.js:799
+msgid "Olive"
+msgstr "Zeytin"
+
+#: assets/js/editor.js:799
+msgid "Sea"
+msgstr "Deniz"
+
+#: assets/js/editor.js:799
+msgid "Ochre"
+msgstr "Hardal"
+
+#: assets/js/editor.js:799
+msgid "Ink"
+msgstr "Mürekkep"
+
+#: assets/js/editor.js:799
+msgid "Paper"
+msgstr "Kâğıt"
+
+#: assets/js/editor.js:800
+msgid "Short note"
+msgstr "Kısa not"
+
+#: assets/js/editor.js:806
+msgid "Only these categories (slugs, comma separated; empty = all)"
+msgstr "Yalnızca bu kategoriler (kısa adlar, virgülle ayrılmış; boş = hepsi)"
+
+#: assets/js/editor.js:807
+msgid "Number of years (0 = all)"
+msgstr "Yıl sayısı (0 = hepsi)"
+
+#: assets/js/editor.js:808
+msgid "Heading level of the years"
+msgstr "Yılların başlık düzeyi"
+
+#: assets/js/editor.js:809
+msgid "Show the number of posts"
+msgstr "Yazı sayısını göster"
+
+#: assets/js/editor.js:810
+msgid "Show the category"
+msgstr "Kategoriyi göster"
+
+#: assets/js/editor.js:811
+msgid "Label of the milestones"
+msgstr "Dönüm noktalarının etiketi"
+
+#: assets/js/editor.js:813
+msgid "Milestones"
+msgstr "Dönüm noktaları"
+
+#: assets/js/editor.js:813
+msgid "Add milestone"
+msgstr "Dönüm noktası ekle"
+
+#: assets/js/editor.js:813
+msgid ""
+"Moments that are not posts, placed in their year: a move, a first post, a "
+"book."
+msgstr ""
+"Yazı olmayan anlar, kendi yıllarında: bir taşınma, ilk yazı, bir kitap."
+
+#: assets/js/editor.js:815
+msgid "Date (as shown, e.g. March)"
+msgstr "Tarih (göründüğü gibi, ör. Mart)"
+
+#: assets/js/editor.js:821
+msgid "Scattered prints"
+msgstr "Dağınık baskılar"
+
+#: assets/js/editor.js:821
+msgid "Even grid"
+msgstr "Düzenli ızgara"
+
+#: assets/js/editor.js:821
+msgid "Strip"
+msgstr "Şerit"
+
+#: assets/js/editor.js:824 assets/js/editor.js:1379
+msgid "Photos"
+msgstr "Fotoğraflar"
+
+#: assets/js/editor.js:824 assets/js/editor.js:1379
+msgid "Add photo"
+msgstr "Fotoğraf ekle"
+
+#: assets/js/editor.js:831
+msgid "Truss girder"
+msgstr "Kafes kiriş"
+
+#: assets/js/editor.js:835
+msgid "Mosaic of large tiles"
+msgstr "Büyük karolardan mozaik"
+
+#: assets/js/editor.js:835
+msgid "Index list with a hover preview"
+msgstr "Üzerine gelince önizleme gösteren indeks listesi"
+
+#: assets/js/editor.js:836
+msgid "Show discipline filters"
+msgstr "Disiplin süzgeçlerini göster"
+
+#: assets/js/editor.js:837
+msgid "Name of the filter list (for screen readers)"
+msgstr "Süzgeç listesinin adı (ekran okuyucular için)"
+
+#: assets/js/editor.js:838 assets/js/editor.js:923
+msgid "Label of the “all” filter"
+msgstr "“Hepsi” süzgecinin etiketi"
+
+#: assets/js/editor.js:839
+msgid "Label that follows the pointer"
+msgstr "İmleci izleyen etiket"
+
+#: assets/js/editor.js:840 assets/js/editor.js:924
+msgid "Show only the first projects (0 = all)"
+msgstr "Yalnızca ilk projeleri göster (0 = hepsi)"
+
+#: assets/js/editor.js:841
+msgid "Heading level of the titles"
+msgstr "Başlıkların başlık düzeyi"
+
+#: assets/js/editor.js:847
+msgid "Disciplines (comma separated; used as filters)"
+msgstr "Disiplinler (virgülle ayrılmış; süzgeç olarak kullanılır)"
+
+#: assets/js/editor.js:848
+msgid "One-line summary"
+msgstr "Tek satırlık özet"
+
+#: assets/js/editor.js:849
+msgid "Key result (e.g. +212%)"
+msgstr "Öne çıkan sonuç (ör. +%212)"
+
+#: assets/js/editor.js:851
+msgid "Cover image"
+msgstr "Kapak görseli"
+
+#: assets/js/editor.js:852
+msgid "Second frame shown on hover"
+msgstr "Üzerine gelince görünen ikinci kare"
+
+#: assets/js/editor.js:853
+msgid "Tile size"
+msgstr "Karo boyutu"
+
+#: assets/js/editor.js:853
+msgid "Normal"
+msgstr "Normal"
+
+#: assets/js/editor.js:853
+msgid "Wide"
+msgstr "Geniş"
+
+#: assets/js/editor.js:853 assets/js/editor.js:959 assets/js/editor.js:1489
+msgid "Tall"
+msgstr "Uzun"
+
+#: assets/js/editor.js:853 assets/js/editor.js:1241
+msgid "Full width"
+msgstr "Tam genişlik"
+
+#: assets/js/editor.js:859
+msgid "Text before the changing word"
+msgstr "Değişen kelimeden önceki metin"
+
+#: assets/js/editor.js:860
+msgid "Changing words (one per line)"
+msgstr "Değişen kelimeler (her satıra bir tane)"
+
+#: assets/js/editor.js:861
+msgid "Text after the changing word"
+msgstr "Değişen kelimeden sonraki metin"
+
+#: assets/js/editor.js:862
+msgid "Optional sentence for screen readers (replaces the words for them)"
+msgstr ""
+"Ekran okuyucular için isteğe bağlı cümle (onlar için kelimelerin yerini "
+"alır)"
+
+#: assets/js/editor.js:863
+msgid "Heading level"
+msgstr "Başlık düzeyi"
+
+#: assets/js/editor.js:864
+msgid "Display"
+msgstr "Vitrin"
+
+#: assets/js/editor.js:864
+msgid "Oversized"
+msgstr "Dev"
+
+#: assets/js/editor.js:865
+msgid "Seconds per word"
+msgstr "Kelime başına saniye"
+
+#: assets/js/editor.js:870
+msgid "Words (one per line)"
+msgstr "Kelimeler (her satıra bir tane)"
+
+#: assets/js/editor.js:871
+msgid "Short description for screen readers"
+msgstr "Ekran okuyucular için kısa açıklama"
+
+#: assets/js/editor.js:872
+msgid "Separator"
+msgstr "Ayraç"
+
+#: assets/js/editor.js:873
+msgid "Huge"
+msgstr "Çok büyük"
+
+#: assets/js/editor.js:874
+msgid "Letter style"
+msgstr "Harf biçimi"
+
+#: assets/js/editor.js:874
+msgid "Solid"
+msgstr "Dolu"
+
+#: assets/js/editor.js:874
+msgid "Outline"
+msgstr "Kontur"
+
+#: assets/js/editor.js:874
+msgid "Alternating"
+msgstr "Dönüşümlü"
+
+#: assets/js/editor.js:875
+msgid "Direction"
+msgstr "Yön"
+
+#: assets/js/editor.js:875
+msgid "To the left"
+msgstr "Sola"
+
+#: assets/js/editor.js:875
+msgid "To the right"
+msgstr "Sağa"
+
+#: assets/js/editor.js:881
+msgid "Label (e.g. Reel 2026)"
+msgstr "Etiket (ör. Kareler 2026)"
+
+#: assets/js/editor.js:882
+msgid "Frame shape"
+msgstr "Kare oranı"
+
+#: assets/js/editor.js:883
+msgid "Seconds per frame"
+msgstr "Kare başına saniye"
+
+#: assets/js/editor.js:884
+msgid "Load the first frame first (use for the top section of a page)"
+msgstr "İlk kareyi önce yükle (sayfanın en üst bölümünde kullanın)"
+
+#: assets/js/editor.js:886 assets/js/editor.js:1254 assets/js/editor.js:1271
+msgid "Frames"
+msgstr "Kareler"
+
+#: assets/js/editor.js:886 assets/js/editor.js:1254 assets/js/editor.js:1271
+msgid "Add frame"
+msgstr "Kare ekle"
+
+#: assets/js/editor.js:896
+msgid "Groups"
+msgstr "Gruplar"
+
+#: assets/js/editor.js:896
+msgid "Add group"
+msgstr "Grup ekle"
+
+#: assets/js/editor.js:897
+msgid "Group (e.g. Studio, Client, Partners)"
+msgstr "Grup (ör. Stüdyo, Müşteri, İş ortakları)"
+
+#: assets/js/editor.js:898
+msgid "Lines: Role — Name (one per line)"
+msgstr "Satırlar: Görev — Ad (her satıra bir tane)"
+
+#: assets/js/editor.js:903
+msgid "Show the summary line"
+msgstr "Özet satırını göster"
+
+#: assets/js/editor.js:904
+msgid "Show the programme marks"
+msgstr "Ödül programı işaretlerini göster"
+
+#: assets/js/editor.js:906
+msgid "Awards"
+msgstr "Ödüller"
+
+#: assets/js/editor.js:906
+msgid "Add award"
+msgstr "Ödül ekle"
+
+#: assets/js/editor.js:908
+msgid "Award programme"
+msgstr "Ödül programı"
+
+#: assets/js/editor.js:909 assets/js/editor.js:1216
+msgid "Category"
+msgstr "Kategori"
+
+#: assets/js/editor.js:911
+msgid "Level (e.g. Gold, Shortlist)"
+msgstr "Derece (ör. Altın, Kısa liste)"
+
+#: assets/js/editor.js:913
+msgid "Mark of the programme (SVG)"
+msgstr "Ödül programının işareti (SVG)"
+
+#: assets/js/editor.js:918
+msgid "View shown first"
+msgstr "İlk gösterilen görünüm"
+
+#: assets/js/editor.js:918
+msgid "Index table"
+msgstr "Dizin tablosu"
+
+#: assets/js/editor.js:918
+msgid "Grid of images"
+msgstr "Görsel ızgarası"
+
+#: assets/js/editor.js:919
+msgid "Let visitors switch between table and images"
+msgstr "Ziyaretçiler tablo ile görseller arasında geçiş yapabilsin"
+
+#: assets/js/editor.js:920
+msgid "Show typology filters"
+msgstr "Tipoloji süzgeçlerini göster"
+
+#: assets/js/editor.js:921
+msgid "Show the count and total area"
+msgstr "Proje sayısını ve toplam alanı göster"
+
+#: assets/js/editor.js:930
+msgid "Typology (used as filter)"
+msgstr "Tipoloji (süzgeç olarak kullanılır)"
+
+#: assets/js/editor.js:931
+msgid "Stage"
+msgstr "Aşama"
+
+#: assets/js/editor.js:932
+msgid "Status text (optional, e.g. 1st prize)"
+msgstr "Durum metni (isteğe bağlı, örn. 1. ödül)"
+
+#: assets/js/editor.js:933
+msgid "Area in m²"
+msgstr "Alan (m²)"
+
+#: assets/js/editor.js:940
+msgid "Sheet title"
+msgstr "Pafta başlığı"
+
+#: assets/js/editor.js:941
+msgid "Sheet number (e.g. A-101)"
+msgstr "Pafta numarası (örn. A-101)"
+
+#: assets/js/editor.js:942
+msgid "Name of the tab list (for screen readers)"
+msgstr "Sekme listesinin adı (ekran okuyucular için)"
+
+#: assets/js/editor.js:944
+msgid "Add drawing"
+msgstr "Çizim ekle"
+
+#: assets/js/editor.js:945
+msgid "Name (e.g. Ground floor plan)"
+msgstr "Ad (örn. Zemin kat planı)"
+
+#: assets/js/editor.js:946
+msgid "Drawing (SVG code)"
+msgstr "Çizim (SVG kodu)"
+
+#: assets/js/editor.js:946
+msgid ""
+"Paste an SVG line drawing. Scripts, text and external references are "
+"removed."
+msgstr ""
+"Bir SVG çizgi çizimi yapıştırın. Betikler, metinler ve dış bağlantılar "
+"kaldırılır."
+
+#: assets/js/editor.js:947
+msgid "Description for screen readers"
+msgstr "Ekran okuyucular için açıklama"
+
+#: assets/js/editor.js:949
+msgid "Scale (e.g. 1:200)"
+msgstr "Ölçek (örn. 1:200)"
+
+#: assets/js/editor.js:950
+msgid "Scale bar length in metres"
+msgstr "Ölçek çubuğunun uzunluğu (metre)"
+
+#: assets/js/editor.js:951
+msgid "Real width of the whole drawing in metres"
+msgstr "Çizimin tamamının gerçek genişliği (metre)"
+
+#: assets/js/editor.js:952
+msgid "Show a north arrow"
+msgstr "Kuzey okunu göster"
+
+#: assets/js/editor.js:953
+msgid "North arrow angle (degrees)"
+msgstr "Kuzey okunun açısı (derece)"
+
+#: assets/js/editor.js:959
+msgid "Sample shape"
+msgstr "Numune biçimi"
+
+#: assets/js/editor.js:959
+msgid "Square"
+msgstr "Kare"
+
+#: assets/js/editor.js:959
+msgid "Arch"
+msgstr "Kemer"
+
+#: assets/js/editor.js:961
+msgid "Materials"
+msgstr "Malzemeler"
+
+#: assets/js/editor.js:961
+msgid "Add material"
+msgstr "Malzeme ekle"
+
+#: assets/js/editor.js:962
+msgid "Material"
+msgstr "Malzeme"
+
+#: assets/js/editor.js:972
+msgid "Large figures: value | label (one per line)"
+msgstr "Büyük rakamlar: değer | etiket (her satıra bir tane)"
+
+#: assets/js/editor.js:973
+msgid "Rows: label | value (one per line)"
+msgstr "Satırlar: etiket | değer (her satıra bir tane)"
+
+#: assets/js/editor.js:979
+msgid "Menu name (e.g. Dinner)"
+msgstr "Menü adı (ör. Akşam menüsü)"
+
+#: assets/js/editor.js:982
+msgid "Show the legend of markers and allergens"
+msgstr "İşaretlerin ve alerjenlerin açıklamasını göster"
+
+#: assets/js/editor.js:983
+msgid "Note under the menu (prices, service, allergies)"
+msgstr "Menünün altındaki not (fiyatlar, servis, alerjiler)"
+
+#: assets/js/editor.js:984
+msgid "Add Menu structured data for search engines"
+msgstr "Arama motorları için Menu yapılandırılmış verisi ekle"
+
+#: assets/js/editor.js:985
+msgid "Structured data ID (optional, e.g. dinner)"
+msgstr "Yapılandırılmış veri kimliği (isteğe bağlı, ör. aksam)"
+
+#: assets/js/editor.js:986 assets/js/editor.js:1034
+msgid "Currency code for structured data (e.g. TRY, EUR)"
+msgstr "Yapılandırılmış veri için para birimi kodu (ör. TRY, EUR)"
+
+#: assets/js/editor.js:989
+msgid "Sections"
+msgstr "Bölümler"
+
+#: assets/js/editor.js:989
+msgid "Add section"
+msgstr "Bölüm ekle"
+
+#: assets/js/editor.js:989
+msgid ""
+"Dishes are grouped under the section with the same name, in this order."
+msgstr "Yemekler aynı adlı bölümün altında, bu sırayla gruplanır."
+
+#: assets/js/editor.js:990 assets/js/editor.js:994
+msgid "Section name"
+msgstr "Bölüm adı"
+
+#: assets/js/editor.js:991
+msgid "Section note"
+msgstr "Bölüm notu"
+
+#: assets/js/editor.js:993
+msgid "Dishes"
+msgstr "Yemekler"
+
+#: assets/js/editor.js:993
+msgid "Add dish"
+msgstr "Yemek ekle"
+
+#: assets/js/editor.js:995
+msgid "Dish"
+msgstr "Yemek"
+
+#: assets/js/editor.js:997
+msgid "Price as shown (e.g. 640)"
+msgstr "Göründüğü gibi fiyat (ör. 640)"
+
+#: assets/js/editor.js:998
+msgid ""
+"Markers: vg (vegan), v (vegetarian), gf (gluten-free), spicy; comma "
+"separated"
+msgstr ""
+"İşaretler: vg (vegan), v (vejetaryen), gf (glutensiz), spicy (acı); virgülle"
+" ayırın"
+
+#: assets/js/editor.js:999
+msgid ""
+"Allergen numbers (1 gluten, 2 crustaceans, 3 eggs, 4 fish, 5 peanuts, 6 soy,"
+" 7 milk, 8 tree nuts, 9 celery, 10 mustard, 11 sesame, 12 sulphites, 13 "
+"lupin, 14 molluscs)"
+msgstr ""
+"Alerjen numaraları (1 gluten, 2 kabuklular, 3 yumurta, 4 balık, 5 yer "
+"fıstığı, 6 soya, 7 süt, 8 sert kabuklu yemişler, 9 kereviz, 10 hardal, 11 "
+"susam, 12 sülfitler, 13 acı bakla, 14 yumuşakçalar)"
+
+#: assets/js/editor.js:1000
+msgid "Seasonal tag (e.g. November only)"
+msgstr "Mevsim etiketi (ör. Yalnızca kasımda)"
+
+#: assets/js/editor.js:1001
+msgid "Chef’s signature dish"
+msgstr "Şefin imza tabağı"
+
+#: assets/js/editor.js:1007
+msgid "Band with buttons"
+msgstr "Düğmeli bant"
+
+#: assets/js/editor.js:1007
+msgid "Request form (writes a WhatsApp message)"
+msgstr "İstek formu (WhatsApp mesajı yazar)"
+
+#: assets/js/editor.js:1007
+msgid "Sticky bar on phones"
+msgstr "Telefonda yapışkan çubuk"
+
+#: assets/js/editor.js:1010
+msgid "Booking page URL"
+msgstr "Rezervasyon sayfası adresi"
+
+#: assets/js/editor.js:1011
+msgid "Booking button text"
+msgstr "Rezervasyon düğmesinin metni"
+
+#: assets/js/editor.js:1015
+msgid ""
+"Opening times for the live “open now” line, one per line: days | opens | "
+"closes (1 = Monday), e.g. 2,3,4 | 18:00 | 00:00"
+msgstr ""
+"Canlı “şu an açık” satırı için açılış saatleri, her satıra bir kural: günler"
+" | açılış | kapanış (1 = pazartesi), ör. 2,3,4 | 18:00 | 00:00"
+
+#: assets/js/editor.js:1016
+msgid "Opening hours in words (shown without JavaScript)"
+msgstr "Çalışma saatleri yazıyla (JavaScript olmadan gösterilir)"
+
+#: assets/js/editor.js:1017
+msgid "Form: times to offer, comma separated"
+msgstr "Form: önerilecek saatler, virgülle ayırın"
+
+#: assets/js/editor.js:1018
+msgid "Form: largest party in the list"
+msgstr "Form: listedeki en kalabalık grup"
+
+#: assets/js/editor.js:1019
+msgid "Form: occasions, one per line (optional)"
+msgstr "Form: vesileler, her satıra bir tane (isteğe bağlı)"
+
+#: assets/js/editor.js:1020
+msgid "Form: label of the requests field (optional)"
+msgstr "Form: istekler alanının etiketi (isteğe bağlı)"
+
+#: assets/js/editor.js:1026
+msgid "Cards with images"
+msgstr "Görselli kartlar"
+
+#: assets/js/editor.js:1027
+msgid "Show only the next events (0 = all)"
+msgstr "Yalnızca sıradaki etkinlikleri göster (0 = hepsi)"
+
+#: assets/js/editor.js:1028
+msgid "Also show past events"
+msgstr "Geçmiş etkinlikleri de göster"
+
+#: assets/js/editor.js:1029
+msgid "Text when no event is coming up"
+msgstr "Yaklaşan etkinlik olmadığında gösterilecek metin"
+
+#: assets/js/editor.js:1030
+msgid "Add Event structured data for search engines"
+msgstr "Arama motorları için Event yapılandırılmış verisi ekle"
+
+#: assets/js/editor.js:1031
+msgid "Venue name (structured data)"
+msgstr "Mekân adı (yapılandırılmış veri)"
+
+#: assets/js/editor.js:1032
+msgid "Venue address (structured data)"
+msgstr "Mekân adresi (yapılandırılmış veri)"
+
+#: assets/js/editor.js:1033
+msgid "Organiser (structured data)"
+msgstr "Düzenleyen (yapılandırılmış veri)"
+
+#: assets/js/editor.js:1036
+msgid "Events"
+msgstr "Etkinlikler"
+
+#: assets/js/editor.js:1036
+msgid "Add event"
+msgstr "Etkinlik ekle"
+
+#: assets/js/editor.js:1038
+msgid "Kind (e.g. Tasting night)"
+msgstr "Tür (ör. Tadım gecesi)"
+
+#: assets/js/editor.js:1039 assets/js/editor.js:1186
+msgid "Date (YYYY-MM-DD)"
+msgstr "Tarih (YYYY-AA-GG)"
+
+#: assets/js/editor.js:1040
+msgid "Start time (e.g. 19:30)"
+msgstr "Başlangıç saati (ör. 19:30)"
+
+#: assets/js/editor.js:1041
+msgid "Duration in minutes"
+msgstr "Süre (dakika)"
+
+#: assets/js/editor.js:1043
+msgid "Price as shown"
+msgstr "Göründüğü gibi fiyat"
+
+#: assets/js/editor.js:1044
+msgid "Seats (e.g. 16 seats at one table)"
+msgstr "Yer (ör. tek masada 16 kişi)"
+
+#: assets/js/editor.js:1045
+msgid "Availability"
+msgstr "Durum"
+
+#: assets/js/editor.js:1047
+msgid "Booking link"
+msgstr "Rezervasyon bağlantısı"
+
+#: assets/js/editor.js:1053
+msgid "Rail: a scrollable sequence with a counter"
+msgstr "Şerit: sayaçlı, kaydırılabilir dizi"
+
+#: assets/js/editor.js:1053
+msgid "Stack: alternating editorial frames"
+msgstr "Yığın: dönüşümlü editoryal kareler"
+
+#: assets/js/editor.js:1054
+msgid "Accessible name (e.g. Spring–Summer 2027 lookbook)"
+msgstr "Erişilebilir ad (ör. İlkbahar–Yaz 2027 lookbook)"
+
+#: assets/js/editor.js:1055
+msgid "Text of the shop-the-look link"
+msgstr "Görünüm bağlantısının metni"
+
+#: assets/js/editor.js:1056
+msgid "Load the first photo first (use when the lookbook opens the page)"
+msgstr "İlk fotoğrafı önce yükle (lookbook sayfanın başındaysa)"
+
+#: assets/js/editor.js:1058
+msgid "Looks"
+msgstr "Görünümler"
+
+#: assets/js/editor.js:1058
+msgid "Add look"
+msgstr "Görünüm ekle"
+
+#: assets/js/editor.js:1060
+msgid "Look number (empty = automatic)"
+msgstr "Görünüm numarası (boş = otomatik)"
+
+#: assets/js/editor.js:1062
+msgid "Pieces, one per line: name | price | link"
+msgstr "Parçalar, her satıra bir tane: ad | fiyat | bağlantı"
+
+#: assets/js/editor.js:1063
+msgid "Note (fabric, styling)"
+msgstr "Not (kumaş, stil)"
+
+#: assets/js/editor.js:1064
+msgid "Shop-the-look link"
+msgstr "Görünüm bağlantısı"
+
+#: assets/js/editor.js:1070
+msgid "Table caption (read by screen readers)"
+msgstr "Tablo başlığı (ekran okuyucular okur)"
+
+#: assets/js/editor.js:1071
+msgid "Column headings, one per line (the first is the size column)"
+msgstr "Sütun başlıkları, her satıra bir tane (ilki beden sütunu)"
+
+#: assets/js/editor.js:1072
+msgid "Highlight this size (e.g. the size the model wears)"
+msgstr "Bu bedeni vurgula (ör. mankenin bedeni)"
+
+#: assets/js/editor.js:1073
+msgid "Label on the highlighted size"
+msgstr "Vurgulanan bedendeki etiket"
+
+#: assets/js/editor.js:1074
+msgid "Show the cm / inch switch"
+msgstr "cm / inç geçişini göster"
+
+#: assets/js/editor.js:1075
+msgid "How to measure, one per line: measurement | how"
+msgstr "Ölçü alma, her satıra bir tane: ölçü | nasıl"
+
+#: assets/js/editor.js:1076
+msgid "Note under the chart"
+msgstr "Tablonun altındaki not"
+
+#: assets/js/editor.js:1078
+msgid "Sizes"
+msgstr "Bedenler"
+
+#: assets/js/editor.js:1078
+msgid "Add size"
+msgstr "Beden ekle"
+
+#: assets/js/editor.js:1080
+msgid "Other system (e.g. EU 36 · UK 8)"
+msgstr "Diğer sistem (ör. EU 36 · UK 8)"
+
+#: assets/js/editor.js:1081
+msgid "Measurements in cm, separated by | (e.g. 84 | 66 | 92 or 84–86)"
+msgstr "Ölçüler cm olarak, | ile ayrılmış (ör. 84 | 66 | 92 ya da 84–86)"
+
+#: assets/js/editor.js:1086
+msgid "Product or fabric"
+msgstr "Ürün ya da kumaş"
+
+#: assets/js/editor.js:1088
+msgid "Row (a column on phones)"
+msgstr "Satır (telefonda sütun)"
+
+#: assets/js/editor.js:1088
+msgid "Column"
+msgstr "Sütun"
+
+#: assets/js/editor.js:1089
+msgid "Distance unit"
+msgstr "Mesafe birimi"
+
+#: assets/js/editor.js:1090
+msgid "Add up the distance travelled"
+msgstr "Toplam yolu hesapla"
+
+#: assets/js/editor.js:1093
+msgid "Stages"
+msgstr "Aşamalar"
+
+#: assets/js/editor.js:1093
+msgid "Add stage"
+msgstr "Aşama ekle"
+
+#: assets/js/editor.js:1094
+msgid "Stage (e.g. Fibre, Weaving, Sewing)"
+msgstr "Aşama (ör. Lif, Dokuma, Dikim)"
+
+#: assets/js/editor.js:1095
+msgid "Partner"
+msgstr "Ortak"
+
+#: assets/js/editor.js:1098
+msgid "Distance to the next stage (number)"
+msgstr "Sonraki aşamaya uzaklık (sayı)"
+
+#: assets/js/editor.js:1103
+msgid "Show the city filter"
+msgstr "Şehir süzgecini göster"
+
+#: assets/js/editor.js:1104 assets/js/editor.js:1212
+msgid "Accessible name of the filter"
+msgstr "Süzgecin erişilebilir adı"
+
+#: assets/js/editor.js:1107
+msgid "Shops"
+msgstr "Mağazalar"
+
+#: assets/js/editor.js:1107
+msgid "Add shop"
+msgstr "Mağaza ekle"
+
+#: assets/js/editor.js:1110
+msgid "City"
+msgstr "Şehir"
+
+#: assets/js/editor.js:1111
+msgid "Address"
+msgstr "Adres"
+
+#: assets/js/editor.js:1112
+msgid "What they carry"
+msgstr "Ne satıyorlar"
+
+#: assets/js/editor.js:1115
+msgid "Website"
+msgstr "Web sitesi"
+
+#: assets/js/editor.js:1116
+msgid "Map link"
+msgstr "Harita bağlantısı"
+
+#: assets/js/editor.js:1121
+msgid "First price set label (e.g. Monthly)"
+msgstr "Birinci fiyat setinin etiketi (ör. Aylık)"
+
+#: assets/js/editor.js:1122
+msgid "Second price set label (e.g. Yearly); empty = no switch"
+msgstr "İkinci fiyat setinin etiketi (ör. Yıllık); boş = geçiş yok"
+
+#: assets/js/editor.js:1123
+msgid "Badge on the second label (e.g. 2 months free)"
+msgstr "İkinci etiketteki rozet (ör. 2 ay bedava)"
+
+#: assets/js/editor.js:1124
+msgid "Selected first"
+msgstr "İlk seçili olan"
+
+#: assets/js/editor.js:1124
+msgid "First price set"
+msgstr "Birinci fiyat seti"
+
+#: assets/js/editor.js:1124
+msgid "Second price set"
+msgstr "İkinci fiyat seti"
+
+#: assets/js/editor.js:1125
+msgid "Footnote (taxes, billing)"
+msgstr "Dipnot (vergiler, faturalama)"
+
+#: assets/js/editor.js:1129
+msgid "Badge (e.g. Most chosen)"
+msgstr "Rozet (ör. En çok seçilen)"
+
+#: assets/js/editor.js:1130
+msgid "Who it is for"
+msgstr "Kimin için"
+
+#: assets/js/editor.js:1131
+msgid "Price, first set"
+msgstr "Fiyat, birinci set"
+
+#: assets/js/editor.js:1132
+msgid "Unit, first set (e.g. TL / user / month)"
+msgstr "Birim, birinci set (ör. TL / kullanıcı / ay)"
+
+#: assets/js/editor.js:1133
+msgid "Note, first set"
+msgstr "Not, birinci set"
+
+#: assets/js/editor.js:1134
+msgid "Price, second set"
+msgstr "Fiyat, ikinci set"
+
+#: assets/js/editor.js:1135
+msgid "Unit, second set (empty = same)"
+msgstr "Birim, ikinci set (boş = aynı)"
+
+#: assets/js/editor.js:1136
+msgid "Note, second set"
+msgstr "Not, ikinci set"
+
+#: assets/js/editor.js:1137
+msgid "Features (one per line)"
+msgstr "Özellikler (her satıra bir tane)"
+
+#: assets/js/editor.js:1139 assets/js/editor.js:1377
+msgid "Button link"
+msgstr "Düğme bağlantısı"
+
+#: assets/js/editor.js:1145
+msgid "Column names, separated by | (e.g. Basic | Team | Enterprise)"
+msgstr "Sütun adları, | ile ayrılmış (ör. Başlangıç | Ekip | Kurumsal)"
+
+#: assets/js/editor.js:1146
+msgid "Highlighted column (1 = first, 0 = none)"
+msgstr "Vurgulanan sütun (1 = ilk, 0 = yok)"
+
+#: assets/js/editor.js:1149
+msgid ""
+"Values per column separated by |. Write yes or no for a check mark or a "
+"dash, anything else is shown as text."
+msgstr ""
+"Sütun değerleri | ile ayrılır. Onay işareti ya da çizgi için yes veya no "
+"yazın; başka her şey metin olarak gösterilir."
+
+#: assets/js/editor.js:1150
+msgid "Start a new group with this heading (optional)"
+msgstr "Bu başlıkla yeni bir grup başlat (isteğe bağlı)"
+
+#: assets/js/editor.js:1151
+msgid "Feature"
+msgstr "Özellik"
+
+#: assets/js/editor.js:1153
+msgid "Values (e.g. yes | yes | no)"
+msgstr "Değerler (ör. yes | yes | no)"
+
+#: assets/js/editor.js:1159
+msgid "Text beside the screen"
+msgstr "Metin ekranın yanında"
+
+#: assets/js/editor.js:1159
+msgid "Text above a wide screen"
+msgstr "Metin geniş ekranın üstünde"
+
+#: assets/js/editor.js:1161
+msgid "Screens"
+msgstr "Ekranlar"
+
+#: assets/js/editor.js:1161
+msgid "Add screen"
+msgstr "Ekran ekle"
+
+#: assets/js/editor.js:1161
+msgid "One screen shows a single framed screen without tabs."
+msgstr "Tek ekran eklenirse sekmesiz, çerçeveli tek bir ekran gösterilir."
+
+#: assets/js/editor.js:1166 assets/js/editor.js:1486
+msgid "Frame"
+msgstr "Çerçeve"
+
+#: assets/js/editor.js:1166
+msgid "Browser window"
+msgstr "Tarayıcı penceresi"
+
+#: assets/js/editor.js:1166
+msgid "No frame"
+msgstr "Çerçevesiz"
+
+#: assets/js/editor.js:1167
+msgid "Address bar text"
+msgstr "Adres çubuğu metni"
+
+#: assets/js/editor.js:1168
+msgid "Screen as SVG code"
+msgstr "SVG kodu olarak ekran"
+
+#: assets/js/editor.js:1168
+msgid "Drawn interface screen. Scripts, links and styles are removed."
+msgstr "Çizilmiş arayüz ekranı. Betikler, bağlantılar ve stiller kaldırılır."
+
+#: assets/js/editor.js:1169
+msgid "Or a screenshot image"
+msgstr "Ya da bir ekran görüntüsü"
+
+#: assets/js/editor.js:1170
+msgid "Description of the screen (for screen readers)"
+msgstr "Ekranın açıklaması (ekran okuyucular için)"
+
+#: assets/js/editor.js:1171
+msgid "Phone screen over the corner, SVG code (optional)"
+msgstr "Köşedeki telefon ekranı, SVG kodu (isteğe bağlı)"
+
+#: assets/js/editor.js:1172
+msgid "Description of the phone screen"
+msgstr "Telefon ekranının açıklaması"
+
+#: assets/js/editor.js:1180
+msgid "Show only the latest releases (0 = all)"
+msgstr "Yalnızca son sürümleri göster (0 = hepsi)"
+
+#: assets/js/editor.js:1184
+msgid "Releases"
+msgstr "Sürümler"
+
+#: assets/js/editor.js:1184
+msgid "Add release"
+msgstr "Sürüm ekle"
+
+#: assets/js/editor.js:1185
+msgid "Version"
+msgstr "Sürüm"
+
+#: assets/js/editor.js:1189
+msgid ""
+"Changes, one per line: new | text, improved | text, fixed | text or security"
+" | text"
+msgstr ""
+"Değişiklikler, her satıra bir tane: new | metin, improved | metin, fixed | "
+"metin ya da security | metin"
+
+#: assets/js/editor.js:1194
+msgid "Overall state"
+msgstr "Genel durum"
+
+#: assets/js/editor.js:1195
+msgid "Headline (empty = the state)"
+msgstr "Başlık (boş = durum)"
+
+#: assets/js/editor.js:1196
+msgid "Full panel"
+msgstr "Tam panel"
+
+#: assets/js/editor.js:1196
+msgid "One-line strip"
+msgstr "Tek satırlık şerit"
+
+#: assets/js/editor.js:1197
+msgid "Period label (e.g. Last 90 days · 99.97 % uptime)"
+msgstr "Dönem etiketi (ör. Son 90 gün · %99,97 erişilebilirlik)"
+
+#: assets/js/editor.js:1198
+msgid "Note under the panel"
+msgstr "Panelin altındaki not"
+
+#: assets/js/editor.js:1202
+msgid "Components"
+msgstr "Bileşenler"
+
+#: assets/js/editor.js:1202
+msgid "Add component"
+msgstr "Bileşen ekle"
+
+#: assets/js/editor.js:1204
+msgid "Uptime as shown (e.g. 99.98 %)"
+msgstr "Gösterilecek erişilebilirlik (ör. %99,98)"
+
+#: assets/js/editor.js:1205
+msgid "Days, oldest first: o up, d degraded, x outage, - no data"
+msgstr "Günler, en eskisi önce: o çalışıyor, d aksama, x kesinti, - veri yok"
+
+#: assets/js/editor.js:1206
+msgid "Note (e.g. the last incident)"
+msgstr "Not (ör. son olay)"
+
+#: assets/js/editor.js:1211
+msgid "Show the category filter"
+msgstr "Kategori süzgecini göster"
+
+#: assets/js/editor.js:1214
+msgid "Integrations"
+msgstr "Entegrasyonlar"
+
+#: assets/js/editor.js:1214
+msgid "Add integration"
+msgstr "Entegrasyon ekle"
+
+#: assets/js/editor.js:1217
+msgid "Status label (e.g. Built in, Beta, API)"
+msgstr "Durum etiketi (ör. Yerleşik, Beta, API)"
+
+#: assets/js/editor.js:1219
+msgid "Icon as SVG code"
+msgstr "SVG kodu olarak simge"
+
+#: assets/js/editor.js:1227
+msgid "WhatsApp number (the message goes here)"
+msgstr "WhatsApp numarası (mesaj buraya gider)"
+
+#: assets/js/editor.js:1228 assets/js/editor.js:1285
+msgid "Or an email address (used when there is no WhatsApp number)"
+msgstr "Ya da bir e-posta adresi (WhatsApp numarası yoksa kullanılır)"
+
+#: assets/js/editor.js:1229
+msgid "Email subject"
+msgstr "E-posta konusu"
+
+#: assets/js/editor.js:1230
+msgid "First line of the message"
+msgstr "Mesajın ilk satırı"
+
+#: assets/js/editor.js:1232
+msgid "Phone shown next to the button"
+msgstr "Düğmenin yanında gösterilen telefon"
+
+#: assets/js/editor.js:1235
+msgid "Fields"
+msgstr "Alanlar"
+
+#: assets/js/editor.js:1235
+msgid "Add field"
+msgstr "Alan ekle"
+
+#: assets/js/editor.js:1237
+msgid "Type"
+msgstr "Tür"
+
+#: assets/js/editor.js:1237
+msgid "Choice list"
+msgstr "Seçim listesi"
+
+#: assets/js/editor.js:1237
+msgid "Long text"
+msgstr "Uzun metin"
+
+#: assets/js/editor.js:1238
+msgid "Choices, one per line (choice list only)"
+msgstr "Seçenekler, her satıra bir tane (yalnızca seçim listesi)"
+
+#: assets/js/editor.js:1239
+msgid "Example text inside the field"
+msgstr "Alanın içindeki örnek metin"
+
+#: assets/js/editor.js:1240
+msgid "Required"
+msgstr "Zorunlu"
+
+#: assets/js/editor.js:1246
+msgid "Series name (accessible name of the sequence)"
+msgstr "Seri adı (sekansın erişilebilir adı)"
+
+#: assets/js/editor.js:1247
+msgid "Sequence down the page"
+msgstr "Sayfa boyunca sekans"
+
+#: assets/js/editor.js:1247
+msgid "Horizontal strip"
+msgstr "Yatay şerit"
+
+#: assets/js/editor.js:1248
+msgid "Offer a contact-sheet view"
+msgstr "Temas baskısı görünümü sun"
+
+#: assets/js/editor.js:1249
+msgid "Shown first"
+msgstr "İlk gösterilen"
+
+#: assets/js/editor.js:1250
+msgid "Open frames in a full-screen viewer"
+msgstr "Kareleri tam ekran izleyicide aç"
+
+#: assets/js/editor.js:1251
+msgid "Line next to the frame count (e.g. 2019–2023 · Tuz Gölü)"
+msgstr "Kare sayısının yanındaki satır (ör. 2019–2023 · Tuz Gölü)"
+
+#: assets/js/editor.js:1252
+msgid "First frame is the main image of the page (load it first)"
+msgstr "İlk kare sayfanın ana görseli (önce yüklensin)"
+
+#: assets/js/editor.js:1254
+msgid "The image description (alt text) comes from the media library."
+msgstr "Görsel açıklaması (alt metin) ortam kütüphanesinden gelir."
+
+#: assets/js/editor.js:1258
+msgid "Date (as shown, e.g. May 2022)"
+msgstr "Tarih (görüneceği gibi, ör. Mayıs 2022)"
+
+#: assets/js/editor.js:1259
+msgid "Camera and lens (optional)"
+msgstr "Makine ve objektif (isteğe bağlı)"
+
+#: assets/js/editor.js:1260
+msgid "Note (optional)"
+msgstr "Not (isteğe bağlı)"
+
+#: assets/js/editor.js:1265
+msgid "Edge print (e.g. PUS · TUZ · ROLL 07)"
+msgstr "Kenar yazısı (ör. PUS · TUZ · RULO 07)"
+
+#: assets/js/editor.js:1266
+msgid "Frames per row"
+msgstr "Satır başına kare"
+
+#: assets/js/editor.js:1267
+msgid "Sheet"
+msgstr "Sayfa"
+
+#: assets/js/editor.js:1267
+msgid "Dark (film)"
+msgstr "Koyu (film)"
+
+#: assets/js/editor.js:1267
+msgid "Light (paper)"
+msgstr "Açık (kâğıt)"
+
+#: assets/js/editor.js:1268
+msgid "Show the legend with counts"
+msgstr "Sayılarla açıklamayı göster"
+
+#: assets/js/editor.js:1269
+msgid "Show notes under the frames"
+msgstr "Karelerin altında notları göster"
+
+#: assets/js/editor.js:1273
+msgid "Frame number (e.g. 12A)"
+msgstr "Kare numarası (ör. 12A)"
+
+#: assets/js/editor.js:1274
+msgid "Grease-pencil mark"
+msgstr "Yağlı kalem işareti"
+
+#: assets/js/editor.js:1274
+msgid "Chosen (circle)"
+msgstr "Seçildi (daire)"
+
+#: assets/js/editor.js:1274
+msgid "Maybe (dot)"
+msgstr "Belki (nokta)"
+
+#: assets/js/editor.js:1274
+msgid "Rejected (stroke)"
+msgstr "Elendi (çizgi)"
+
+#: assets/js/editor.js:1275
+msgid "What the frame shows (for screen readers)"
+msgstr "Karede ne var (ekran okuyucular için)"
+
+#: assets/js/editor.js:1282
+msgid "Rows: image beside the table"
+msgstr "Satırlar: görsel tablonun yanında"
+
+#: assets/js/editor.js:1282
+msgid "Cards in a grid"
+msgstr "Izgarada kartlar"
+
+#: assets/js/editor.js:1283
+msgid "Heading level of the print titles"
+msgstr "Baskı başlıklarının başlık düzeyi"
+
+#: assets/js/editor.js:1284
+msgid "WhatsApp number for enquiries"
+msgstr "Sorular için WhatsApp numarası"
+
+#. translators: %s is written as is: it stands for the print title in the
+#. message.
+#: assets/js/editor.js:1286
+#, js-format
+msgid "Enquiry message; %s is replaced by the print title"
+msgstr "Soru mesajı; %s yerine baskının adı yazılır"
+
+#: assets/js/editor.js:1288
+msgid "Footnote (taxes, framing, shipping)"
+msgstr "Dipnot (vergiler, çerçeve, kargo)"
+
+#: assets/js/editor.js:1290
+msgid "Prints"
+msgstr "Baskılar"
+
+#: assets/js/editor.js:1290
+msgid "Add print"
+msgstr "Baskı ekle"
+
+#: assets/js/editor.js:1292
+msgid "Catalogue number (optional)"
+msgstr "Katalog numarası (isteğe bağlı)"
+
+#: assets/js/editor.js:1296
+msgid "Paper and process"
+msgstr "Kâğıt ve baskı yöntemi"
+
+#: assets/js/editor.js:1297
+msgid "Sizes, one per line: size | edition | price | available (0 = sold out)"
+msgstr ""
+"Boyutlar, her satıra bir tane: boyut | edisyon | fiyat | kalan (0 = tükendi)"
+
+#: assets/js/editor.js:1305
+msgid "Short video"
+msgstr "Kısa video"
+
+#: assets/js/editor.js:1307
+msgid "Chat"
+msgstr "Sohbet"
+
+#: assets/js/editor.js:1308
+msgid "Pin board"
+msgstr "Pano"
+
+#: assets/js/editor.js:1309
+msgid "Music"
+msgstr "Müzik"
+
+#: assets/js/editor.js:1310
+msgid "Link"
+msgstr "Bağlantı"
+
+#: assets/js/editor.js:1311
+msgid "Shopping bag"
+msgstr "Alışveriş çantası"
+
+#: assets/js/editor.js:1312
+msgid "Tag"
+msgstr "Etiket"
+
+#: assets/js/editor.js:1313
+msgid "Gift"
+msgstr "Hediye"
+
+#: assets/js/editor.js:1314
+msgid "Plane"
+msgstr "Uçak"
+
+#: assets/js/editor.js:1315
+msgid "Pot"
+msgstr "Tencere"
+
+#: assets/js/editor.js:1316
+msgid "Home"
+msgstr "Ev"
+
+#: assets/js/editor.js:1317
+msgid "Broom"
+msgstr "Süpürge"
+
+#: assets/js/editor.js:1318
+msgid "Sparkle"
+msgstr "Pırıltı"
+
+#: assets/js/editor.js:1320
+msgid "Download"
+msgstr "İndir"
+
+#: assets/js/editor.js:1324
+msgid "Default"
+msgstr "Varsayılan"
+
+#: assets/js/editor.js:1330
+msgid "Handle (e.g. @name)"
+msgstr "Kullanıcı adı (ör. @ad)"
+
+#: assets/js/editor.js:1333
+msgid "Figures, one per line: value | label"
+msgstr "Rakamlar, her satıra bir tane: değer | etiket"
+
+#: assets/js/editor.js:1334
+msgid "Sticker text (optional)"
+msgstr "Etiket yazısı (isteğe bağlı)"
+
+#: assets/js/editor.js:1335
+msgid "Heading level of the name (1 on a home page)"
+msgstr "Adın başlık düzeyi (ana sayfada 1)"
+
+#: assets/js/editor.js:1336 assets/js/editor.js:1495
+msgid "Load the photo first (use for the top section of a page)"
+msgstr "Fotoğrafı önce yükle (sayfanın en üstteki bölümü için)"
+
+#: assets/js/editor.js:1339
+msgid "Link buttons"
+msgstr "Bağlantı düğmeleri"
+
+#: assets/js/editor.js:1339
+msgid "Add link"
+msgstr "Bağlantı ekle"
+
+#: assets/js/editor.js:1341
+msgid "Small line under the label"
+msgstr "Etiketin altındaki küçük satır"
+
+#: assets/js/editor.js:1344
+msgid "Button colour"
+msgstr "Düğme rengi"
+
+#: assets/js/editor.js:1345
+msgid "Highlight this link"
+msgstr "Bu bağlantıyı öne çıkar"
+
+#: assets/js/editor.js:1347
+msgid "Social links"
+msgstr "Sosyal bağlantılar"
+
+#: assets/js/editor.js:1347
+msgid "Add social link"
+msgstr "Sosyal bağlantı ekle"
+
+#: assets/js/editor.js:1347
+msgid "Icons are simple generic drawings, not platform logos."
+msgstr "Simgeler platform logosu değil, basit genel çizimlerdir."
+
+#: assets/js/editor.js:1348
+msgid "Accessible name (e.g. the platform)"
+msgstr "Erişilebilir ad (ör. platform)"
+
+#: assets/js/editor.js:1356
+msgid "Accessible name of the list"
+msgstr "Listenin erişilebilir adı"
+
+#: assets/js/editor.js:1357
+msgid "Rail that scrolls sideways"
+msgstr "Yana kayan ray"
+
+#: assets/js/editor.js:1358
+msgid "Heading level of the video titles"
+msgstr "Video başlıklarının başlık düzeyi"
+
+#: assets/js/editor.js:1360
+msgid "Videos"
+msgstr "Videolar"
+
+#: assets/js/editor.js:1360
+msgid "Add video"
+msgstr "Video ekle"
+
+#: assets/js/editor.js:1360
+msgid ""
+"Use short, small vertical clips (9:16, under 1 MB). The poster is shown "
+"until the clip plays."
+msgstr ""
+"Kısa ve küçük dikey klipler kullanın (9:16, 1 MB altı). Klip oynayana kadar "
+"kapak görseli gösterilir."
+
+#: assets/js/editor.js:1361
+msgid "Video file (MP4 or WebM)"
+msgstr "Video dosyası (MP4 ya da WebM)"
+
+#: assets/js/editor.js:1362
+msgid "Poster image"
+msgstr "Kapak görseli"
+
+#: assets/js/editor.js:1364
+msgid "Series or category"
+msgstr "Seri ya da kategori"
+
+#: assets/js/editor.js:1366
+msgid "Length (e.g. 0:08)"
+msgstr "Süre (ör. 0:08)"
+
+#: assets/js/editor.js:1367
+msgid "Views (e.g. 182K views)"
+msgstr "İzlenme (ör. 182 B izlenme)"
+
+#: assets/js/editor.js:1368
+msgid "Link (post or page about the video)"
+msgstr "Bağlantı (videoyla ilgili yazı ya da sayfa)"
+
+#: assets/js/editor.js:1373
+msgid "Accessible name of the grid"
+msgstr "Izgaranın erişilebilir adı"
+
+#: assets/js/editor.js:1375
+msgid "Handle shown above the grid"
+msgstr "Izgaranın üstünde gösterilen kullanıcı adı"
+
+#: assets/js/editor.js:1382
+msgid "Post type badge"
+msgstr "Gönderi türü rozeti"
+
+#: assets/js/editor.js:1382
+msgid "Photo (no badge)"
+msgstr "Fotoğraf (rozet yok)"
+
+#: assets/js/editor.js:1383
+msgid "Likes (e.g. 12,4K)"
+msgstr "Beğeni (ör. 12,4 B)"
+
+#: assets/js/editor.js:1384
+msgid "Comments"
+msgstr "Yorumlar"
+
+#: assets/js/editor.js:1385
+msgid "Link instead of the lightbox (optional)"
+msgstr "Işık kutusu yerine bağlantı (isteğe bağlı)"
+
+#: assets/js/editor.js:1390
+msgid "Copy button text"
+msgstr "Kopyala düğmesinin yazısı"
+
+#: assets/js/editor.js:1391
+msgid "Text after copying"
+msgstr "Kopyaladıktan sonraki yazı"
+
+#: assets/js/editor.js:1392
+msgid "Disclosure (advertising / affiliate note)"
+msgstr "Bilgilendirme (reklam / komisyon notu)"
+
+#: assets/js/editor.js:1393
+msgid "Heading level of the brand names"
+msgstr "Marka adlarının başlık düzeyi"
+
+#: assets/js/editor.js:1395
+msgid "Codes"
+msgstr "Kodlar"
+
+#: assets/js/editor.js:1395
+msgid "Add code"
+msgstr "Kod ekle"
+
+#: assets/js/editor.js:1396
+msgid "Brand"
+msgstr "Marka"
+
+#: assets/js/editor.js:1397
+msgid "Brand logo (SVG, optional)"
+msgstr "Marka logosu (SVG, isteğe bağlı)"
+
+#: assets/js/editor.js:1398
+msgid "Small label (e.g. category)"
+msgstr "Küçük etiket (ör. kategori)"
+
+#: assets/js/editor.js:1399
+msgid "Product or favourite"
+msgstr "Ürün ya da favori"
+
+#: assets/js/editor.js:1400
+msgid "Offer (e.g. 15% off)"
+msgstr "Teklif (ör. %15 indirim)"
+
+#: assets/js/editor.js:1401
+msgid "Code"
+msgstr "Kod"
+
+#: assets/js/editor.js:1402
+msgid "Note (validity, conditions)"
+msgstr "Not (geçerlilik, koşullar)"
+
+#: assets/js/editor.js:1405 assets/js/editor.js:1421
+msgid "Card colour"
+msgstr "Kart rengi"
+
+#: assets/js/editor.js:1411
+msgid "Heading level of the chart titles"
+msgstr "Grafik başlıklarının başlık düzeyi"
+
+#: assets/js/editor.js:1412
+msgid "Source and date of the figures"
+msgstr "Rakamların kaynağı ve tarihi"
+
+#: assets/js/editor.js:1415
+msgid "Platforms"
+msgstr "Platformlar"
+
+#: assets/js/editor.js:1415
+msgid "Add platform"
+msgstr "Platform ekle"
+
+#: assets/js/editor.js:1416
+msgid "Platform name"
+msgstr "Platform adı"
+
+#: assets/js/editor.js:1418
+msgid "Audience (e.g. 312K)"
+msgstr "Kitle (ör. 312 B)"
+
+#: assets/js/editor.js:1419
+msgid "Audience label (e.g. followers)"
+msgstr "Kitle etiketi (ör. takipçi)"
+
+#: assets/js/editor.js:1420
+msgid "Details, one per line (engagement, average views)"
+msgstr "Ayrıntılar, her satıra bir tane (etkileşim, ortalama izlenme)"
+
+#: assets/js/editor.js:1423
+msgid "Audience breakdowns"
+msgstr "Kitle dağılımları"
+
+#: assets/js/editor.js:1423
+msgid "Add breakdown"
+msgstr "Dağılım ekle"
+
+#: assets/js/editor.js:1425
+msgid "Rows, one per line: label | percentage"
+msgstr "Satırlar, her satıra bir tane: etiket | yüzde"
+
+#: assets/js/editor.js:1427
+msgid "Bar colour"
+msgstr "Çubuk rengi"
+
+#: assets/js/editor.js:1445
+msgid "Eyebrow"
+msgstr "Üst etiket"
+
+#: assets/js/editor.js:1446
+msgid "Hero heading"
+msgstr "Açılış başlığı"
+
+#: assets/js/editor.js:1447
+msgid "One or two sentences that say what you do and for whom."
+msgstr "Ne yaptığınızı ve kimin için yaptığınızı anlatan bir-iki cümle."
+
+#: assets/js/editor.js:1469
+msgid "Background photo"
+msgstr "Arka plan fotoğrafı"
+
+#: assets/js/editor.js:1473
+msgid "Focal point"
+msgstr "Odak noktası"
+
+#: assets/js/editor.js:1481
+msgid "Shade over the photo (%)"
+msgstr "Fotoğraf üzerindeki gölge (%)"
+
+#: assets/js/editor.js:1486
+msgid "Framed card"
+msgstr "Çerçeveli kart"
+
+#: assets/js/editor.js:1486
+msgid "Full bleed"
+msgstr "Tam genişlik"
+
+#: assets/js/editor.js:1486
+msgid "Split: text beside the photo"
+msgstr "Bölünmüş: metin fotoğrafın yanında"
+
+#: assets/js/editor.js:1489
+msgid "Short"
+msgstr "Kısa"
+
+#: assets/js/editor.js:1492
+msgid "Show scroll cue"
+msgstr "Kaydırma işaretini göster"
+
+#: assets/js/editor.js:1499
+msgid "Key figures card"
+msgstr "Temel rakamlar kartı"
+
+#: assets/js/editor.js:1500
+msgid "Card title"
+msgstr "Kart başlığı"
+
+#: blocks/author-cards/block.json
+msgctxt "block title"
+msgid "Author cards"
+msgstr "Yazar kartları"
+
+#: blocks/author-cards/block.json
+msgctxt "block description"
+msgid ""
+"Contributors with their photo, role, short biography, number of articles and"
+" latest article, linked to their author archive. Reads the authors from the "
+"site's users."
+msgstr ""
+"Fotoğrafı, görevi, kısa biyografisi, yazı sayısı ve son yazısıyla yazarlar; "
+"yazar arşivine bağlantılı. Yazarları sitenin kullanıcılarından okur."
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "authors"
+msgstr "yazarlar"
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "writers"
+msgstr "yazarlar"
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "contributors"
+msgstr "katkıda bulunanlar"
+
+#: blocks/author-cards/block.json blocks/credits/block.json
+#: blocks/doctors/block.json blocks/team/block.json
+msgctxt "block keyword"
+msgid "team"
+msgstr "ekip"
+
+#: blocks/author-cards/block.json
+msgctxt "block keyword"
+msgid "masthead"
+msgstr "künye"
+
+#: blocks/awards/block.json
+msgctxt "block title"
+msgid "Awards list"
+msgstr "Ödül listesi"
+
+#: blocks/awards/block.json
+msgctxt "block description"
+msgid ""
+"Awards and recognition as a ruled list: year, award programme with its mark,"
+" category, project and level, with an optional summary line."
+msgstr ""
+"Ödüller ve takdirler çizgili bir liste olarak: yıl, işaretiyle ödül "
+"programı, kategori, proje ve derece; isteğe bağlı bir özet satırıyla."
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "awards"
+msgstr "ödüller"
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "recognition"
+msgstr "takdir"
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "prizes"
+msgstr "ödül"
+
+#: blocks/awards/block.json
+msgctxt "block keyword"
+msgid "press"
+msgstr "basın"
+
+#: blocks/awards/block.json blocks/marquee/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "agency"
+msgstr "ajans"
+
+#: blocks/case-cards/block.json
+msgctxt "block title"
+msgid "Case study cards"
+msgstr "Vaka kartları"
+
+#: blocks/case-cards/block.json
+msgctxt "block description"
+msgid "Case studies with client, sector, the headline result and an image."
+msgstr "Müşteri, sektör, öne çıkan sonuç ve görselle vaka çalışmaları."
+
+#: blocks/case-cards/block.json
+msgctxt "block keyword"
+msgid "cases"
+msgstr "vakalar"
+
+#: blocks/case-cards/block.json blocks/project-grid/block.json
+#: blocks/project-index/block.json blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "projects"
+msgstr "projeler"
+
+#: blocks/case-cards/block.json blocks/project-grid/block.json
+#: blocks/project-index/block.json blocks/series/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "portfolio"
+msgstr "portfolyo"
+
+#: blocks/case-cards/block.json
+msgctxt "block keyword"
+msgid "results"
+msgstr "sonuçlar"
+
+#: blocks/certifications/block.json
+msgctxt "block title"
+msgid "Certifications"
+msgstr "Belgeler"
+
+#: blocks/certifications/block.json
+msgctxt "block description"
+msgid ""
+"Management system and product certificates as drawn badges with the "
+"standard, scope, certificate number and validity. No third-party logos are "
+"used."
+msgstr ""
+"Yönetim sistemi ve ürün belgeleri; standart, kapsam, belge numarası ve "
+"geçerlilikle birlikte çizilmiş rozetler olarak. Üçüncü taraf logosu "
+"kullanılmaz."
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "certificates"
+msgstr "belgeler"
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "iso"
+msgstr "iso"
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "quality"
+msgstr "kalite"
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "accreditation"
+msgstr "akreditasyon"
+
+#: blocks/certifications/block.json
+msgctxt "block keyword"
+msgid "compliance"
+msgstr "uygunluk"
+
+#: blocks/changelog/block.json
+msgctxt "block title"
+msgid "Changelog"
+msgstr "Sürüm notları"
+
+#: blocks/changelog/block.json
+msgctxt "block description"
+msgid ""
+"Release notes as a dated list: version, date, title, a short summary and the"
+" changes tagged as new, improved or fixed. Each release gets its own anchor."
+msgstr ""
+"Tarihli bir liste olarak sürüm notları: sürüm, tarih, başlık, kısa bir özet "
+"ve yeni, iyileştirme ya da düzeltme olarak etiketlenmiş değişiklikler. Her "
+"sürümün kendi bağlantı çapası vardır."
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "changelog"
+msgstr "sürüm notları"
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "release notes"
+msgstr "sürüm notları"
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "updates"
+msgstr "güncellemeler"
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "versions"
+msgstr "sürümler"
+
+#: blocks/changelog/block.json
+msgctxt "block keyword"
+msgid "what is new"
+msgstr "yenilikler"
+
+#: blocks/compare/block.json
+msgctxt "block title"
+msgid "Feature comparison"
+msgstr "Özellik karşılaştırması"
+
+#: blocks/compare/block.json
+msgctxt "block description"
+msgid ""
+"A feature comparison matrix: plans as columns, features in groups as rows, "
+"with check marks, dashes or short values, a highlighted column and a sticky "
+"header."
+msgstr ""
+"Özellik karşılaştırma tablosu: sütunlarda paketler, satırlarda gruplanmış "
+"özellikler; onay işaretleri, çizgiler ya da kısa değerler, vurgulanan bir "
+"sütun ve sabit başlık."
+
+#: blocks/compare/block.json
+msgctxt "block keyword"
+msgid "compare"
+msgstr "karşılaştır"
+
+#: blocks/compare/block.json blocks/packages/block.json
+msgctxt "block keyword"
+msgid "comparison"
+msgstr "karşılaştırma"
+
+#: blocks/compare/block.json
+msgctxt "block keyword"
+msgid "matrix"
+msgstr "tablo"
+
+#: blocks/compare/block.json blocks/tour/block.json
+msgctxt "block keyword"
+msgid "features"
+msgstr "özellikler"
+
+#: blocks/compare/block.json blocks/price-table/block.json
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "plans"
+msgstr "paketler"
+
+#: blocks/compare/block.json blocks/data-sheet/block.json
+#: blocks/project-index/block.json blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr "tablo"
+
+#: blocks/contact-sheet/block.json
+msgctxt "block title"
+msgid "Contact sheet"
+msgstr "Temas baskısı"
+
+#: blocks/contact-sheet/block.json
+msgctxt "block description"
+msgid ""
+"Frames laid out like a contact sheet: frame numbers, edge printing and the "
+"photographer's grease-pencil marks (chosen, maybe, rejected), with a legend "
+"that counts them. Each frame can link to a series or a page."
+msgstr ""
+"Temas baskısı gibi dizilmiş kareler: kare numaraları, kenar yazısı ve "
+"fotoğrafçının yağlı kalem işaretleri (seçildi, belki, elendi), bunları sayan"
+" bir açıklamayla. Her kare bir seriye ya da sayfaya bağlanabilir."
+
+#: blocks/contact-sheet/block.json blocks/series/block.json
+msgctxt "block keyword"
+msgid "contact sheet"
+msgstr "temas baskısı"
+
+#: blocks/contact-sheet/block.json blocks/reel/block.json
+msgctxt "block keyword"
+msgid "frames"
+msgstr "kareler"
+
+#: blocks/contact-sheet/block.json
+msgctxt "block keyword"
+msgid "film"
+msgstr "film"
+
+#: blocks/contact-sheet/block.json blocks/editions/block.json
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "photography"
+msgstr "fotoğraf"
+
+#: blocks/contact-sheet/block.json
+msgctxt "block keyword"
+msgid "edit"
+msgstr "seçim"
+
+#: blocks/contact-sheet/block.json
+msgctxt "block keyword"
+msgid "selection"
+msgstr "seçki"
+
+#: blocks/contact-sheet/block.json blocks/feed-grid/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr "ızgara"
+
+#: blocks/credits/block.json
+msgctxt "block title"
+msgid "Credits"
+msgstr "Künye"
+
+#: blocks/credits/block.json
+msgctxt "block description"
+msgid ""
+"The people behind a project, grouped by team: role and name on each line, as"
+" in film credits."
+msgstr ""
+"Bir projenin arkasındaki insanlar, ekiplere göre: film jeneriğindeki gibi "
+"her satırda görev ve ad."
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "credits"
+msgstr "künye"
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "case study"
+msgstr "vaka çalışması"
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "roles"
+msgstr "görevler"
+
+#: blocks/credits/block.json
+msgctxt "block keyword"
+msgid "colophon"
+msgstr "jenerik"
+
+#: blocks/data-sheet/block.json
+msgctxt "block title"
+msgid "Data sheet"
+msgstr "Teknik dosya"
+
+#: blocks/data-sheet/block.json
+msgctxt "block description"
+msgid ""
+"A project or product data sheet: grouped specification rows with values and "
+"units in a monospaced column, a reference code and a note."
+msgstr ""
+"Proje ya da ürün teknik dosyası: değerleri ve birimleri eş aralıklı bir "
+"sütunda gruplanmış özellik satırları, bir referans kodu ve bir not."
+
+#: blocks/data-sheet/block.json blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "specification"
+msgstr "özellikler"
+
+#: blocks/data-sheet/block.json blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "data"
+msgstr "veri"
+
+#: blocks/data-sheet/block.json blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "project"
+msgstr "proje"
+
+#: blocks/data-sheet/block.json
+msgctxt "block keyword"
+msgid "engineering"
+msgstr "mühendislik"
+
+#: blocks/departments/block.json
+msgctxt "block title"
+msgid "Departments"
+msgstr "Bölümler"
+
+#: blocks/departments/block.json
+msgctxt "block description"
+msgid ""
+"Department or service cards with a drawn icon, a short summary, common "
+"conditions and a link."
+msgstr ""
+"Çizim simgeli, kısa özetli, sık başvuru nedenleri ve bağlantısı olan bölüm "
+"ya da hizmet kartları."
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "department"
+msgstr "bölüm"
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "service"
+msgstr "hizmet"
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "clinic"
+msgstr "klinik"
+
+#: blocks/departments/block.json
+msgctxt "block keyword"
+msgid "specialty"
+msgstr "uzmanlık"
+
+#: blocks/divider/block.json
+msgctxt "block title"
+msgid "Section transition"
+msgstr "Bölüm geçişi"
+
+#: blocks/divider/block.json
+msgctxt "block description"
+msgid ""
+"A shaped edge that blends one section colour into the next: contour lines, a"
+" soft wave, a slant, a dovetail joint or a truss girder."
+msgstr ""
+"Bir bölümün rengini sonrakine bağlayan biçimli kenar: eş yükselti çizgileri,"
+" yumuşak dalga, eğik kesim, kırlangıç geçme ya da kafes kiriş."
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "divider"
+msgstr "ayraç"
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "shape"
+msgstr "şekil"
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "transition"
+msgstr "geçiş"
+
+#: blocks/divider/block.json
+msgctxt "block keyword"
+msgid "wave"
+msgstr "dalga"
+
+#: blocks/doctors/block.json
+msgctxt "block title"
+msgid "Doctors"
+msgstr "Hekimler"
+
+#: blocks/doctors/block.json
+msgctxt "block description"
+msgid ""
+"Doctor cards or full profiles with portrait, specialty, areas of focus, "
+"education, clinic days and an appointment link."
+msgstr ""
+"Portre, uzmanlık, odak konuları, eğitim, muayene günleri ve randevu "
+"bağlantısıyla hekim kartları ya da tam profiller."
+
+#: blocks/doctors/block.json
+msgctxt "block keyword"
+msgid "doctor"
+msgstr "hekim"
+
+#: blocks/doctors/block.json
+msgctxt "block keyword"
+msgid "physician"
+msgstr "doktor"
+
+#: blocks/doctors/block.json blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "profile"
+msgstr "profil"
+
+#: blocks/drawings/block.json
+msgctxt "block title"
+msgid "Drawing viewer"
+msgstr "Çizim görüntüleyici"
+
+#: blocks/drawings/block.json
+msgctxt "block description"
+msgid ""
+"Plans, sections and elevations as line drawings on one sheet, switched with "
+"tabs, each with its own caption, scale, scale bar and north arrow. Without "
+"JavaScript every drawing is shown one after another."
+msgstr ""
+"Planlar, kesitler ve görünüşler tek bir pafta üzerinde çizgi çizimleri "
+"olarak; sekmelerle değişir, her birinin kendi alt yazısı, ölçeği, ölçek "
+"çubuğu ve kuzey oku vardır. JavaScript olmadan bütün çizimler alt alta "
+"gösterilir."
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "plan"
+msgstr "plan"
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "section"
+msgstr "kesit"
+
+#: blocks/drawings/block.json blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "drawing"
+msgstr "çizim"
+
+#: blocks/drawings/block.json blocks/materials/block.json
+#: blocks/project-data/block.json blocks/project-index/block.json
+msgctxt "block keyword"
+msgid "architecture"
+msgstr "mimarlık"
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "elevation"
+msgstr "görünüş"
+
+#: blocks/drawings/block.json
+msgctxt "block keyword"
+msgid "site plan"
+msgstr "vaziyet planı"
+
+#: blocks/editions/block.json
+msgctxt "block title"
+msgid "Print editions"
+msgstr "Baskı edisyonları"
+
+#: blocks/editions/block.json
+msgctxt "block description"
+msgid ""
+"Fine-art prints for sale by enquiry: an image, the series and year, the "
+"paper, and a real table of sizes with edition size, price and availability. "
+"Each print has an enquiry link that writes a WhatsApp message or an email; "
+"nothing is sold or stored by the site."
+msgstr ""
+"Soruyla satılan fine art baskılar: görsel, seri ve yıl, kâğıt ve boyut, "
+"edisyon, fiyat ve kalan sayıyı gösteren gerçek bir tablo. Her baskının "
+"WhatsApp mesajı ya da e-posta yazan bir soru bağlantısı var; site hiçbir şey"
+" satmaz ve kaydetmez."
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "prints"
+msgstr "baskılar"
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "editions"
+msgstr "edisyonlar"
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "fine art"
+msgstr "fine art"
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "price list"
+msgstr "fiyat listesi"
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "shop"
+msgstr "mağaza"
+
+#: blocks/editions/block.json
+msgctxt "block keyword"
+msgid "enquiry"
+msgstr "soru"
+
+#: blocks/events/block.json
+msgctxt "block title"
+msgid "Events"
+msgstr "Etkinlikler"
+
+#: blocks/events/block.json
+msgctxt "block description"
+msgid ""
+"Upcoming events such as tasting nights, workshops or concerts: date, time, "
+"price, seats and a booking link. Past dates hide themselves. Optionally adds"
+" Event structured data."
+msgstr ""
+"Tadım geceleri, atölyeler ya da konserler gibi yaklaşan etkinlikler: tarih, "
+"saat, fiyat, yer ve rezervasyon bağlantısı. Tarihi geçenler kendiliğinden "
+"gizlenir. İsteğe bağlı olarak Event yapılandırılmış verisi ekler."
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "events"
+msgstr "etkinlikler"
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "tasting"
+msgstr "tadım"
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "dinner"
+msgstr "akşam yemeği"
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr "takvim"
+
+#: blocks/events/block.json
+msgctxt "block keyword"
+msgid "tickets"
+msgstr "bilet"
+
+#: blocks/facts/block.json
+msgctxt "block title"
+msgid "Key facts"
+msgstr "Temel bilgiler"
+
+#: blocks/facts/block.json
+msgctxt "block description"
+msgid ""
+"A definition list of plain facts about the organisation: founded, location, "
+"people, numbers."
+msgstr ""
+"Kurum hakkında yalın bilgiler listesi: kuruluş, konum, ekip, rakamlar."
+
+#: blocks/facts/block.json blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "facts"
+msgstr "bilgiler"
+
+#: blocks/facts/block.json
+msgctxt "block keyword"
+msgid "about"
+msgstr "hakkında"
+
+#: blocks/facts/block.json
+msgctxt "block keyword"
+msgid "company"
+msgstr "şirket"
+
+#: blocks/facts/block.json
+msgctxt "block keyword"
+msgid "details"
+msgstr "ayrıntılar"
+
+#: blocks/feed-grid/block.json
+msgctxt "block title"
+msgid "Feed grid"
+msgstr "Akış ızgarası"
+
+#: blocks/feed-grid/block.json
+msgctxt "block description"
+msgid ""
+"Your own photos as a square social-feed grid with a hover overlay (likes, "
+"comments, type) and a lightbox with captions, arrow keys and Esc. Nothing is"
+" fetched from any platform; without JavaScript each tile links to the full "
+"image."
+msgstr ""
+"Kendi fotoğraflarınız, üzerine gelince beğeni, yorum ve türü gösteren kare "
+"bir sosyal akış ızgarasında; açıklamalı, ok tuşları ve Esc ile çalışan bir "
+"ışık kutusuyla. Hiçbir platformdan veri çekilmez; JavaScript olmadan her "
+"kare tam görsele bağlanır."
+
+#: blocks/feed-grid/block.json
+msgctxt "block keyword"
+msgid "feed"
+msgstr "akış"
+
+#: blocks/feed-grid/block.json blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "gallery"
+msgstr "galeri"
+
+#: blocks/feed-grid/block.json blocks/series/block.json
+msgctxt "block keyword"
+msgid "lightbox"
+msgstr "ışık kutusu"
+
+#: blocks/feed-grid/block.json blocks/link-bio/block.json
+#: blocks/media-kit/block.json blocks/promo-codes/block.json
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "creator"
+msgstr "içerik üretici"
+
+#: blocks/feed-grid/block.json blocks/link-bio/block.json
+#: blocks/media-kit/block.json blocks/reels/block.json
+msgctxt "block keyword"
+msgid "influencer"
+msgstr "influencer"
+
+#: blocks/feed-grid/block.json blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "photos"
+msgstr "fotoğraflar"
+
+#: blocks/hero/block.json
+msgctxt "block title"
+msgid "Hero"
+msgstr "Açılış bölümü"
+
+#: blocks/hero/block.json
+msgctxt "block description"
+msgid ""
+"Opening section with a large, art-directed photo, your heading and buttons, "
+"and an optional key-figures card."
+msgstr ""
+"Büyük bir fotoğraf, başlık ve düğmelerle açılış bölümü; isteğe bağlı temel "
+"rakamlar kartıyla."
+
+#: blocks/hero/block.json blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "hero"
+msgstr "açılış"
+
+#: blocks/hero/block.json
+msgctxt "block keyword"
+msgid "cover"
+msgstr "kapak"
+
+#: blocks/hero/block.json
+msgctxt "block keyword"
+msgid "header"
+msgstr "üst bölüm"
+
+#: blocks/hero/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr "afiş"
+
+#: blocks/hotspots/block.json
+msgctxt "block title"
+msgid "Lookbook hotspots"
+msgstr "Lookbook işaretleri"
+
+#: blocks/hotspots/block.json
+msgctxt "block description"
+msgid ""
+"A room photo with numbered points on the pieces in it and an accessible, "
+"numbered list of those pieces with links."
+msgstr ""
+"İçindeki parçalar numaralarla işaretlenmiş bir oda fotoğrafı ve bu "
+"parçaların bağlantılı, erişilebilir, numaralı listesi."
+
+#: blocks/hotspots/block.json blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "lookbook"
+msgstr "lookbook"
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "hotspot"
+msgstr "işaret"
+
+#: blocks/hotspots/block.json
+msgctxt "block keyword"
+msgid "room"
+msgstr "oda"
+
+#: blocks/hotspots/block.json blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "shop the look"
+msgstr "görünümü al"
+
+#: blocks/hours/block.json
+msgctxt "block title"
+msgid "Opening hours"
+msgstr "Çalışma saatleri"
+
+#: blocks/hours/block.json
+msgctxt "block description"
+msgid ""
+"Weekly opening hours with today highlighted, plus phone and WhatsApp "
+"appointment buttons."
+msgstr ""
+"Bugünü vurgulayan haftalık çalışma saatleri, telefon ve WhatsApp randevu "
+"düğmeleri."
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "hours"
+msgstr "saatler"
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "opening"
+msgstr "açılış"
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "appointment"
+msgstr "randevu"
+
+#: blocks/hours/block.json
+msgctxt "block keyword"
+msgid "schedule"
+msgstr "program"
+
+#: blocks/hse-stats/block.json
+msgctxt "block title"
+msgid "Safety statistics"
+msgstr "İş güvenliği istatistikleri"
+
+#: blocks/hse-stats/block.json
+msgctxt "block description"
+msgid ""
+"A health and safety dashboard: a live count of days since the last lost-time"
+" injury and key indicators with a five-year trend, a target and the change "
+"against the previous year."
+msgstr ""
+"İş sağlığı ve güvenliği gösterge paneli: son kayıp günlü kazadan bu yana "
+"geçen günlerin canlı sayacı ve beş yıllık eğilim, hedef ve önceki yıla göre "
+"değişimle temel göstergeler."
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "safety"
+msgstr "güvenlik"
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "hse"
+msgstr "isg"
+
+#: blocks/hse-stats/block.json blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "statistics"
+msgstr "istatistik"
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "kpi"
+msgstr "gösterge"
+
+#: blocks/hse-stats/block.json
+msgctxt "block keyword"
+msgid "ltifr"
+msgstr "ltifr"
+
+#: blocks/integrations/block.json
+msgctxt "block title"
+msgid "Integrations"
+msgstr "Entegrasyonlar"
+
+#: blocks/integrations/block.json
+msgctxt "block description"
+msgid ""
+"An integrations grid with icons, categories and a short note for each tool, "
+"filterable by category. Every item is listed without JavaScript."
+msgstr ""
+"Her araç için simge, kategori ve kısa bir notla, kategoriye göre süzülebilen"
+" entegrasyon ızgarası. JavaScript olmadan da her öğe listelenir."
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "integrations"
+msgstr "entegrasyonlar"
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "apps"
+msgstr "uygulamalar"
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "connectors"
+msgstr "bağlayıcılar"
+
+#: blocks/integrations/block.json
+msgctxt "block keyword"
+msgid "api"
+msgstr "api"
+
+#: blocks/integrations/block.json blocks/logo-wall/block.json
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "partners"
+msgstr "iş ortakları"
+
+#: blocks/issue-covers/block.json
+msgctxt "block title"
+msgid "Issue covers"
+msgstr "Sayı kapakları"
+
+#: blocks/issue-covers/block.json
+msgctxt "block description"
+msgid ""
+"An archive of magazine issues as covers: the photo, the masthead, the issue "
+"number, date and theme, and the cover lines. The current issue can be "
+"marked."
+msgstr ""
+"Dergi sayılarının kapaklarla arşivi: fotoğraf, dergi adı, sayı numarası, "
+"tarih, tema ve kapak başlıkları. Güncel sayı işaretlenebilir."
+
+#: blocks/issue-covers/block.json
+msgctxt "block keyword"
+msgid "issues"
+msgstr "sayılar"
+
+#: blocks/issue-covers/block.json
+msgctxt "block keyword"
+msgid "covers"
+msgstr "kapaklar"
+
+#: blocks/issue-covers/block.json blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "archive"
+msgstr "arşiv"
+
+#: blocks/issue-covers/block.json blocks/issue-toc/block.json
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "magazine"
+msgstr "dergi"
+
+#: blocks/issue-covers/block.json
+msgctxt "block keyword"
+msgid "back issues"
+msgstr "eski sayılar"
+
+#: blocks/issue-toc/block.json
+msgctxt "block title"
+msgid "Issue contents"
+msgstr "Sayı içindekiler"
+
+#: blocks/issue-toc/block.json
+msgctxt "block description"
+msgid ""
+"The table of contents of a magazine issue: issue number, theme and date, "
+"then every story with its number, section, author and reading time. Lists "
+"the posts of a tag automatically, or the stories you add by hand."
+msgstr ""
+"Bir dergi sayısının içindekiler listesi: sayı numarası, tema ve tarih; "
+"ardından her yazı numarası, bölümü, yazarı ve okuma süresiyle. Bir etiketin "
+"yazılarını kendiliğinden listeler ya da elle eklediğiniz yazıları gösterir."
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "issue"
+msgstr "sayı"
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "contents"
+msgstr "içindekiler"
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "table of contents"
+msgstr "içindekiler tablosu"
+
+#: blocks/issue-toc/block.json
+msgctxt "block keyword"
+msgid "toc"
+msgstr "içindekiler"
+
+#: blocks/jobs/block.json
+msgctxt "block title"
+msgid "Job listings"
+msgstr "İş ilanları"
+
+#: blocks/jobs/block.json
+msgctxt "block description"
+msgid ""
+"Open positions as expandable rows with department, location, contract type, "
+"experience and closing date, the role, requirements and an apply link. "
+"Positions past their closing date are marked closed."
+msgstr ""
+"Açık pozisyonlar; birim, konum, çalışma şekli, deneyim ve son başvuru "
+"tarihiyle açılır satırlar halinde, görev tanımı, aranan nitelikler ve "
+"başvuru bağlantısıyla. Son başvuru tarihi geçen pozisyonlar kapandı olarak "
+"işaretlenir."
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "jobs"
+msgstr "iş ilanları"
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "careers"
+msgstr "kariyer"
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "vacancies"
+msgstr "açık pozisyonlar"
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "hiring"
+msgstr "işe alım"
+
+#: blocks/jobs/block.json
+msgctxt "block keyword"
+msgid "recruitment"
+msgstr "istihdam"
+
+#: blocks/kinetic/block.json
+msgctxt "block title"
+msgid "Kinetic heading"
+msgstr "Dönen başlık"
+
+#: blocks/kinetic/block.json
+msgctxt "block description"
+msgid ""
+"An oversized heading in which one word changes in turn, twice through the "
+"list, then rests on the first word. Every word stays in the heading text for"
+" screen readers and search engines; without JavaScript or with reduced "
+"motion the first word stays."
+msgstr ""
+"Bir kelimesi sırayla değişen dev bir başlık: liste iki kez döner, sonra ilk "
+"kelimede durur. Bütün kelimeler ekran okuyucular ve arama motorları için "
+"başlık metninde kalır; JavaScript yoksa ya da hareket azaltılmışsa ilk "
+"kelime sabit kalır."
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "heading"
+msgstr "başlık"
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "kinetic"
+msgstr "kinetik"
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "rotating"
+msgstr "dönen"
+
+#: blocks/kinetic/block.json
+msgctxt "block keyword"
+msgid "headline"
+msgstr "manşet"
+
+#: blocks/link-bio/block.json
+msgctxt "block title"
+msgid "Link in bio"
+msgstr "Biyografideki bağlantılar"
+
+#: blocks/link-bio/block.json
+msgctxt "block description"
+msgid ""
+"A creator's link-in-bio card: a round photo, name, handle, a short bio, a "
+"few figures, big link buttons in your palette colours and small social links"
+" drawn as simple generic icons."
+msgstr ""
+"Bir içerik üreticinin “biyografideki bağlantı” kartı: yuvarlak fotoğraf, ad,"
+" kullanıcı adı, kısa biyografi, birkaç rakam, paletinizin renklerinde büyük "
+"bağlantı düğmeleri ve basit genel simgelerle sosyal bağlantılar."
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "link in bio"
+msgstr "biyografi bağlantısı"
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "links"
+msgstr "bağlantılar"
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "social"
+msgstr "sosyal"
+
+#: blocks/link-bio/block.json
+msgctxt "block keyword"
+msgid "avatar"
+msgstr "profil fotoğrafı"
+
+#: blocks/location/block.json
+msgctxt "block title"
+msgid "Location card"
+msgstr "Konum kartı"
+
+#: blocks/location/block.json
+msgctxt "block description"
+msgid ""
+"Address, hours and contacts with a drawn map artwork and a link to open the "
+"location in a map app. No third-party embed."
+msgstr ""
+"Çizim harita görseli, adres, saatler ve iletişim bilgileri; konumu bir "
+"harita uygulamasında açan bağlantıyla. Üçüncü taraf gömme yok."
+
+#: blocks/location/block.json blocks/offices/block.json
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "map"
+msgstr "harita"
+
+#: blocks/location/block.json
+msgctxt "block keyword"
+msgid "address"
+msgstr "adres"
+
+#: blocks/location/block.json blocks/offices/block.json
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "contact"
+msgstr "iletişim"
+
+#: blocks/location/block.json
+msgctxt "block keyword"
+msgid "office"
+msgstr "ofis"
+
+#: blocks/logo-wall/block.json
+msgctxt "block title"
+msgid "Logo wall"
+msgstr "Logo duvarı"
+
+#: blocks/logo-wall/block.json
+msgctxt "block description"
+msgid ""
+"Client or partner logos (inline SVG) in one muted tone, as a calm grid or a "
+"slow marquee."
+msgstr ""
+"Müşteri ya da iş ortağı logoları (satır içi SVG) tek bir sönük tonda; sakin "
+"bir ızgara ya da yavaş kayan bir şerit olarak."
+
+#: blocks/logo-wall/block.json
+msgctxt "block keyword"
+msgid "logos"
+msgstr "logolar"
+
+#: blocks/logo-wall/block.json
+msgctxt "block keyword"
+msgid "clients"
+msgstr "müşteriler"
+
+#: blocks/logo-wall/block.json blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "marquee"
+msgstr "kayan şerit"
+
+#: blocks/lookbook/block.json
+msgctxt "block title"
+msgid "Lookbook viewer"
+msgstr "Lookbook görüntüleyici"
+
+#: blocks/lookbook/block.json
+msgctxt "block description"
+msgid ""
+"A fashion lookbook as a full-bleed sequence of looks: look numbers, the "
+"pieces in each look with links, and a shop-the-look link. A scrollable rail "
+"with previous and next buttons, or an editorial stack with alternating "
+"frames."
+msgstr ""
+"Bir moda lookbook’u, kenardan kenara görünümler dizisi olarak: görünüm "
+"numaraları, her görünümdeki parçalar ve bağlantıları, görünümün parçalarına "
+"giden bir bağlantı. Önceki / sonraki düğmeli kaydırılabilir bir şerit ya da "
+"dönüşümlü karelerle editoryal bir yığın."
+
+#: blocks/lookbook/block.json blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "fashion"
+msgstr "moda"
+
+#: blocks/lookbook/block.json blocks/products/block.json
+msgctxt "block keyword"
+msgid "collection"
+msgstr "koleksiyon"
+
+#: blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "look"
+msgstr "görünüm"
+
+#: blocks/lookbook/block.json
+msgctxt "block keyword"
+msgid "campaign"
+msgstr "kampanya"
+
+#: blocks/marquee/block.json
+msgctxt "block title"
+msgid "Text marquee"
+msgstr "Kayan yazı bandı"
+
+#: blocks/marquee/block.json
+msgctxt "block description"
+msgid ""
+"A band of large words that loops sideways, for services, values or a slogan."
+" Screen readers hear the words once; with reduced motion the band stands "
+"still."
+msgstr ""
+"Yana doğru dönen büyük kelimelerden bir bant: hizmetler, değerler ya da bir "
+"slogan için. Ekran okuyucular kelimeleri bir kez duyar; hareket azaltılmışsa"
+" bant durur."
+
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "ticker"
+msgstr "kayan yazı"
+
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "words"
+msgstr "kelimeler"
+
+#: blocks/marquee/block.json
+msgctxt "block keyword"
+msgid "band"
+msgstr "bant"
+
+#: blocks/materials/block.json
+msgctxt "block title"
+msgid "Material palette"
+msgstr "Malzeme paleti"
+
+#: blocks/materials/block.json
+msgctxt "block description"
+msgid ""
+"The materials of a building or a practice as a row of large samples: the "
+"material, where it comes from, its finish and where it is used."
+msgstr ""
+"Bir yapının ya da bir ofisin malzemeleri, büyük numuneler halinde: malzeme, "
+"nereden geldiği, yüzeyi ve nerede kullanıldığı."
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "materials"
+msgstr "malzemeler"
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "palette"
+msgstr "palet"
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "stone"
+msgstr "taş"
+
+#: blocks/materials/block.json
+msgctxt "block keyword"
+msgid "timber"
+msgstr "ahşap"
+
+#: blocks/materials/block.json blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "finish"
+msgstr "yüzey"
+
+#: blocks/media-kit/block.json
+msgctxt "block title"
+msgid "Media kit figures"
+msgstr "Medya kiti rakamları"
+
+#: blocks/media-kit/block.json
+msgctxt "block description"
+msgid ""
+"A media kit at a glance: platform cards with audience size and engagement, "
+"and audience breakdowns (age, gender, cities) as labelled bars whose numbers"
+" are always written out."
+msgstr ""
+"Bir bakışta medya kiti: kitle büyüklüğü ve etkileşimle platform kartları ve "
+"rakamları her zaman yazılı olan etiketli çubuklarla kitle dağılımları (yaş, "
+"cinsiyet, şehir)."
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "media kit"
+msgstr "medya kiti"
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "audience"
+msgstr "kitle"
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "demographics"
+msgstr "demografi"
+
+#: blocks/media-kit/block.json
+msgctxt "block keyword"
+msgid "engagement"
+msgstr "etkileşim"
+
+#: blocks/menu/block.json
+msgctxt "block title"
+msgid "Restaurant menu"
+msgstr "Restoran menüsü"
+
+#: blocks/menu/block.json
+msgctxt "block description"
+msgid ""
+"A menu that reads like a printed one: sections, dishes with descriptions, "
+"prices with dotted leaders, diet and allergen markers, seasonal tags and a "
+"legend. Optionally adds Menu structured data for search engines."
+msgstr ""
+"Basılı bir menü gibi okunan menü: bölümler, açıklamalı yemekler, noktalı "
+"çizgiyle fiyatlar, diyet ve alerjen işaretleri, mevsim etiketleri ve bir "
+"açıklama satırı. İsteğe bağlı olarak arama motorları için Menu "
+"yapılandırılmış verisi ekler."
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr "menü"
+
+#: blocks/menu/block.json blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "restaurant"
+msgstr "restoran"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "food"
+msgstr "yemek"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "drinks"
+msgstr "içkiler"
+
+#: blocks/menu/block.json
+msgctxt "block keyword"
+msgid "price"
+msgstr "fiyat"
+
+#: blocks/newsletter/block.json
+msgctxt "block title"
+msgid "Newsletter signup"
+msgstr "Bülten kaydı"
+
+#: blocks/newsletter/block.json
+msgctxt "block description"
+msgid ""
+"A newsletter signup band: a promise, what subscribers get, an email field "
+"and a button. Connect it to your mailing service by entering the form "
+"address; without one it works as a design preview."
+msgstr ""
+"Bülten kayıt bandı: bir vaat, abonelerin alacakları, bir e-posta alanı ve "
+"bir düğme. Form adresini girerek bülten servisinize bağlayın; adres yoksa "
+"tasarım önizlemesi olarak çalışır."
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "newsletter"
+msgstr "bülten"
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "subscribe"
+msgstr "abone ol"
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "email"
+msgstr "e-posta"
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "signup"
+msgstr "kayıt"
+
+#: blocks/newsletter/block.json
+msgctxt "block keyword"
+msgid "mailing list"
+msgstr "e-posta listesi"
+
+#: blocks/now-list/block.json
+msgctxt "block title"
+msgid "Now list"
+msgstr "Şu sıralar listesi"
+
+#: blocks/now-list/block.json
+msgctxt "block description"
+msgid ""
+"A \"now\" page list: what you are reading, cooking, growing or working on at"
+" the moment, with the date of the last update and the place."
+msgstr ""
+"Bir “şu sıralar” sayfası listesi: şu an ne okuduğunuz, ne pişirdiğiniz, ne "
+"yetiştirdiğiniz ya da ne üzerinde çalıştığınız; son güncelleme tarihi ve yer"
+" bilgisiyle."
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "now"
+msgstr "şu sıralar"
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "now page"
+msgstr "şimdi sayfası"
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "currently"
+msgstr "şu an"
+
+#: blocks/now-list/block.json blocks/status/block.json
+msgctxt "block keyword"
+msgid "status"
+msgstr "durum"
+
+#: blocks/now-list/block.json
+msgctxt "block keyword"
+msgid "personal"
+msgstr "kişisel"
+
+#: blocks/offices/block.json
+msgctxt "block title"
+msgid "Office locations"
+msgstr "Ofis konumları"
+
+#: blocks/offices/block.json
+msgctxt "block description"
+msgid ""
+"Offices, plants and project sites as a list with addresses and contacts, "
+"plus a drawn survey-style map plotted from their coordinates."
+msgstr ""
+"Ofisler, tesisler ve proje sahaları; adres ve iletişim bilgileriyle bir "
+"liste ve koordinatlarından çizilen ölçüm planı tarzında bir harita."
+
+#: blocks/offices/block.json
+msgctxt "block keyword"
+msgid "offices"
+msgstr "ofisler"
+
+#: blocks/offices/block.json
+msgctxt "block keyword"
+msgid "locations"
+msgstr "konumlar"
+
+#: blocks/offices/block.json
+msgctxt "block keyword"
+msgid "plants"
+msgstr "tesisler"
+
+#: blocks/packages/block.json
+msgctxt "block title"
+msgid "Package comparison"
+msgstr "Paket karşılaştırması"
+
+#: blocks/packages/block.json
+msgctxt "block description"
+msgid ""
+"Packages with transparent prices and an accessible comparison table of what "
+"each one includes."
+msgstr ""
+"Fiyatları açık paketler ve her pakette neler olduğunu gösteren erişilebilir "
+"bir karşılaştırma tablosu."
+
+#: blocks/packages/block.json blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "packages"
+msgstr "paketler"
+
+#: blocks/packages/block.json
+msgctxt "block keyword"
+msgid "check-up"
+msgstr "check-up"
+
+#: blocks/packages/block.json blocks/price-table/block.json
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "pricing"
+msgstr "fiyatlandırma"
+
+#: blocks/photo-diary/block.json
+msgctxt "block title"
+msgid "Photo diary"
+msgstr "Foto günlük"
+
+#: blocks/photo-diary/block.json
+msgctxt "block description"
+msgid ""
+"Photos as a notebook spread: taped prints with a date, a place and a short "
+"handwritten-style caption, as a scattered spread, an even grid or a strip."
+msgstr ""
+"Fotoğraflar bir defter sayfası gibi: bantla yapıştırılmış baskılar, tarih, "
+"yer ve el yazısı havasında kısa bir not; dağınık, düzenli ızgara ya da şerit"
+" olarak."
+
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "photo diary"
+msgstr "foto günlük"
+
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "journal"
+msgstr "günlük"
+
+#: blocks/photo-diary/block.json
+msgctxt "block keyword"
+msgid "notebook"
+msgstr "defter"
+
+#: blocks/price-table/block.json
+msgctxt "block title"
+msgid "Price table"
+msgstr "Fiyat tablosu"
+
+#: blocks/price-table/block.json
+msgctxt "block description"
+msgid ""
+"Subscription plans side by side with a monthly / yearly switch that works "
+"without JavaScript, a highlighted plan, per-plan notes and a tax footnote."
+msgstr ""
+"JavaScript olmadan çalışan aylık / yıllık geçişli, yan yana abonelik "
+"paketleri; vurgulanan paket, paket notları ve vergi dipnotu."
+
+#: blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "subscription"
+msgstr "abonelik"
+
+#: blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "monthly"
+msgstr "aylık"
+
+#: blocks/price-table/block.json
+msgctxt "block keyword"
+msgid "yearly"
+msgstr "yıllık"
+
+#: blocks/price-table/block.json blocks/tour/block.json
+msgctxt "block keyword"
+msgid "saas"
+msgstr "saas"
+
+#: blocks/pricing/block.json
+msgctxt "block title"
+msgid "Engagement models"
+msgstr "Çalışma modelleri"
+
+#: blocks/pricing/block.json
+msgctxt "block description"
+msgid ""
+"Packages or engagement models side by side, with an optional switch between "
+"two price sets."
+msgstr ""
+"Paketler ya da çalışma modelleri yan yana; isteğe bağlı iki fiyat grubu "
+"arasında geçişle."
+
+#: blocks/pricing/block.json
+msgctxt "block keyword"
+msgid "models"
+msgstr "modeller"
+
+#: blocks/process/block.json
+msgctxt "block title"
+msgid "Process / timeline"
+msgstr "Süreç / zaman çizelgesi"
+
+#: blocks/process/block.json
+msgctxt "block description"
+msgid ""
+"Numbered steps or a dated timeline. A progress line draws as the visitor "
+"scrolls."
+msgstr ""
+"Numaralı adımlar ya da tarihli bir zaman çizelgesi. Ziyaretçi kaydırdıkça "
+"ilerleme çizgisi çizilir."
+
+#: blocks/process/block.json
+msgctxt "block keyword"
+msgid "process"
+msgstr "süreç"
+
+#: blocks/process/block.json
+msgctxt "block keyword"
+msgid "steps"
+msgstr "adımlar"
+
+#: blocks/process/block.json blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "timeline"
+msgstr "zaman çizelgesi"
+
+#: blocks/process/block.json blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "history"
+msgstr "tarihçe"
+
+#: blocks/products/block.json
+msgctxt "block title"
+msgid "Product cards"
+msgstr "Ürün kartları"
+
+#: blocks/products/block.json
+msgctxt "block description"
+msgid ""
+"Catalogue cards for products without a shop: a second photo (another angle "
+"or a detail) on hover and focus, collection, material, finish dots and a "
+"price from."
+msgstr ""
+"Mağaza olmadan sunulan ürünler için katalog kartları: üzerine gelince ve "
+"odakta ikinci fotoğraf (başka bir açı ya da detay), koleksiyon, malzeme, "
+"yüzey noktaları ve başlangıç fiyatı."
+
+#: blocks/products/block.json blocks/tour/block.json
+msgctxt "block keyword"
+msgid "product"
+msgstr "ürün"
+
+#: blocks/products/block.json
+msgctxt "block keyword"
+msgid "catalogue"
+msgstr "katalog"
+
+#: blocks/products/block.json blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "furniture"
+msgstr "mobilya"
+
+#: blocks/project-data/block.json
+msgctxt "block title"
+msgid "Project data"
+msgstr "Proje künyesi"
+
+#: blocks/project-data/block.json
+msgctxt "block description"
+msgid ""
+"The key facts of a building project as a quiet panel: two or three large "
+"figures, then labelled rows (client, location, programme, status, team) and "
+"a note."
+msgstr ""
+"Bir yapı projesinin temel bilgileri sakin bir panelde: iki üç büyük rakam, "
+"ardından etiketli satırlar (işveren, konum, program, durum, ekip) ve bir "
+"not."
+
+#: blocks/project-data/block.json
+msgctxt "block keyword"
+msgid "building"
+msgstr "yapı"
+
+#: blocks/project-grid/block.json
+msgctxt "block title"
+msgid "Project grid"
+msgstr "Proje listesi"
+
+#: blocks/project-grid/block.json
+msgctxt "block description"
+msgid ""
+"Project cards that visitors can filter by sector and country. The filters "
+"are plain links, so they work without JavaScript; with JavaScript the grid "
+"filters in place."
+msgstr ""
+"Ziyaretçilerin sektöre ve ülkeye göre süzebildiği proje kartları. Süzgeçler "
+"sade bağlantılardır, JavaScript olmadan da çalışır; JavaScript ile liste "
+"sayfa yenilenmeden süzülür."
+
+#: blocks/project-grid/block.json blocks/project-index/block.json
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "filter"
+msgstr "süzgeç"
+
+#: blocks/project-grid/block.json
+msgctxt "block keyword"
+msgid "references"
+msgstr "referanslar"
+
+#: blocks/project-grid/block.json blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "case studies"
+msgstr "vaka çalışmaları"
+
+#: blocks/project-index/block.json
+msgctxt "block title"
+msgid "Project index"
+msgstr "Proje dizini"
+
+#: blocks/project-index/block.json
+msgctxt "block description"
+msgid ""
+"Projects as a typographic index table (year, project, location, typology, "
+"status, area) or as a grid of images, with typology filters and a view "
+"switch. Filters and the switch are plain links, so they work without "
+"JavaScript; with JavaScript they act in place and a table row previews its "
+"image."
+msgstr ""
+"Projeler tipografik bir dizin tablosu (yıl, proje, konum, tipoloji, durum, "
+"alan) ya da görsel ızgarası olarak; tipoloji süzgeçleri ve görünüm "
+"düğmesiyle. Süzgeçler ve düğme sıradan bağlantılardır, JavaScript olmadan da"
+" çalışır; JavaScript ile sayfa yenilenmeden çalışır ve tablo satırı "
+"fotoğrafını gösterir."
+
+#: blocks/project-index/block.json
+msgctxt "block keyword"
+msgid "index"
+msgstr "dizin"
+
+#: blocks/promo-codes/block.json
+msgctxt "block title"
+msgid "Discount codes"
+msgstr "İndirim kodları"
+
+#: blocks/promo-codes/block.json
+msgctxt "block description"
+msgid ""
+"Favourite products and discount codes as cards: brand, offer, the code with "
+"a copy button, validity and a link. The code is always shown as text, so it "
+"can be copied by hand without JavaScript."
+msgstr ""
+"Favori ürünler ve indirim kodları kart olarak: marka, teklif, kopyala "
+"düğmeli kod, geçerlilik ve bağlantı. Kod her zaman metin olarak görünür; "
+"JavaScript olmadan da elle kopyalanabilir."
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "discount"
+msgstr "indirim"
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "coupon"
+msgstr "kupon"
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "promo code"
+msgstr "promosyon kodu"
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "affiliate"
+msgstr "komisyon"
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "favourites"
+msgstr "favoriler"
+
+#: blocks/promo-codes/block.json
+msgctxt "block keyword"
+msgid "copy"
+msgstr "kopyala"
+
+#: blocks/reading-list/block.json
+msgctxt "block title"
+msgid "Reading list"
+msgstr "Okuma listesi"
+
+#: blocks/reading-list/block.json
+msgctxt "block description"
+msgid ""
+"Books, records and podcasts as a shelf of drawn covers or a list: title, "
+"author, the year, a status (reading, read, next, set aside), a short note "
+"and a rating."
+msgstr ""
+"Kitaplar, plaklar ve podcast’ler çizilmiş kapaklardan bir raf ya da liste "
+"olarak: ad, yazar, yıl, durum (okuyorum, okudum, sırada, yarım bıraktım), "
+"kısa bir not ve puan."
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "reading list"
+msgstr "okuma listesi"
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "books"
+msgstr "kitaplar"
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "bookshelf"
+msgstr "kitaplık"
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "listening"
+msgstr "dinleme"
+
+#: blocks/reading-list/block.json
+msgctxt "block keyword"
+msgid "library"
+msgstr "kütüphane"
+
+#: blocks/reel/block.json
+msgctxt "block title"
+msgid "Still reel"
+msgstr "Kare sekansı"
+
+#: blocks/reel/block.json
+msgctxt "block description"
+msgid ""
+"A sequence of stills that plays like a short reel: frames cross-fade in turn"
+" with a frame counter, and pause on hover or with a pause button. Without "
+"JavaScript or with reduced motion the first frame is shown; there is no "
+"video file."
+msgstr ""
+"Kısa bir film gibi akan durağan kareler: kareler sırayla birbirine geçer, "
+"kare sayacı görünür; üzerine gelince ya da duraklat düğmesiyle durur. "
+"JavaScript yoksa ya da hareket azaltılmışsa ilk kare görünür; video dosyası "
+"kullanılmaz."
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "reel"
+msgstr "sekans"
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "stills"
+msgstr "kareler"
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "slideshow"
+msgstr "slayt"
+
+#: blocks/reel/block.json
+msgctxt "block keyword"
+msgid "showreel"
+msgstr "showreel"
+
+#: blocks/reels/block.json
+msgctxt "block title"
+msgid "Reels rail"
+msgstr "Reels rayı"
+
+#: blocks/reels/block.json
+msgctxt "block description"
+msgid ""
+"Short vertical videos as 9:16 cards with poster images. A muted clip plays "
+"on hover or with its play button and always has a visible pause; keyboard "
+"users get the same button. With reduced motion nothing plays by itself, and "
+"without JavaScript every card links to its video."
+msgstr ""
+"Kısa dikey videolar, kapak görselli 9:16 kartlar olarak. Sessiz klip üzerine"
+" gelince ya da oynat düğmesiyle oynar ve her zaman görünür bir duraklat "
+"düğmesi vardır; klavye kullanıcıları aynı düğmeyi kullanır. Azaltılmış "
+"harekette hiçbir şey kendiliğinden oynamaz; JavaScript olmadan her kart "
+"kendi videosuna bağlanır."
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "reels"
+msgstr "reels"
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr "video"
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "shorts"
+msgstr "kısa video"
+
+#: blocks/reels/block.json
+msgctxt "block keyword"
+msgid "vertical video"
+msgstr "dikey video"
+
+#: blocks/reels/block.json blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "stories"
+msgstr "yazılar"
+
+#: blocks/request-form/block.json
+msgctxt "block title"
+msgid "Request form"
+msgstr "Talep formu"
+
+#: blocks/request-form/block.json
+msgctxt "block description"
+msgid ""
+"A request form (demo, quote, call back) that writes the answers into a "
+"WhatsApp message or an email. Nothing is stored or sent by the site; the "
+"visitor sends the message."
+msgstr ""
+"Yanıtları bir WhatsApp mesajına ya da e-postaya yazan talep formu (demo, "
+"teklif, geri arama). Site hiçbir şey saklamaz ya da göndermez; mesajı "
+"ziyaretçi gönderir."
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "form"
+msgstr "form"
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "demo"
+msgstr "demo"
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "quote"
+msgstr "teklif"
+
+#: blocks/request-form/block.json
+msgctxt "block keyword"
+msgid "lead"
+msgstr "potansiyel müşteri"
+
+#: blocks/request-form/block.json blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "whatsapp"
+msgstr "whatsapp"
+
+#: blocks/reservation/block.json
+msgctxt "block title"
+msgid "Reservation"
+msgstr "Rezervasyon"
+
+#: blocks/reservation/block.json
+msgctxt "block description"
+msgid ""
+"Table bookings without a booking service: a band with today's opening status"
+" and call, WhatsApp and booking buttons, a request form that writes a "
+"WhatsApp message, or a sticky action bar for phones."
+msgstr ""
+"Bir rezervasyon servisi olmadan masa ayırtma: bugünün açık/kapalı durumunu "
+"ve arama, WhatsApp ve rezervasyon düğmelerini gösteren bir bant, WhatsApp "
+"mesajı yazan bir istek formu ya da telefonlar için yapışkan bir eylem "
+"çubuğu."
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "reservation"
+msgstr "rezervasyon"
+
+#: blocks/reservation/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr "masa ayırtma"
+
+#: blocks/series/block.json
+msgctxt "block title"
+msgid "Series viewer"
+msgstr "Seri izleyici"
+
+#: blocks/series/block.json
+msgctxt "block description"
+msgid ""
+"A photographic series as a sequence of frames with captions (title, place, "
+"date, camera). A switch turns the sequence into a contact sheet without "
+"JavaScript; with JavaScript every frame opens in a full-screen viewer with "
+"arrow keys, Esc and a contact-sheet grid."
+msgstr ""
+"Bir fotoğraf serisi, alt yazılı kareler dizisi olarak (başlık, yer, tarih, "
+"makine). Bir düğme sekansı JavaScript olmadan temas baskısına çevirir; "
+"JavaScript ile her kare ok tuşları, Esc ve temas baskısı ızgarası olan tam "
+"ekran izleyicide açılır."
+
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "series"
+msgstr "seri"
+
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "sequence"
+msgstr "sekans"
+
+#: blocks/series/block.json
+msgctxt "block keyword"
+msgid "viewer"
+msgstr "izleyici"
+
+#: blocks/sidenote/block.json
+msgctxt "block title"
+msgid "Sidenote"
+msgstr "Kenar notu"
+
+#: blocks/sidenote/block.json
+msgctxt "block description"
+msgid ""
+"A numbered note in the margin of an article. On wide screens it sits in the "
+"margin beside the paragraph; on narrow screens it appears inline, set "
+"smaller."
+msgstr ""
+"Bir yazının kenarındaki numaralı not. Geniş ekranlarda paragrafın yanında, "
+"kenar boşluğunda durur; dar ekranlarda metnin içinde, daha küçük puntoyla "
+"görünür."
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "sidenote"
+msgstr "kenar notu"
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "footnote"
+msgstr "dipnot"
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "margin note"
+msgstr "derkenar"
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "annotation"
+msgstr "açıklama"
+
+#: blocks/sidenote/block.json
+msgctxt "block keyword"
+msgid "aside"
+msgstr "ara not"
+
+#: blocks/size-guide/block.json
+msgctxt "block title"
+msgid "Size guide"
+msgstr "Beden rehberi"
+
+#: blocks/size-guide/block.json
+msgctxt "block description"
+msgid ""
+"A size chart with a centimetre / inch switch, an optional highlighted size, "
+"fit notes and a how-to-measure list. Values are written in centimetres; the "
+"switch converts them in the browser, and the chart reads in centimetres "
+"without JavaScript."
+msgstr ""
+"Santim / inç geçişli bir beden tablosu, isteğe bağlı vurgulanan beden, kalıp"
+" notları ve ölçü alma listesi. Değerler santim olarak yazılır; geçiş "
+"tarayıcıda çevirir, JavaScript olmadan tablo santim olarak okunur."
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "size"
+msgstr "beden"
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "size guide"
+msgstr "beden rehberi"
+
+#: blocks/size-guide/block.json blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "measurements"
+msgstr "ölçü"
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "fit"
+msgstr "kalıp"
+
+#: blocks/size-guide/block.json
+msgctxt "block keyword"
+msgid "chart"
+msgstr "tablo"
+
+#: blocks/spec-sheet/block.json
+msgctxt "block title"
+msgid "Dimension sheet"
+msgstr "Ölçü çizimi"
+
+#: blocks/spec-sheet/block.json
+msgctxt "block description"
+msgid ""
+"Product dimensions as a measured shop drawing (front and side views) with a "
+"specification table: materials, finish, lead time, care and warranty."
+msgstr ""
+"Ürün ölçüleri, ölçülü bir atölye çizimi (önden ve yandan görünüş) ve özellik"
+" tablosuyla: malzeme, yüzey, teslim süresi, bakım ve garanti."
+
+#: blocks/spec-sheet/block.json
+msgctxt "block keyword"
+msgid "dimensions"
+msgstr "ölçüler"
+
+#: blocks/stats/block.json
+msgctxt "block title"
+msgid "Key figures"
+msgstr "Temel rakamlar"
+
+#: blocks/stats/block.json
+msgctxt "block description"
+msgid ""
+"Large numbers with context. Counts up once when scrolled into view; always "
+"shows the final value without JavaScript."
+msgstr ""
+"Bağlamıyla büyük rakamlar. Görünür olduğunda bir kez sayar; JavaScript "
+"olmadan her zaman son değeri gösterir."
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "stats"
+msgstr "istatistik"
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "numbers"
+msgstr "rakamlar"
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "counter"
+msgstr "sayaç"
+
+#: blocks/stats/block.json
+msgctxt "block keyword"
+msgid "figures"
+msgstr "rakamlar"
+
+#: blocks/status/block.json
+msgctxt "block title"
+msgid "Status strip"
+msgstr "Durum şeridi"
+
+#: blocks/status/block.json
+msgctxt "block description"
+msgid ""
+"Service status and uptime: an overall state, components with their uptime "
+"and a bar for each of the last days, and a link to the full status page. A "
+"one-line strip or a full panel."
+msgstr ""
+"Hizmet durumu ve erişilebilirlik: genel durum, bileşenler ve "
+"erişilebilirlikleri, son günlerin her biri için bir çubuk ve durum sayfası "
+"bağlantısı. Tek satırlık şerit ya da tam panel."
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "uptime"
+msgstr "erişilebilirlik"
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "availability"
+msgstr "kullanılabilirlik"
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "incidents"
+msgstr "olaylar"
+
+#: blocks/status/block.json
+msgctxt "block keyword"
+msgid "sla"
+msgstr "sla"
+
+#: blocks/stockists/block.json
+msgctxt "block title"
+msgid "Stockists"
+msgstr "Satış noktaları"
+
+#: blocks/stockists/block.json
+msgctxt "block description"
+msgid ""
+"Where to see and buy the collection: your own showroom and the shops that "
+"carry it, grouped by city with a city filter, address, hours, phone, what "
+"each shop carries and a map link."
+msgstr ""
+"Koleksiyonun görülüp satın alınabileceği yerler: kendi showroom’unuz ve onu "
+"satan mağazalar, şehre göre gruplanmış ve şehir süzgeçli; adres, saatler, "
+"telefon, her mağazanın ne sattığı ve harita bağlantısı."
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "stockists"
+msgstr "satış noktaları"
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "stores"
+msgstr "mağazalar"
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "retailers"
+msgstr "perakendeciler"
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "where to buy"
+msgstr "nereden alınır"
+
+#: blocks/stockists/block.json
+msgctxt "block keyword"
+msgid "showroom"
+msgstr "showroom"
+
+#: blocks/story-grid/block.json
+msgctxt "block title"
+msgid "Story grid"
+msgstr "Yazı ızgarası"
+
+#: blocks/story-grid/block.json
+msgctxt "block description"
+msgid ""
+"Latest stories as a magazine front: a lead story with a large photo and "
+"smaller stories around it, or a row, a numbered list or a compact index. "
+"Pulls real posts, filtered by section or tag; each card shows the section, "
+"title, standfirst, author and reading time."
+msgstr ""
+"Son yazılar bir dergi ön sayfası gibi: büyük fotoğraflı bir manşet ve "
+"çevresinde küçük yazılar; ya da bir sıra, numaralı bir liste veya sıkı bir "
+"dizin. Gerçek yazıları bölüme ya da etikete göre süzerek getirir; her kart "
+"bölümü, başlığı, spotu, yazarı ve okuma süresini gösterir."
+
+#: blocks/story-grid/block.json blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "posts"
+msgstr "yazılar"
+
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "front page"
+msgstr "ön sayfa"
+
+#: blocks/story-grid/block.json
+msgctxt "block keyword"
+msgid "latest"
+msgstr "son"
+
+#: blocks/swatches/block.json
+msgctxt "block title"
+msgid "Finish swatches"
+msgstr "Yüzey örnekleri"
+
+#: blocks/swatches/block.json
+msgctxt "block description"
+msgid ""
+"A visual, keyboard-friendly finish and material picker: choose a swatch to "
+"read about it. It does not change a price or an order."
+msgstr ""
+"Görsel ve klavyeyle kullanılabilen bir yüzey ve malzeme seçici: hakkında "
+"okumak için bir örnek seçin. Fiyatı ya da siparişi değiştirmez."
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "swatch"
+msgstr "örnek"
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "material"
+msgstr "malzeme"
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "fabric"
+msgstr "kumaş"
+
+#: blocks/swatches/block.json
+msgctxt "block keyword"
+msgid "colour"
+msgstr "renk"
+
+#: blocks/tabs/block.json
+msgctxt "block title"
+msgid "Tabs"
+msgstr "Sekmeler"
+
+#: blocks/tabs/block.json
+msgctxt "block description"
+msgid ""
+"Accessible tabs with text, points, an image and a link per tab. Without "
+"JavaScript all panels are shown in sequence."
+msgstr ""
+"Her sekmede metin, maddeler, görsel ve bağlantı içeren erişilebilir "
+"sekmeler. JavaScript olmadan tüm paneller sırayla gösterilir."
+
+#: blocks/tabs/block.json blocks/tour/block.json
+msgctxt "block keyword"
+msgid "tabs"
+msgstr "sekmeler"
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "situations"
+msgstr "durumlar"
+
+#: blocks/tabs/block.json
+msgctxt "block keyword"
+msgid "switcher"
+msgstr "geçiş"
+
+#: blocks/team/block.json
+msgctxt "block title"
+msgid "Team"
+msgstr "Ekip"
+
+#: blocks/team/block.json
+msgctxt "block description"
+msgid "People with portrait, role and a short bio."
+msgstr "Portre, görev ve kısa özgeçmişle kişiler."
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "people"
+msgstr "kişiler"
+
+#: blocks/team/block.json
+msgctxt "block keyword"
+msgid "staff"
+msgstr "çalışanlar"
+
+#: blocks/testimonials/block.json
+msgctxt "block title"
+msgid "Testimonials"
+msgstr "Referanslar"
+
+#: blocks/testimonials/block.json
+msgctxt "block description"
+msgid ""
+"Client quotes as a swipeable, keyboard-accessible carousel built on native "
+"scroll snapping."
+msgstr ""
+"Yerel kaydırma yakalama üzerine kurulu, kaydırılabilir ve klavyeyle "
+"erişilebilir müşteri yorumları."
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "testimonials"
+msgstr "referanslar"
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "quotes"
+msgstr "alıntılar"
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "carousel"
+msgstr "karusel"
+
+#: blocks/testimonials/block.json
+msgctxt "block keyword"
+msgid "reviews"
+msgstr "yorumlar"
+
+#: blocks/tour/block.json
+msgctxt "block title"
+msgid "Product tour"
+msgstr "Ürün turu"
+
+#: blocks/tour/block.json
+msgctxt "block description"
+msgid ""
+"A tabbed product tour with drawn interface screens in a browser or phone "
+"frame: a label, title, text and points per tab, an SVG screen or an image, "
+"and a caption. One item shows a single framed screen."
+msgstr ""
+"Tarayıcı ya da telefon çerçevesinde çizilmiş arayüz ekranlarıyla sekmeli "
+"ürün turu: her sekmede etiket, başlık, metin ve maddeler, SVG ekran ya da "
+"görsel ve altyazı. Tek öğe çerçeveli tek bir ekran gösterir."
+
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "tour"
+msgstr "tur"
+
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "screens"
+msgstr "ekranlar"
+
+#: blocks/tour/block.json
+msgctxt "block keyword"
+msgid "mockup"
+msgstr "maket"
+
+#: blocks/trace/block.json
+msgctxt "block title"
+msgid "Traceability panel"
+msgstr "İzlenebilirlik paneli"
+
+#: blocks/trace/block.json
+msgctxt "block description"
+msgid ""
+"Where a product is made, step by step: fibre, yarn, weaving, dyeing, cutting"
+" and sewing, each with the partner, the place and the distance, joined by a "
+"drawn thread. Adds up the distance travelled."
+msgstr ""
+"Bir ürünün nerede yapıldığı, adım adım: lif, iplik, dokuma, boya, kesim ve "
+"dikim; her biri ortağı, yeri ve mesafesiyle, çizilmiş bir iplikle birbirine "
+"bağlı. Toplam yolu hesaplar."
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "traceability"
+msgstr "izlenebilirlik"
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "supply chain"
+msgstr "tedarik zinciri"
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "made in"
+msgstr "üretim yeri"
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "sustainability"
+msgstr "sürdürülebilirlik"
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "fibre"
+msgstr "lif"
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "mill"
+msgstr "dokuma fabrikası"
+
+#: blocks/trace/block.json
+msgctxt "block keyword"
+msgid "atelier"
+msgstr "atölye"
+
+#: blocks/work-grid/block.json
+msgctxt "block title"
+msgid "Work grid"
+msgstr "İş ızgarası"
+
+#: blocks/work-grid/block.json
+msgctxt "block description"
+msgid ""
+"Case studies as a large mosaic or an index list, with a second frame on "
+"hover and discipline filters. The filters are plain links, so they work "
+"without JavaScript; with JavaScript the grid filters in place and a label "
+"follows the pointer."
+msgstr ""
+"Vaka çalışmaları büyük bir mozaik ya da indeks listesi olarak; üzerine "
+"gelince ikinci kare ve disiplin süzgeçleriyle. Süzgeçler sıradan "
+"bağlantılardır, JavaScript olmadan da çalışır; JavaScript ile ızgara yerinde"
+" süzülür ve imleci bir etiket izler."
+
+#: blocks/work-grid/block.json
+msgctxt "block keyword"
+msgid "work"
+msgstr "işler"
+
+#: blocks/year-archive/block.json
+msgctxt "block title"
+msgid "Year archive"
+msgstr "Yıllara göre arşiv"
+
+#: blocks/year-archive/block.json
+msgctxt "block description"
+msgid ""
+"Every published post grouped by year on a timeline, newest first, with the "
+"date, section and reading time of each post, and optional milestones "
+"(\"moved to the coast\") placed in their year."
+msgstr ""
+"Yayımlanan bütün yazılar yıllara göre bir zaman çizelgesinde, en yenisi "
+"başta; her yazının tarihi, kategorisi ve okuma süresiyle. İsteğe bağlı dönüm"
+" noktaları (“kıyıya taşındım”) kendi yıllarına yerleşir."
+
+#: blocks/year-archive/block.json
+msgctxt "block keyword"
+msgid "years"
+msgstr "yıllar"

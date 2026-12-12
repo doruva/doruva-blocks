@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/project-index",
+	"version": "1.7.0",
+	"title": "Project index",
+	"category": "doruva",
+	"icon": "editor-table",
+	"description": "Projects as a typographic index table (year, project, location, typology, status, area) or as a grid of images, with typology filters and a view switch. Filters and the switch are plain links, so they work without JavaScript; with JavaScript they act in place and a table row previews its image.",
+	"keywords": [ "projects", "index", "table", "portfolio", "architecture", "filter" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": { "type": "array", "default": [] },
+		"view": { "type": "string", "default": "table" },
+		"allowSwitch": { "type": "boolean", "default": true },
+		"showFilters": { "type": "boolean", "default": true },
+		"showTotal": { "type": "boolean", "default": true },
+		"caption": { "type": "string", "default": "" },
+		"allLabel": { "type": "string", "default": "" },
+		"limit": { "type": "number", "default": 0 }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/testimonials",
+	"version": "1.0.0",
+	"title": "Testimonials",
+	"category": "doruva",
+	"icon": "format-quote",
+	"description": "Client quotes as a swipeable, keyboard-accessible carousel built on native scroll snapping.",
+	"keywords": [
+		"testimonials",
+		"quotes",
+		"carousel",
+		"reviews"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"tone": {
+			"type": "string",
+			"default": "light"
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/credits",
+	"version": "1.6.0",
+	"title": "Credits",
+	"category": "doruva",
+	"icon": "groups",
+	"description": "The people behind a project, grouped by team: role and name on each line, as in film credits.",
+	"keywords": [ "credits", "team", "case study", "roles", "colophon" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"groups": { "type": "array", "default": [] },
+		"title": { "type": "string", "default": "" },
+		"columns": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

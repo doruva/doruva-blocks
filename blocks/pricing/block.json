@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/pricing",
+	"version": "1.0.0",
+	"title": "Engagement models",
+	"category": "doruva",
+	"icon": "money-alt",
+	"description": "Packages or engagement models side by side, with an optional switch between two price sets.",
+	"keywords": [
+		"pricing",
+		"plans",
+		"packages",
+		"models"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"plans": {
+			"type": "array",
+			"default": []
+		},
+		"toggle": {
+			"type": "boolean",
+			"default": false
+		},
+		"labelA": {
+			"type": "string",
+			"default": ""
+		},
+		"labelB": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/kinetic",
+	"version": "1.6.0",
+	"title": "Kinetic heading",
+	"category": "doruva",
+	"icon": "editor-textcolor",
+	"description": "An oversized heading in which one word changes in turn, twice through the list, then rests on the first word. Every word stays in the heading text for screen readers and search engines; without JavaScript or with reduced motion the first word stays.",
+	"keywords": [ "heading", "kinetic", "rotating", "headline", "hero" ],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"before": { "type": "string", "default": "" },
+		"words": { "type": "string", "default": "" },
+		"after": { "type": "string", "default": "" },
+		"level": { "type": "number", "default": 1 },
+		"size": { "type": "string", "default": "mega" },
+		"interval": { "type": "number", "default": 2.2 },
+		"srText": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/newsletter",
+	"version": "1.4.0",
+	"title": "Newsletter signup",
+	"category": "doruva",
+	"icon": "email-alt",
+	"description": "A newsletter signup band: a promise, what subscribers get, an email field and a button. Connect it to your mailing service by entering the form address; without one it works as a design preview.",
+	"keywords": [ "newsletter", "subscribe", "email", "signup", "mailing list" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "title": { "type": "string", "default": "" }, "text": { "type": "string", "default": "" }, "points": { "type": "string", "default": "" }, "placeholder": { "type": "string", "default": "" }, "buttonText": { "type": "string", "default": "" }, "note": { "type": "string", "default": "" }, "action": { "type": "string", "default": "" }, "demoMessage": { "type": "string", "default": "" }, "tone": { "type": "string", "default": "light" } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,23 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/story-grid",
+	"version": "1.4.0",
+	"title": "Story grid",
+	"category": "doruva",
+	"icon": "excerpt-view",
+	"description": "Latest stories as a magazine front: a lead story with a large photo and smaller stories around it, or a row, a numbered list or a compact index. Pulls real posts, filtered by section or tag; each card shows the section, title, standfirst, author and reading time.",
+	"keywords": [ "stories", "posts", "magazine", "front page", "latest" ],
+	"textdomain": "doruva-blocks",
+	"attributes": { "layout": { "type": "string", "default": "front" }, "count": { "type": "number", "default": 5 }, "offset": { "type": "number", "default": 0 }, "category": { "type": "string", "default": "" }, "tag": { "type": "string", "default": "" }, "showExcerpt": { "type": "boolean", "default": true }, "showAuthor": { "type": "boolean", "default": true }, "headingLevel": { "type": "number", "default": 3 }, "excludeCurrent": { "type": "boolean", "default": true }, "priority": { "type": "boolean", "default": false }, "posts": { "type": "string", "default": "" } },
+	"supports": {
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,49 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "doruva-blocks/changelog",
+	"version": "1.10.0",
+	"title": "Changelog",
+	"category": "doruva",
+	"icon": "list-view",
+	"description": "Release notes as a dated list: version, date, title, a short summary and the changes tagged as new, improved or fixed. Each release gets its own anchor.",
+	"keywords": [
+		"changelog",
+		"release notes",
+		"updates",
+		"versions",
+		"what is new"
+	],
+	"textdomain": "doruva-blocks",
+	"attributes": {
+		"items": {
+			"type": "array",
+			"default": []
+		},
+		"limit": {
+			"type": "number",
+			"default": 0
+		},
+		"linkText": {
+			"type": "string",
+			"default": ""
+		},
+		"linkUrl": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"align": [
+			"wide",
+			"full"
+		],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "doruva-blocks-editor",
+	"editorStyle": "doruva-blocks-editor",
+	"style": "doruva-blocks",
+	"viewScript": "doruva-blocks-view",
+	"render": "file:./render.php"
+}
